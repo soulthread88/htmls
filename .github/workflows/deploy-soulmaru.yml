@@ -38,8 +38,8 @@ jobs:
             **/*template*.html
             **/*README*
 
-      # DIE SYNTHESE → https://soulmaru.com/diesynthese/
-      - name: DIE SYNTHESE → www/diesynthese/
+      # SOULMARU café → https://soulmaru.com/soulmaru2/
+      - name: SOULMARU café → www/soulmaru2/
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
           server: ${{ secrets.FTP_SERVER }}
@@ -47,7 +47,7 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           port: 21
           local-dir: homepage/diesynthese/
-          server-dir: www/diesynthese/
+          server-dir: www/soulmaru2/
 
       # Site-root files (robots.txt only). WordPress files are never touched:
       # the action only uploads/removes files it tracks in its own state file.

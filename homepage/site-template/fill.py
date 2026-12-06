@@ -116,6 +116,13 @@ def is_empty(tokens, name):
 
 
 def drop_optional(text, tokens):
+    # <!--opt:TOKEN--> … <!--/opt:TOKEN--> 블록: TOKEN이 비면 블록(섹션·카드) 통째로 삭제
+    def blk(m):
+        return m.group(2) if not is_empty(tokens, m.group(1)) else ""
+    prev = None
+    while prev != text:
+        prev = text
+        text = re.sub(r"<!--opt:([A-Z0-9_]+)-->\n?(.*?)<!--/opt:\1-->\n?", blk, text, flags=re.S)
     out = []
     for line in text.split("\n"):
         if "data-opt" in line and "data-opt-group" not in line:

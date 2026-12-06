@@ -7,11 +7,12 @@ Soulmaru 카페 사이트(`homepage/diesynthese/`, 32페이지 · ko/en/de/ar)�
 
 | 파일 | 내용 |
 |---|---|
-| `template.html` | `{{토큰}}` 자리가 있는 페이지 틀 (CSS·JS 모두 안에 들어 있음) |
+| `template.html` | `{{토큰}}` 자리가 있는 페이지 틀 (CSS·JS 모두 안에 들어 있음) — 카페 페이지 섹션 5개 |
+| `template2.html` | template.html + 스토리·숍 페이지 섹션 6개 (섹션별로 켜고 끌 수 있음) |
 | `fill.py` | 토큰 파일(JSON)을 읽어 완성 페이지를 만드는 도구 |
 | `starter/site_ko.json` | 회사 공통 토큰 빈 양식 (회사·언어마다 한 벌) |
 | `starter/page_ko.json` | 페이지 한 장 토큰 빈 양식 |
-| `examples/` | Soulmaru 카페 페이지를 이 템플릿으로 다시 만든 예시 (한국어·아랍어) |
+| `examples/` | Soulmaru 카페 페이지(한국어·아랍어, template.html)와 스토리+숍 예시(template2.html) |
 
 ## 새 회사 홈페이지 만드는 순서
 
@@ -47,6 +48,36 @@ Soulmaru 카페 사이트(`homepage/diesynthese/`, 32페이지 · ko/en/de/ar)�
 | 공통 | 떠 있는 Top / AI 도우미 버튼 | `ASSIST_1~3_SLUG/LABEL` |
 
 Soulmaru 사이트의 다른 페이지(커피·숍·스토리 등)에만 있는 섹션이 필요하면 해당 파일에서 `<section>`을 복사해 붙이면 됩니다. CSS가 같아서 그대로 맞습니다.
+
+## template2.html — 스토리·숍 섹션 포함판
+
+`template.html`의 섹션에 Soulmaru **스토리**·**숍** 페이지 섹션을 더한 틀입니다. 토큰과 채우기 방법은 같고, 만들 때 `-t template2.html`만 붙입니다.
+
+```bash
+python3 fill.py -t template2.html acme/about_ko.json -o ../acme/
+```
+
+**섹션 끄기**: 섹션마다 제목 토큰이 있습니다. 그 토큰을 비우면(`""`) 섹션이 통째로 빠집니다. 그래서 한 틀로 소개 페이지, 숍 페이지, 스토리 페이지를 모두 만들 수 있습니다.
+
+| 순서 | 섹션 | 끄는 토큰 (비우면 빠짐) | 주요 토큰 |
+|---|---|---|---|
+| 1 | 첫 화면 영상 | (항상 있음) | `HERO_*` |
+| 2 | 특징 4칸 + 넓은 사진 (카페) | `FEATURES_TITLE` | `FEATURE_1~4_*`, `WIDE_*` |
+| 3 | 스토리 A: 밝은 배경, 글 왼쪽·사진 오른쪽 | `STORY_A_TITLE` | `STORY_A_EYEBROW/TEXT/IMG/ALT/CREDIT/LINK_SLUG/LINK_LABEL` |
+| 4 | 스토리 B: 어두운 배경, 사진 왼쪽·글 오른쪽 | `STORY_B_TITLE` | `STORY_B_*` (위와 같은 이름) |
+| 5 | 스토리 C: 밝은 배경, 사진 왼쪽(반전) | `STORY_C_TITLE` | `STORY_C_*` |
+| 6 | 구매 안내 (숍): 버튼 3개 + 4단계 + 주문 확인 상자 | `BUY_TITLE` | `BUY_EYEBROW`, `BUY_1~3_URL/LABEL`, `STEP_1~4_TITLE/TEXT`, `ORDER_TITLE/TEXT/URL/LABEL`, `BUY_NOTE` |
+| 7 | 상품 목록 (숍): 카드 최대 8개 | `PRODUCTS_TITLE` | `PRODUCTS_EYEBROW/TEXT/MORE_URL/MORE_LABEL`, `PRODUCT_1~8_IMG/NAME/SUB/NOTE/PRICE/URL/BUY_LABEL` |
+| 8 | 팀·사람 소개 (어두운 띠) | `TEAM_TITLE` | `TEAM_EYEBROW/TEXT` |
+| 9 | 안내 정보 (주소·시간·전화) | `INFO_TITLE` | template.html과 같음 |
+| 10 | 행동 유도 띠 | `CTA_TITLE` | template.html과 같음 |
+| 11 | 자주 묻는 질문 | `FAQ_TITLE` | template.html과 같음 |
+| 12 | 자료 출처 한 줄 | `SOURCE_NOTE` | 링크 HTML 사용 가능 |
+
+- 상품 카드는 `PRODUCT_n_NAME`을 비우면 그 카드가 빠집니다. 부제·설명·가격·구매 버튼도 비우면 그 줄만 빠집니다.
+- 상품 사진은 다른 이미지처럼 `IMG_BASE` 뒤의 파일 이름으로 적습니다. 다른 브랜드 상품 사진·가격은 쓰지 않습니다.
+- 구매 안내의 단계 4개(`STEP_n_*`)와 버튼 3개(`BUY_n_*`)도 비우면 그 칸만 빠집니다.
+- 예시: `python3 fill.py -t template2.html examples/story_ko.json -o /tmp/out` → 스토리 페이지 + 구매 안내 + 상품 카드 2개 (특징·안내 정보 섹션은 꺼 둠).
 
 ## 토큰 목록
 
@@ -114,6 +145,7 @@ Soulmaru 사이트의 다른 페이지(커피·숍·스토리 등)에만 있는 
 - `"_extends": "site_ko.json"` — 공통 토큰을 불러온 뒤 페이지 값으로 덮어씁니다.
 - `"@file:파일"` — 긴 값(로고 `data:` 주소 등)을 파일에서 읽습니다.
 - 값에 HTML(`<br>`, `&amp;`, `<span>`)을 넣을 수 있습니다. 검색용 구조화 데이터에는 태그를 빼고 들어갑니다.
+- **섹션 끄기(template2)**: `<!--opt:토큰-->` … `<!--/opt:토큰-->`로 감싼 부분은 그 토큰이 비면 통째로 지워집니다.
 - **빈 값 = 그 줄 삭제**: 메뉴, FAQ, 고객 지원 링크, 영상 소스, 인스타그램, CTA 버튼, 꼬리말 사진처럼 `data-opt` 표시가 있는 줄은 토큰이 비면 사라집니다.
 - 검색용 FAQ 데이터는 화면의 질문·답에서 자동으로 만듭니다 (따로 맞출 필요 없음).
 - 완성 파일에는 템플릿 안내 주석과 `data-opt` 표시가 남지 않습니다.
@@ -158,5 +190,6 @@ Soulmaru 사이트의 다른 페이지(커피·숍·스토리 등)에만 있는 
 ```bash
 cd homepage/site-template
 python3 fill.py examples/cafe_ko.json examples/cafe_ar.json -o /tmp/out
+python3 fill.py -t template2.html examples/story_ko.json -o /tmp/out
 ```
-→ Soulmaru 카페 페이지(한국어·아랍어)와 같은 화면이 나옵니다.
+→ Soulmaru 카페 페이지(한국어·아랍어)와 스토리+숍 예시 페이지가 나옵니다.

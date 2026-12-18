@@ -59,6 +59,7 @@ FRBは全会一致で政策金利を4.00〜4.25%へ引き上げ。ウォンは1�
 ---
 KINDは一方の結論を押し付けません。出典付きのバランスの取れたブリーフィングを毎朝お届けします。
 
+🎧 音声で聴く: https://github.com/soulthread88/audio/blob/main/news/121226/kind_121226_jp_blog.mp3
 🎬 https://github.com/soulthread88/videos/blob/main/news/121226/kind_121226_kr_short.mp4
 
 #韓国ニュース #KOSPI #韓国政治 #KIND

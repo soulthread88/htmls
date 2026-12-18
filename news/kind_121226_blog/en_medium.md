@@ -77,6 +77,7 @@ A 58–50 Knesset vote ended the Netanyahu era with a minority government.
 ---
 KIND does not hand you a conclusion. Subscribe for a balanced, sourced 7-minute brief every morning.
 
+🎧 Listen: https://github.com/soulthread88/audio/blob/main/news/121226/kind_121226_en_blog.mp3
 🎬 https://github.com/soulthread88/videos/blob/main/news/121226/kind_121226_kr_short.mp4
 
 Tags: South Korea, Economy, Politics, Stock Market, News

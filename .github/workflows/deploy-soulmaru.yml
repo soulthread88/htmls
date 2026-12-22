@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'homepage/uno/**'
+      - 'homepage/soulmaru3/**'
       - 'homepage/diesynthese/**'
       - 'homepage/root/**'
       - '.github/workflows/deploy-soulmaru.yml'
@@ -31,6 +32,23 @@ jobs:
           port: 21
           local-dir: homepage/uno/
           server-dir: www/uno/
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/*.xlsx
+            **/*template*.html
+            **/*README*
+
+      # Soulmaru (UNO 사이트 리브랜딩) → https://soulmaru.com/soulmaru3/
+      - name: Soulmaru3 → www/soulmaru3/
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          port: 21
+          local-dir: homepage/soulmaru3/
+          server-dir: www/soulmaru3/
           exclude: |
             **/.git*
             **/.git*/**

@@ -4,8 +4,8 @@ on:
   push:
     branches: [main]
     paths:
-      - 'homepage/uno/**'
-      - 'homepage/diesynthese/**'
+      - 'homepage/soulmaru/**'
+      - 'homepage/soulmaru2/**'
       - 'homepage/root/**'
       - '.github/workflows/deploy-soulmaru.yml'
   workflow_dispatch:
@@ -21,33 +21,38 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # UNO SYSTEM → https://soulmaru.com/uno/
-      - name: UNO SYSTEM → www/uno/
+      # Soulmaru2 → https://soulmaru.com/soulmaru2/
+      - name: Soulmaru2 → www/soulmaru2/
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           port: 21
-          local-dir: homepage/uno/
-          server-dir: www/uno/
+          local-dir: homepage/soulmaru2/
+          server-dir: www/soulmaru2/
           exclude: |
             **/.git*
             **/.git*/**
             **/*.xlsx
+            **/*.zip
             **/*template*.html
             **/*README*
 
-      # DIE SYNTHESE → https://soulmaru.com/diesynthese/
-      - name: DIE SYNTHESE → www/diesynthese/
+      # Soulmaru → https://soulmaru.com/soulmaru/
+      - name: Soulmaru → www/soulmaru/
         uses: SamKirkland/FTP-Deploy-Action@v4.4.0
         with:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           port: 21
-          local-dir: homepage/diesynthese/
-          server-dir: www/diesynthese/
+          local-dir: homepage/soulmaru/
+          server-dir: www/soulmaru/
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/*.php
 
       # Site-root files (robots.txt only). WordPress files are never touched:
       # the action only uploads/removes files it tracks in its own state file.

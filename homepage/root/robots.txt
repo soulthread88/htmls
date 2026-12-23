@@ -1,4 +1,4 @@
-# soulmaru.com — UNO SYSTEM (/uno/) · DIE SYNTHESE (/diesynthese/) · WordPress (/)
+# soulmaru.com — Soulmaru (/soulmaru/ · /soulmaru2/) · WordPress (/)
 # 검색엔진과 AI 검색·답변 엔진의 수집을 모두 허용합니다.
 User-agent: *
 Allow: /
@@ -35,5 +35,5 @@ Allow: /
 User-agent: Daum
 Allow: /
 
-Sitemap: https://soulmaru.com/uno/sitemap.xml
+Sitemap: https://soulmaru.com/soulmaru2/sitemap.xml
 Sitemap: https://soulmaru.com/wp-sitemap.xml

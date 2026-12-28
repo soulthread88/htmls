@@ -1,0 +1,150 @@
+제목: Korea's Record Year, and What Comes Next
+쇼츠 제목: $1 Trillion in Exports. So Where Are the Jobs?
+스레드 제목: More Babies, Fewer Weddings: Korea's New Signals
+소개: Today, we look at the records South Korea set in 2026 and the problems it has yet to solve, using data published up to December 28.
+쇼츠 소개: Exports are at a record high, yet young people are losing jobs. Here are the two faces of South Korea's economy, using data published up to December 28.
+스레드 소개: Today, we look at the new signals in South Korea's population and daily life, using data published up to December 28.
+설명: One trillion dollars in exports, 20 million visitors, 28 straight months of rising births. We look at South Korea's record 2026 and the challenges behind it, from youth jobs and aging to a crowded capital.
+태그: SouthKorea, KoreanEconomy, Semiconductors, AI, Kpop, Hallyu, KoreaTravel, BirthRate, AgingSociety, KoreaHorizon
+X: $1 trillion in exports. 20 million visitors. 28 months of rising births. South Korea set records in 2026. Here is what it has to solve next.
+기준일: December 28, 2026
+
+== Past one trillion dollars
+@bg ship
+[s] In 2026, South Korea's annual exports passed one trillion dollars for the first time. Only three other countries had done it before.
+@num $121.6B | Exports in November, a monthly record | S1 ;; $63B | Chip exports in November | S1 ;; 51.8% | Chips as a share of exports | S1
+[s] November alone brought in 121.6 billion dollars, twice as much as a year earlier.
+[s] Chips made up 63 billion of that, more than half. Data centers built for artificial intelligence need advanced memory, and demand has soared.
+[s] Exports of everything else also grew by 35%. Still, when one product makes up more than half, a slump in chips could shake the whole economy.
+@bar Bank of Korea growth forecasts | % | S2 ;; 2026=3.9 ;; 2027=4.1* ;; 2028=3
+[s] The Bank of Korea raised its 2027 growth forecast sharply, from 2.9% to 4.1%. That forecast assumes the chip boom will carry on through next year.
+@term High bandwidth memory (HBM) | Memory chips stacked in layers so that large amounts of data can move at once. AI systems depend on them.
+[h] Think of it this way: the world is racing to build AI factories, and it is buying the parts from South Korea.
+[x] The November trade surplus was 48.61 billion dollars. Chip exports rose 264.9%, against 35% for everything else. Prices explain much of the gain, so watch for the point when unit prices turn.
+
+== But young people have fewer jobs
+@bg crossing
+[s] Exports set records, but the warmth has not reached every part of the job market.
+@num 94,000 | Jobs added in November | S3 ;; 43.2% | Youth employment rate | S3 ;; 31 months | Straight months of decline in that rate | S3
+[s] In November, the country had just 94,000 more workers than a year earlier. That was the smallest gain in five months.
+[s] The employment rate for people aged 15 to 29 fell to 43.2%, its 31st straight monthly decline.
+[s] Without health care and welfare, the number of workers actually fell by 136,000. Restaurants, hotels and construction, where many young people work, had a hard time.
+[s] Chips earn a great deal of money, but the plants are highly automated and do not hire many people. That is why export figures and life on the street can feel so different.
+[h] Think of it this way: the company's sales are up, but it is not hiring many new people.
+[x] The employment rate for people aged 15 to 64 was 70.5%, the highest ever for November. A high overall rate can hide wide gaps by age and industry. The rate for ages 25 to 29 rose for the first time in 27 months.
+
+== The sound of babies again
+@bg park
+[t] There is welcome news on population. Births have now risen for 28 months in a row.
+@bar Births through October and in past full years | thousand | S4·S5 ;; 2023, full year=230 ;; 2024, full year=238 ;; 2025, full year=254 ;; 2026, through October=243*
+[t] From January to October 2026, 243,312 babies were born. That is 13.9% more than a year earlier, the fastest rise for the period since records began in 1981.
+[t] The fertility rate, the number of children a woman is expected to have, climbed to 0.9 in October.
+[t] Yet marriages are falling again. Couples registered 17,043 marriages in October, 12.9% fewer than a year earlier.
+[t] The government says some couples are waiting to register so they can receive support that starts next year. It will take a few more months to know whether this is a pause or a warning.
+@term Total fertility rate | The number of children a woman is expected to have in her lifetime. A country needs about 2.1 to keep its population steady.
+[h] Think of it this way: today's weddings are a preview of births a year or two from now.
+[x] Deaths exceeded births by 56,052 through October, down from 86,446 a year earlier. A temporary rise in the number of women in their early 30s is part of the story, so read the fertility rate and the birth count separately.
+
+== A country growing old fast
+@bg palace
+[t] Even with more babies, the country keeps getting older.
+@bar Share of people aged 65 and over | % | S6 ;; 2026=21.6 ;; 2036 forecast=30 ;; 2050 forecast=40*
+[t] More than 11 million people are 65 or older, over one in five. The share is expected to reach 30% in 2036 and pass 40% by 2050.
+[t] There will be fewer workers and more people who need care. That is why pensions, health care and the retirement age have to be fixed together.
+[t] It is also a new market. Care robots, health services, and banking and housing that older people find easy to use will soon be needed elsewhere too. If South Korea finds answers first, it can export them.
+[x] Most new jobs in November came from health care and welfare, which added 230,000. Aging is already reshaping employment.
+
+== The world comes to Korea
+@bg guard
+[t] More people are visiting South Korea than ever before.
+@num 21.15M | Foreign visitors through November | S7 ;; 19.9T won | Card spending on tourism | S7 ;; 44.7% | Growth in card spending | S7
+[t] On November 12, the number of foreign visitors in one year passed 20 million for the first time. By the end of the month, it had reached 21.15 million.
+[t] Spending grew even faster. Card payments in tourism came to 19.9 trillion won, up 44.7% from a year earlier.
+[t] The way people travel has changed as well. Spending by foreigners in Seongsu-dong, a trendy Seoul neighborhood, more than doubled. Arrivals through airports and ports outside the capital area rose 28.5%.
+[h] Think of it this way: visitors are no longer just sightseeing. They want to live a Korean day.
+
+== Markets opened by songs and noodles
+@bg hanok
+Culture is what draws many of them.
+@num $15.55B | Content exports in 2026 (estimate) | S8 ;; $1.59B | Instant noodle exports through October | S9 ;; 26.3% | Growth in noodle exports | S9
+Exports of K-pop, dramas, games and other content are estimated at 15.55 billion dollars in 2026. That would beat last year's record.
+[t] Instant noodle exports reached 1.59 billion dollars by October, already more than in all of last year. People see the food on screen, buy it, and then come to South Korea to taste more.
+[t] But much of the profit goes to large companies. Helping small studios keep their rights and earn a fair price is the next task.
+Culture also lasts longer than numbers do. Someone who first meets South Korea through a song may go on to learn the language, study there and work with its companies.
+[x] The content export figure is an early estimate released in December by the Korea Creative Content Agency. Final figures come the following year. Noodle exports are based on customs data, so the two are not counted the same way.
+
+== Defense exports take a breath
+@bg gov
+Not every line on the chart went up.
+@bar South Korea's defense exports | $100 million | S10·S11 ;; 2021=73 ;; 2022=173 ;; 2025=154 ;; 2026, to early December=85*
+Defense exports climbed to 15.4 billion dollars last year but had reached only 8.5 billion by early December 2026. Large contracts with Poland and the Middle East were pushed into next year.
+Defense is not a business that ends with the sale. Parts, repairs and training go on for decades. Keeping promises matters more than one year's total.
+[x] A single defense contract can be so large that totals swing from year to year. Averages over several years and order backlogs are better guides. Estimates for 2026 range from 8 billion to 8.5 billion dollars, depending on the source.
+
+== A bet on artificial intelligence
+@bg tower
+South Korea has chosen artificial intelligence as its next engine of growth.
+@num Jan 22 | AI Basic Act took effect (2026) | S12 ;; 52,000 | Advanced GPUs planned by 2028 | S13 ;; 260,000 | Public and private goal by 2030 | S13
+A new law on artificial intelligence took effect in January 2026. The government plans to secure 52,000 advanced processors by 2028, and 260,000 by 2030 together with private companies.
+[s] The question now is not how many machines there are. It is whether artificial intelligence creates jobs for young people, and whether small companies can use it too.
+@term GPU | A chip that handles many calculations at once. It is used to train and run artificial intelligence.
+
+== Korea beyond Seoul
+@bg han
+[t] Then there is the gap between regions. Since 2019, more than half of all South Koreans have lived in Seoul, Incheon and Gyeonggi Province.
+[t] When good jobs gather around the capital, young people leave home, and the places they leave have fewer babies. Jobs, population and regional decline are one connected problem.
+[t] The good news is that tourism is growing faster outside the capital area. To make the most of it, those regions need transport, places to stay and a reason to linger.
+
+== Diplomacy between big powers
+@bg night
+Diplomacy was busy too.
+On December 18, the leaders of South Korea and the United States met in Florida for nearly two hours, but no joint statement followed. Several agreements with China, meanwhile, moved forward.
+South Korea depends on the United States for security and investment, and on China for trade, so it is hard to look only one way. A date for the delayed security talks will be a key signal in 2027.
+North Korea remains part of the picture. The task of keeping talks open while keeping the country safe carries on into the new year.
+
+== Common questions
+@bg guard
+Now, let us answer ten questions people often ask.
+? Is South Korea's economy doing well or badly?
+[s] Exports and growth are strong. Youth jobs and spending at home are weak. The answer depends on where you look.
+? How long will the chip boom last?
+The Bank of Korea expects it to last through 2027. That could change if spending on artificial intelligence slows or memory prices fall.
+? Has South Korea solved its population problem?
+[t] Not yet. A fertility rate of 0.9 is less than half of the 2.1 needed to keep the population steady.
+? Why are marriages falling?
+[t] Some couples are waiting for support that starts next year. Figures from early next year will show whether the drop is real.
+? Why is youth employment falling?
+Restaurants and construction are struggling, and employers often prefer people with experience. A smaller young population does not explain all of it.
+? Why is the country aging so fast?
+[t] For a long time few babies were born, while people were living longer. Large generations are also reaching old age at the same time.
+? Where do foreign visitors spend their money?
+[t] Shopping, food, and medical and wellness services all grew quickly. Spending in neighborhoods and traditional markets is rising fastest.
+? Does Korean culture make money?
+[t] Content exports alone are worth more than 15 billion dollars. Culture also lifts food, cosmetics and tourism.
+? Will artificial intelligence cut jobs or create them?
+It could do both. Routine work will shrink and new work will appear. Much depends on whether people get the chance to learn again.
+? What should we watch in 2027?
+[st] Watch three things: chip prices, the youth employment rate and the number of marriages. They will be the first to show where the economy, jobs and population are heading.
+
+== The next horizon
+@bg sunrise
+[st] South Korea set many records in 2026. The next step is making sure young people, the regions and the next generation share in them.
+Records are kept in numbers. A country's future depends on whose lives those numbers change.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Ministry of Trade, Industry and Resources, November 2026 exports | https://english.motir.go.kr/eng/article/EATCLdfa319ada/2816/view | December 1, 2026 | A
+@src S2 | The Korea Times, Bank of Korea raises 2027 growth forecast | https://www.koreatimes.co.kr/economy/20261126/bok-sharply-upgrades-2027-growth-forecast-to-41-from-29-on-chip-boom | November 26, 2026 | C
+@src S3 | The Kyunghyang Shinmun, November employment | https://www.khan.co.kr/en/article/202612160901017/ | December 16, 2026 | C
+@src S4 | The Kyunghyang Shinmun, October population trends | https://www.khan.co.kr/en/article/202612231457007/ | December 23, 2026 | C
+@src S5 | Aju Press, births rise as marriages fall | https://www.ajupress.com/view/20261223140454411 | December 23, 2026 | C
+@src S6 | The Korea Times, 2026 statistics on the elderly | https://www.koreatimes.co.kr/southkorea/20261001/1-in-5-south-koreans-aged-65-and-older-in-2026-data | October 1, 2026 | C
+@src S7 | Seoul Economic Daily, November inbound tourism | https://en.sedaily.com/economy/2026/12/25/foreign-tourist-spending-in-korea-hits-record-as-arrivals | December 25, 2026 | C
+@src S8 | BusinessKorea, 2026 content industry estimates | https://www.businesskorea.co.kr/news/articleView.html?idxno=283454 | December 2026 | C
+@src S9 | The Korea Herald, food exports pass $10 billion | https://www.koreaherald.com/article/10945846 | November 23, 2026 | C
+@src S10 | Invest Korea, the rise of K-defense | https://www.investkorea.org/ik-en/bbs/i-5025/detail.do?ntt_sn=490819 | 2026 | B
+@src S11 | The Asia Business Daily, defense exports fall | https://view.asiae.co.kr/en/article/defense-diplomacy/2026120708372731012 | December 7, 2026 | C
+@src S12 | OECD.AI, South Korea's AI policy | https://oecd.ai/en/dashboards/policy-initiatives/south-korea-national-ai-gpu-infrastructure-initiative-1 | 2026 | B
+@src S13 | The Korea Herald, AI buildout plans for 2026 | https://www.koreaherald.com/article/10636733 | December 2025 | C
+@src S14 | Korea Development Institute, why the capital region keeps growing | https://www.kdi.re.kr/eng/research/reportView?pub_no=19130 | 2025 | B
+@src S15 | Korea Economic Institute of America, South Korea's 2026 diplomacy | https://keia.org/analysis/for-south-korea-2026-brought-deals-with-beijing-and-delays-with-washington/ | December 24, 2026 | B
+@src S16 | Korea Tourism Organization, 20 million visitors | https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1595539 | November 13, 2026 | A

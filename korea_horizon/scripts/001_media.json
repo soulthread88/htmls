@@ -1,0 +1,124 @@
+{
+ "videos": {
+  "ship": {
+   "path": "videos/main/novel/oil_tanker.mp4",
+   "author": "",
+   "site": "Pexels · Pixabay",
+   "license": "Free license",
+   "page": ""
+  },
+  "crossing": {
+   "path": "videos/main/issues/171238-845081816.mp4",
+   "author": "",
+   "site": "Pixabay",
+   "license": "Pixabay Content License",
+   "page": "https://pixabay.com/videos/id-171238/"
+  },
+  "park": {
+   "path": "videos/main/issues/303943.mp4",
+   "author": "",
+   "site": "Pixabay",
+   "license": "Pixabay Content License",
+   "page": "https://pixabay.com/videos/id-303943/"
+  },
+  "palace": {
+   "path": "videos/main/issues/29777-377520664.mp4",
+   "author": "",
+   "site": "Pixabay",
+   "license": "Pixabay Content License",
+   "page": "https://pixabay.com/videos/id-29777/"
+  },
+  "guard": {
+   "path": "videos/main/issues/12618797_3840_2160_24fps.mp4",
+   "author": "",
+   "site": "Pexels",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/video/12618797/"
+  },
+  "hanok": {
+   "path": "videos/main/issues/29777-377520664.mp4",
+   "author": "",
+   "site": "Pixabay",
+   "license": "Pixabay Content License",
+   "page": "https://pixabay.com/videos/id-29777/"
+  },
+  "gov": {
+   "path": "videos/main/novel/government building exterior.mp4",
+   "author": "",
+   "site": "Pexels · Pixabay",
+   "license": "Free license",
+   "page": ""
+  },
+  "tower": {
+   "path": "videos/main/issues/185341-875417497.mp4",
+   "author": "",
+   "site": "Pixabay",
+   "license": "Pixabay Content License",
+   "page": "https://pixabay.com/videos/id-185341/"
+  },
+  "han": {
+   "path": "videos/main/issues/12079562-hd_1920_1080_30fps.mp4",
+   "author": "",
+   "site": "Pexels",
+   "license": "Pexels License",
+   "page": "https://www.pexels.com/video/12079562/"
+  },
+  "night": {
+   "path": "videos/main/issues/337459.mp4",
+   "author": "",
+   "site": "Pixabay",
+   "license": "Pixabay Content License",
+   "page": "https://pixabay.com/videos/id-337459/"
+  },
+  "sunrise": {
+   "path": "videos/main/novel/Time-Lapse of Sunrise over the Ocean 2.mp4",
+   "author": "",
+   "site": "Pexels · Pixabay",
+   "license": "Free license",
+   "page": ""
+  }
+ },
+ "images": {
+  "ship": {
+   "path": "imgs/main/gpt/kind001-ex-p08-container-port.jpg",
+   "author": "Andrew McMillan",
+   "site": "Wikimedia Commons",
+   "license": "Public Domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Container_port_(1).jpg",
+   "alt": {
+    "ko": "컨테이너가 쌓인 항구",
+    "en": "Containers stacked at a port",
+    "ja": "コンテナが並ぶ港"
+   }
+  },
+  "tower": {
+   "path": "imgs/main/gpt/kind001-ex-p03-server-room.jpg",
+   "author": "Carl Lender",
+   "site": "Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Server_Room_(22397102849).jpg",
+   "alt": {
+    "ko": "데이터센터 서버실",
+    "en": "A data center server room",
+    "ja": "データセンターのサーバー室"
+   }
+  },
+  "night": {
+   "path": "imgs/main/gpt/kind001-ex-p05-seoul-night.jpg",
+   "author": "Matt Kieffer",
+   "site": "Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Seoul_city_skyline_at_night_from_Namsan_Mountain_(49174548523).jpg",
+   "alt": {
+    "ko": "남산에서 본 서울의 밤",
+    "en": "Seoul at night from Namsan",
+    "ja": "南山から見たソウルの夜景"
+   }
+  }
+ },
+ "thumb": {
+  "longform": "night",
+  "shorts": "crossing",
+  "threads": "guard"
+ }
+}

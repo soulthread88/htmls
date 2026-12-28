@@ -1,0 +1,39 @@
+name: Deploy Soulmaru Shop
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'homepage/soulmaru7/**'
+      - '.github/workflows/deploy-soulmarushop.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-soulmaru
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: homepage/soulmaru7
+      # videos come from soulthread88/videos homepage/soulmaru7
+      - uses: actions/checkout@v4
+        with:
+          repository: soulthread88/videos
+          path: media
+          filter: blob:none
+          sparse-checkout: homepage/soulmaru7
+      - run: mkdir -p homepage/soulmaru7/videos && cp media/homepage/soulmaru7/*.mp4 homepage/soulmaru7/videos/
+      # soulmaru7 → https://soulmaru.com/soulmarushop/
+      - uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          port: 21
+          local-dir: homepage/soulmaru7/
+          server-dir: www/soulmarushop/

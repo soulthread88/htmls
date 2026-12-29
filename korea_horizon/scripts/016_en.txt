@@ -1,0 +1,128 @@
+제목: Homes, Loans, and Korea's Rental Rules
+쇼츠 제목: Who Can't Get a Korean Jeonse Loan Now?
+스레드 제목: Home Prices Pause. Why Do Korean Rents Rise?
+소개: Today, we look at South Korea's new rules for home loans and rentals, and the outlook for 2027, using data published up to December 29, 2026.
+쇼츠 소개: From January 1, 2027, South Korea changes who can borrow for a rental deposit and how loan limits are set. Here is who is affected.
+스레드 소개: Today, we look at why rents in South Korea keep rising even as home prices pause, using data published up to December 29, 2026.
+설명: From January 2027, some South Koreans who own a home they never lived in will lose access to jeonse loans, and income for loan limits will be averaged. The 2027 outlook for home prices and rents, new supply, and what to check before signing, in numbers.
+태그: Korea real estate, jeonse, Korean rental system, mortgage Korea, DSR, Seoul apartment prices, housing policy, KoreaHorizon
+X: South Korea's rental loan and borrowing rules change in January 2027. One forecast sees Seoul home prices up 0.5% and jeonse deposits up 3.7%.
+기준일: December 29, 2026
+
+== Prices pause, deposits climb
+@bg crossing
+[t] Home prices in Seoul rose sharply in 2026, but the mood changed in December.
+@bar Seoul home prices and jeonse deposits | % | S1 ;; Home prices, 2026 estimate=9 ;; Home prices, 2027 forecast=0.5 ;; Jeonse, 2026 estimate=8.5 ;; Jeonse, 2027 forecast=3.7*
+[t] The Korea Housing Industry Research Institute estimates that Seoul prices rose 9 percent in 2026. In late December, however, apartment prices there had fallen for four weeks in a row.
+[t] For 2027, the institute expects a rise of only 0.5 percent in Seoul and a drop of 0.6 percent nationwide.
+[t] Rental deposits are another story. They are expected to rise 3.7 percent in Seoul and 1.7 percent across the country.
+@term Jeonse | A Korean way of renting. The tenant leaves a very large deposit with the landlord, pays no monthly rent, and gets the deposit back when the lease ends.
+[t] With deposits rising and prices pausing, many families wonder whether to buy or wait. Your own budget matters more than what others think.
+[h] In other words, buyers are hesitating, but there are not enough homes to rent.
+[x] This is one institute's estimate and will move with interest rates and policy. It expects average mortgage rates of about 5.5 percent in 2027, and calls rates the biggest single factor for prices around the capital.
+
+== Jeonse loans from the new year
+@bg gov
+[s] From January 1, 2027, the door to jeonse loans narrows for some people.
+[s] The rule targets people who own one home but do not live in it. Those who meet all three conditions below cannot easily take out or extend a loan.
+[s] First, they own one apartment in the capital area or a regulated area. Second, they rent it out to someone else. Third, neither husband nor wife has ever lived there.
+[s] Homes rented to parents or children do not count. If you have lived in the home even once, this limit does not apply.
+[s] If you are unsure, take the lease and the address to your bank and ask. That is the quickest way.
+[s] There are exceptions. A loan can be extended if a tenant's lease has not yet ended, or if a landlord fails to return a deposit.
+[t] The government wants to stop people from buying a home with a tenant's deposit while living in another on a jeonse loan.
+@term Regulated area | A place where prices rose so much that stricter rules apply to loans and sales. All of Seoul and parts of Gyeonggi Province are included.
+[h] It closes a path where someone buys a home with other people's money, and then rents another home with other people's money.
+[x] Couples are judged together. A buyer of a tenanted home in a permit zone, who must move in later, can still take out or extend a loan. Other cases go to the lender's review committee.
+
+== How much you can borrow
+@bg tower
+[s] The way income is counted for loan limits changes too.
+[s] Until now, a sudden jump in one year's income allowed a much bigger loan. Now, if income rose more than 20 percent, banks will use a two-year average. Above 30 percent, they will use three years.
+@num 600 million won | Loan limit, homes up to 1.5 billion won | S4 ;; 400 million won | Homes from 1.5 to 2.5 billion won | S4 ;; 200 million won | Homes above 2.5 billion won | S4
+[s] Limits based on the price of the home stay the same. The more expensive the home, the less you can borrow.
+[s] If a large bonus raised your income, check your limit with the bank again before you sign anything.
+@term DSR | The share of yearly income that goes to repaying all loans, both principal and interest. Banks usually keep it at 40 percent or below.
+[x] The ceiling is 40 percent at banks and 50 percent at other lenders. Loans may cover 40 percent of a home's value in regulated areas and 70 percent elsewhere. The lowest of all these limits applies, so planning around a single number is risky.
+
+== Why jeonse keeps rising
+@bg night
+[st] The main reason deposits are rising is that few homes are on offer.
+@num 736 million won | Average jeonse for a Seoul apartment, November | S2 ;; 12.0% | Rise over 13 months | S2 ;; 12,497 | New Seoul apartments due in 2027 | S3
+[t] The average deposit for a Seoul apartment reached 736 million won in November. That is 12 percent more than 13 months earlier.
+[t] About 23,000 jeonse homes were listed in Seoul in December, 4.9 percent fewer than a year before.
+[t] New homes are scarce as well. Only 465 apartments in Seoul will be ready to move into in January 2027.
+[t] The country as a whole is not so short of new homes. More than 70,000 will open in Gyeonggi Province. The trouble is that new homes are not where most people want to live.
+[t] Landlords also keep switching from jeonse to monthly rent, because they prefer steady income.
+[t] Another rule requires buyers in some areas to live in the home. It reduces speculation, but it also reduces homes for rent.
+Those areas, called land transaction permit zones, were extended to the end of June 2027. They cover all 25 districts of Seoul and 12 places in Gyeonggi.
+@term Land transaction permit zone | An area where buying a home or land needs approval from local officials. Buyers must usually live in the home for two years.
+[h] The number of shoppers is the same, but there are fewer goods on the shelf, so the price goes up.
+[x] About 186,942 apartments are due nationwide in 2027, close to 2026. But Gyeonggi rises 22.1 percent while Seoul falls. The institute warns that four years of weak construction starts could surface as a shortage around 2028.
+
+== A path for young people and newlyweds
+@bg park
+[t] The new rules do not only close doors. Products for young people are on the way.
+[t] A loan that lets young buyers repay in amounts close to monthly rent is planned for January. It is worth 3 trillion won a year for two years.
+[t] A new guarantee will support deposits and monthly rent together. Check the interest and terms again once it is launched.
+Interest rates on these products had not been announced when this was written.
+Young people outside the capital area, or with low incomes, can also get help with part of the interest.
+[t] A rule that left some couples worse off after marriage was fixed as well. A couple can now apply on the strength of one partner's income.
+[x] The government-backed Bogeumjari loan is open to couples earning up to 85 million won together, or where one partner earns up to 70 million won. The launch dates of the new products are marked as provisional and may change.
+
+== Two views of the rules
+@bg han
+[t] People disagree about these rules.
+[t] Supporters say debt must not push home prices higher. A home is a place to live first, and an investment second.
+[t] Critics say tenants may suffer more, because fewer homes for rent means higher deposits and rents.
+Frequent changes are a burden too. People who have made plans worry that the terms will shift halfway.
+Some add that tight lending leaves the market to those with cash. But if lending opens wide, household debt could swell again.
+[t] That is why many experts say steady building must go along with regulation. A home takes years to go from plan to front door.
+
+== Before you sign
+@bg palace
+[t] If you are looking for a jeonse home, take your time and check three things.
+[t] First, look at the property register to see how much debt is tied to the home. Next, find out whether the deposit can be insured.
+[t] Finally, on the day you move in, register your new address and get an official date stamp on the lease. This is the most basic way to protect a deposit.
+If a price looks too low, or someone rushes you, be careful. Read the contract together with a person you trust.
+[t] Before buying, work out whether you could cope if interest rates rose. When repayments pass a third of your income, daily life often gets tight.
+A few minutes of checking can save years of worry.
+This is general information. For a real contract or loan, please check with a bank, a licensed agent, and a lawyer if needed.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? Are people without a home blocked from jeonse loans?
+[s] No. This limit is for people who own one home and do not live in it.
+? What happens to a jeonse loan I already have?
+[s] The bank will check the conditions when it falls due. If all three apply, extending it may be hard, so ask early.
+? Does a home rented to my parents count?
+No. Homes rented to direct family, such as parents or children, are excluded.
+? Should I buy a home in 2027?
+No one can time the market reliably. Ask first how long you will live there and whether you can handle the interest.
+? What about prices outside the capital area?
+One forecast sees a drop of 0.6 percent in 2027. Conditions differ widely, so check how many new homes are opening nearby.
+? Is jeonse better than monthly rent?
+[t] Compare the loan interest with the rent. If the interest is higher, or the deposit seems unsafe, monthly rent may be better.
+? What if the landlord does not return my deposit?
+[t] If it is insured, you can claim from the insurer. You can also have your right as a tenant registered by a court before you move out.
+? Will interest rates come down?
+Some expect a drop in the second half of 2027, but it is not certain. Prepare for a rise as well.
+? Can foreigners rent on jeonse?
+Yes. Loan and insurance terms differ, so check your visa status and lease period first.
+? What should we watch next?
+[st] Three things: loan interest rates, the number of jeonse homes on offer in Seoul, and whether the permit zones are extended again at the end of June.
+
+== The next horizon
+@bg sunrise
+[st] Before it is a number, a home is the place we return to at the end of the day.
+For a young couple it is a starting point, and for an older person it holds a lifetime of memories.
+Policy should keep that daily life in view.
+Rules change every year. Borrowing only what you can handle, and reading the contract closely, never goes out of date.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Herald Business, 2027 housing outlook | https://mbiz.heraldcorp.com/article/10978446 | 2026.12.23 | C
+@src S2 | Herald Business, Seoul jeonse prices and permit zones | https://mbiz.heraldcorp.com/article/10975035 | 2026.12.20 | C
+@src S3 | Herald Business, 2027 apartment move-ins | https://mbiz.heraldcorp.com/article/10975641 | 2026.12.21 | C
+@src S4 | Financial Services Commission, housing finance measures 2 | https://fsc.go.kr/no040000?cnId=3374 | 2026.08.13 | A
+@src S5 | Korea Policy Briefing, housing finance measures 3 | https://www.korea.kr/news/policyNewsView.do?newsId=148970396 | 2026.08.21 | A
+@src S6 | SBS News, Seoul apartment prices fall for four weeks | https://news.sbs.co.kr/english/endPagePrintPopup.do?news_id=N1008909190 | 2026.12.24 | C

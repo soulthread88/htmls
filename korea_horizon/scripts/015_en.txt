@@ -1,0 +1,126 @@
+제목: Between China and Japan: Korea's Position
+쇼츠 제목: Will China Reopen to Korean Films and Games?
+스레드 제목: Two Neighbors Quarrel. Where Does Korea Stand?
+소개: Today, we look at the position South Korea is finding between China and Japan, two neighbors at odds, using data published up to December 29, 2026.
+쇼츠 소개: South Korea and China reached a major agreement in November. Here is what changes and what remains.
+스레드 소개: Today, we look at what South Korea can gain, and what it must watch, while China and Japan quarrel, using data published up to December 29, 2026.
+설명: In 2026 South Korea effectively concluded a services and investment deal with China after eight years and eight months, and agreed to share natural gas with Japan. What it gained between two quarreling neighbors, and what is left to do.
+태그: Korea China relations, Korea Japan relations, hallyu ban, Korea-China FTA, shuttle diplomacy, CPTPP, rare earths, KoreaHorizon
+X: In 2026 South Korea effectively concluded a services deal with China and agreed to share gas with Japan. Where does it stand between two quarreling neighbors?
+기준일: December 29, 2026
+
+== A busy year with the neighbors
+@bg night
+[t] South Korea's diplomacy in 2026 began with visits to both of its neighbors.
+[t] In early January, the South Korean president made a state visit to Beijing, the first in nine years. Days later he met Japan's prime minister in Nara.
+@num 3 | Korea-China summits in about a year | S3 ;; First in 9 years | State visit to China by a South Korean president | S1
+[t] In May, Japan's prime minister came to Andong, in South Korea's southeast. In November, the leaders of South Korea and China met again in Shenzhen, China.
+[t] So South Korea saw a great deal of both countries. Yet China and Japan were not getting along with each other.
+@term Shuttle diplomacy | Leaders of two countries take turns visiting each other. The name comes from a weaver's shuttle moving back and forth.
+[t] Moving closer to one side can upset the other. South Korea had to weigh the order of each visit and every word.
+[h] Picture two neighbors who are not speaking to each other, while you stay friendly with both.
+[x] The number of meetings shows the temperature of a relationship, not its results. What was different in 2026 was the start of lasting structures, such as regular ministerial talks and treaty texts, that can outlive any one government.
+
+== A deal after eight years and eight months
+@bg crossing
+[s] The most striking result came on November 18 in Shenzhen.
+[s] South Korea and China declared that they had effectively finished the second stage of their free trade agreement, on services and investment. The talks had taken eight years and eight months.
+@bar Korea-China trade, 2025 | billion dollars | S2 ;; Goods=272.9 ;; Services=33.8*
+[s] Until now, their trade was mostly in goods. Goods trade reached 272.9 billion dollars in 2025, but services came to only 33.8 billion.
+[s] The deal opens a wider road for services such as tourism, law and entertainment.
+[s] China promised not to treat Korean films and games worse than those of other countries when it reviews them.
+[s] From around 2016, Korean shows and concerts largely disappeared from China. Many hope the door will now open for the first time in ten years.
+[s] It is not finished, though. The text must be polished and signed, and South Korea's parliament must approve it. Some expect a real opening to take time.
+@term The hallyu ban | An unofficial limit that China is widely believed to have placed on Korean entertainment. It followed the 2016 decision to place a US missile defense system in South Korea.
+[s] China is a huge market. But its own films and games have grown a great deal, so past popularity will not return by itself.
+[h] It is like adding a lane for people and culture to a bridge that only carried goods.
+[x] The deal lists only the areas that stay closed and opens the rest, and it stops either side from rolling back what it has opened. Still, equal treatment only levels the starting line of a review. It does not remove the review itself.
+
+== Sharing gas with Japan
+@bg ship
+[t] With Japan, cooperation grew closest to everyday life.
+[t] In the spring of 2026, war in the Middle East made it harder to bring in oil and natural gas. Both countries import nearly all of their energy.
+[t] In March, Korea Gas Corporation and Japan's largest power producer agreed to lend each other gas when supplies run short. In December, the two governments agreed to share information and act together in a crisis.
+[t] If gas runs short in winter, heating and power bills go up. So this promise is diplomacy, and household budgeting too.
+[t] The two are also looking for joint work in artificial intelligence and chips. They are rivals, but more problems are now too big to solve alone.
+[h] It is like two neighbors who agree to lend each other rice when one runs out.
+[x] How much a gas swap helps depends on how much cargo is free to change its destination. A memorandum is not a binding contract, so detailed rules on price and priority in a real emergency still have to follow.
+
+== Why the two neighbors quarrel
+@bg gov
+[t] So why did China and Japan drift apart?
+[t] In November 2025, Japan's prime minister suggested that a crisis over Taiwan could also threaten Japan's own safety. China strongly objected, calling it interference in its affairs.
+[t] China told its people to avoid traveling to Japan and again blocked Japanese seafood. In January 2026, it banned exports to Japan of goods that could have military uses.
+[t] Japan said the step singled out one country, and asked China to withdraw it.
+[t] For South Korea, this cuts both ways. Some tourists come to Korea instead, but if parts and raw materials are blocked, Korean factories may stop too.
+@term Rare earths | Metals used in phones, electric cars and weapons. China produces much of the world's supply, so they often appear in trade disputes.
+[x] The gains are short, and supply shocks last long. Korean makers of parts and materials are tied to both countries, so overlapping controls raise the cost of finding other routes. Larger stocks and more suppliers are both needed.
+
+== What is still unsolved
+@bg han
+It is worth being honest here. Closer ties do not mean every problem is solved.
+[t] With Japan, disputes over history remain. Experts expect one or two clashes in a typical year, and say it matters that both governments keep them from spreading.
+[t] There is a tug-of-war in trade as well. South Korea hopes to join CPTPP, a free trade group around the Pacific. It needs Japan's consent.
+[t] Japan wants South Korea to lift its limits on seafood from around Fukushima. Many South Koreans still worry about safety.
+Trust in food cannot be settled by numbers alone. Test results need to be shared openly.
+There is homework with China too. It is unclear how far China will help on North Korea.
+China says it supports dialogue, but it has long said that its influence over North Korea is limited.
+@term CPTPP | A free trade agreement among countries around the Pacific, including Japan, Canada and Australia. Every member must agree before a new one can join.
+
+== Two ways to see the balance
+@bg palace
+People judge this kind of diplomacy in two ways.
+[t] Supporters call it practical. Keep security ties with the United States, they say, and spread economic ties widely, so the country can stand even if one side shakes.
+[t] Critics say an unclear position cannot last. If large powers demand a choice, South Korea could lose the trust of both.
+Which view is right may depend on the moment. In calm times balance is a strength, but in a crisis clear promises may matter more.
+Both sides agree on one point. South Korea should not count on gains from the quarrel, and should prepare a table where all three countries can talk.
+[x] Experts advise against relying on benefits from China-Japan tension and urge preparation for three-way cooperation. Supply chains, disease control and disaster response, where politics is lighter, are seen as good places to start. They also suggest speeding up the CPTPP bid.
+
+== What changes in daily life
+@bg guard
+[st] Once the agreement takes effect, more Korean films and concerts may reach audiences in China. Tourism and small studios could find new customers.
+[st] Chinese services will also find it easier to enter South Korea, so local companies must prepare for competition.
+With Japan, sharing oil and gas can soften the shock when prices suddenly jump.
+Cities that host a summit, like Andong, become known next door. That is when diplomacy turns into a local story.
+Young people are a strength as well. A love of each other's songs, food and comics does not cool easily, even when politics freezes.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? Is the ban on Korean entertainment over?
+[s] Not yet. China has promised fair treatment, and we will only see the difference once the agreement takes effect.
+? When will the Korea-China deal begin?
+[st] No date has been announced. Signing and approval by parliament come first.
+? Is South Korea on China's side or Japan's?
+[t] The government has said it will not choose one side, and will work with both according to the national interest.
+? Could China and Japan go to war?
+No one can say for sure, but some experts note that private exchanges resumed in 2026. The two economies are closely tied.
+? How does the United States see this?
+It values security cooperation with South Korea and Japan. Seoul aims to keep the alliance while steadying ties with China.
+? Will seafood from the Fukushima area return to Korean shops?
+Japan is asking for it, but nothing has been decided. Many say public trust in safety must come first.
+? What would joining CPTPP bring?
+More places to sell exports. Farming and fishing could face stronger competition, so support would be needed.
+? Does this help with North Korea?
+[t] China says it supports efforts toward dialogue. But little can change unless North Korea and the United States also move.
+? Which countries send the most tourists?
+China and Japan are the biggest guests. That is why these ties matter for local economies.
+? What should we watch in 2027?
+[st] Three things: the signing of the Korea-China deal, the next summit with Japan, and whether China and Japan sit down together again.
+
+== The next horizon
+@bg sunrise
+[st] We cannot choose our neighbors. But we can choose how to live with them.
+The coming year will test that choice more than once, in trade, in security and in daily life.
+Good diplomacy means having someone to call in an emergency, and a date to meet again even after a quarrel.
+South Korea does not have to be stuck between two countries. It can be the one that connects them, if it builds a record of promises kept.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Herald Business, 2026 summit diplomacy with China and Japan | https://biz.heraldcorp.com/article/10967060 | 2026.12 | C
+@src S2 | The Korea Economic Daily, second-phase Korea-China FTA | https://www.hankyung.com/article/2026111855971 | 2026.11.18 | C
+@src S3 | Korea Policy Briefing, Korea-China summit | https://www.korea.kr/news/policyNewsView.do?newsId=148976000 | 2026.11.18 | A
+@src S4 | The Kyunghyang Shinmun, Korea-China summit analysis | https://khan.co.kr/article/202611181907001 | 2026.11.18 | C
+@src S5 | The Kyunghyang Shinmun, Andong Korea-Japan summit | https://www.khan.co.kr/article/202605191944001 | 2026.05.19 | C
+@src S6 | Herald Business, Korea and Japan agree to share LNG | https://mbiz.heraldcorp.com/article/10974212 | 2026.12.18 | C
+@src S7 | Asan Institute, China-Japan tensions and Korea | https://asaninst.org/data/file/s1_1/222742fa858281cd85cc5db0e71d3150_kjP7JsQ4_a9767d232a82c97dd01eade23274dc75cf206e8f.pdf | 2026.01.21 | B
+@src S8 | Daum News, CPTPP and supply chain cooperation | https://v.daum.net/v/20260115043356894 | 2026.01.15 | C

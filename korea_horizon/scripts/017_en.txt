@@ -1,0 +1,127 @@
+제목: K-Content After the Drama Boom
+쇼츠 제목: Why Is Korea Making Fewer Dramas?
+스레드 제목: K-Content Is Popular. Is It Making Money?
+소개: Today, we look at why people in South Korea speak of a crisis in the entertainment the world loves, and what may follow the drama boom, using data published up to December 29, 2026.
+쇼츠 소개: Korean dramas are loved around the world, yet South Korea is making fewer of them. Here is why.
+스레드 소개: Today, we look at whether the popularity of Korean entertainment is turning into income and jobs, using data published up to December 29, 2026.
+설명: South Korea's content exports are estimated at $15.55 billion in 2026, yet drama production has fallen about 18 percent in three years. Growth in film, music and games, who owns the rights, and the tasks for 2027, in numbers.
+태그: K-content, K-drama, webtoon, K-pop, Korean games, Netflix Korea, intellectual property, hallyu, KoreaHorizon
+X: South Korea's content exports are at a record, but it is making fewer dramas. Among the world's top 50 licensing companies, none is Korean.
+기준일: December 29, 2026
+
+== A record, by the numbers
+@bg tower
+[s] South Korea's content industry appears to have set another record in 2026.
+@num 174.4 trillion won | Estimated content industry sales, 2026 | S1 ;; $15.55 billion | Estimated content exports, 2026 | S1 ;; 35% | Overseas viewers who watch Korean titles | S3
+[s] The Korea Creative Content Agency estimates sales of 174.4 trillion won and exports of $15.55 billion for the year.
+[t] The share of overseas viewers who watch Korean dramas and films at least sometimes grew from 22 percent in 2020 to 35 percent in 2025. That is more than one in three.
+@bar Growth by field, first half of 2026 | % | S1 ;; Film=38.9* ;; Music=22.8 ;; Games=19.3 ;; Comics and characters=6.8
+[t] Film, music and games all grew by double digits. Film rose fastest, as audiences returned to theaters.
+[s] But broadcasting and video, which includes dramas, shrank by 4.3 percent. The field that led the Korean Wave moved the other way.
+@term Intellectual property (IP) | The right to use something people create, such as a story, character or song. Whoever holds it also earns from products and sequels.
+[h] It is like a restaurant whose total sales went up while its most famous dish sold less.
+[x] The 2026 figures are estimates released in December, not final statistics. Sales are up 15.4 percent and exports 17.4 percent from 2022, so spread over four years the growth is fairly gentle.
+
+== The world watches, but fewer are made
+@bg night
+[s] South Korea makes fewer dramas every year.
+@bar Korean dramas made per year | titles | S2 ;; 2022=141 ;; 2023=123 ;; 2025 estimate=115*
+[s] There were 141 dramas in 2022, 123 in 2023, and about 115 in 2025.
+[s] The biggest reason is cost. As local makers compete with global streaming services, actors' fees and production bills have climbed.
+[s] That makes every new show a bigger gamble.
+[s] Meanwhile, broadcasters are earning less. Their advertising income fell 12.8 percent in 2025, to about 2 trillion won.
+[t] Global services ordered less too. In the two years to mid-2025, their orders for Korean programs fell 43 percent.
+[t] When fewer dramas are made, it is not only actors who suffer. Writers and camera, lighting and costume crews lose work as well.
+[t] New faces also have less room to grow. The more a drama costs, the more its makers look for famous actors and writers.
+@term OTT | Services that show films and dramas over the internet. Netflix and South Korea's TVING are examples.
+[s] Broadcasters now fill more empty slots with reruns of older shows.
+[h] The price of ingredients jumped but customers paid the same, so the restaurant cut its menu.
+[x] Counts differ by source. A producers' group says output fell about 30 percent, from 141 titles in 2022 to just over 100 in 2024. If spending per title rises, total investment may fall less than the number of titles, so both should be read together.
+
+== Who owns the rights?
+@bg crossing
+[st] The deeper problem is rights. When a show succeeds, who keeps the reward?
+[s] If a foreign company pays for everything and takes the rights, the Korean studio earns its fee, and that is the end.
+@num 32 | US companies in the top 50 licensors | S2 ;; 7 | Japanese companies | S2 ;; 0 | Korean companies | S2
+[st] Among the world's 50 largest companies that earn from characters and products, 32 are American and 7 are Japanese. None is Korean.
+[t] KPop Demon Hunters, an animated film full of Korean culture, was loved around the world. But the right to sell its products belongs to an American company.
+[t] Others see it differently. Without foreign investment, they say, production would have fallen even more, and fewer people would know these stories.
+One industry review said Netflix directly owned the rights to under 15 percent of the Korean titles it handled. Every contract is different.
+[s] Even after a big hit, then, little money stays with the studio for its next show. It has to go looking for funding again.
+[h] You baked the bread everyone loves, but the shop's name and the recipe belong to someone else.
+[x] Owning every right is not always better. Giving up rights in return for passing on the risk can protect a small studio. The key lies in clauses on bonuses for success and on sharing sequels and merchandise.
+
+== One story, many lives
+@bg hanok
+[t] The word heard most often about what comes next is connection. One story can grow into many forms.
+[t] The Trauma Code, a drama based on a webtoon, is a good example. When the drama became a hit, views of the original comic jumped 68 times.
+[t] Solo Leveling began as a web novel, then became a webtoon, an animated series and a game.
+[t] If one version fails, the story can live again in another. Fans stay longer, too.
+[t] Songs work the same way. A tune from a drama becomes a hit, and fans who come for the singer's concert try the food as well.
+Traditional culture is fresh material. Hanbok, folk paintings and old tales are finding new life in today's songs and games.
+@term Webtoon | A comic made to be read by scrolling down on a phone. It began in South Korea and spread to many countries.
+[x] The agency's first keyword for 2027 is "Biz Matrix", the skill of earning by linking genres, platforms, fans, goods, technology and finance. So far, only some companies have experience in trading rights.
+
+== Artificial intelligence and short videos
+@bg gov
+[t] The way shows are made is changing as well. Artificial intelligence draws backgrounds, translates, and helps with editing.
+[t] Many hope it will cut costs. But no one should use an actor's face and voice, or a writer's words, without permission.
+Dramas only a minute or two long are growing quickly. They are easy to watch on the way to work and cheap to make.
+In China, one count found that most short dramas are now made with help from artificial intelligence. To compete with countries that make a lot very fast, South Korea will have to rely on the depth of its stories.
+It is a chance for small companies too. With a good idea, they can reach the world without a large studio.
+Some experiences and feelings can only be written by people. Technology shines brightest when it helps to tell those stories.
+
+== China's market may reopen
+@bg ship
+[t] There is a new opportunity as well. In November 2026, China promised not to discriminate against Korean films and games.
+[t] A huge market, mostly closed for nearly ten years, may open again. But the deal still has to be signed and approved, so change will take time.
+Hope alone is not a plan, and rushing in unprepared could repeat old mistakes. Relying on one country is risky. South Korea needs to build evenly on its fans in Southeast Asia, the Middle East and Latin America.
+Many Korean works have never been sold abroad. One research firm says about 45 percent of Korean video titles are not available overseas.
+
+== Should the state help?
+@bg han
+People disagree about how much the government should do.
+[t] Drama groups have asked for 1 trillion won in investment over five years. Once production stops, they say, it is hard to start again.
+[t] Critics reply that money from taxes does not make people love a show. Staying competitive, they say, is the companies' job.
+Both views deserve a hearing. If support is given, showing who was chosen, and why, will earn trust.
+Some suggest tax cuts instead of cash, or help for small studios to keep their rights.
+[x] The request is 200 billion won a year for five years. Forty mid-budget dramas of 12 episodes, at 800 million won each, would cost about 400 billion won a year, with the state covering half. The government's 2027 draft cut the broadcasting budget from 91.8 to 87.3 billion won.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? Is the Korean Wave coming to an end?
+[s] Not by the numbers. Exports and overseas audiences are growing. The worry is about the future, because fewer dramas are being made.
+? What changes for viewers when fewer dramas are made?
+[t] There may be fewer new titles and more shows that feel alike. Reruns and short dramas fill the gap.
+? Has Netflix been good for Korean content?
+[t] It brought investment and opened the world market. It also pushed up costs, and studios often gave up rights.
+? How are South Korea's own streaming services doing?
+TVING had its first profitable quarter in the second quarter of 2026, then lost money again in the third. It is still finding its feet.
+? Which field exports the most?
+Games have long been the largest. Music has been growing quickly in recent years.
+? Is K-pop still growing?
+[t] Yes. Music exports rose 32.4 percent in 2025, and the field kept growing by double digits in the first half of 2026.
+? Will artificial intelligence replace writers and actors?
+Some tasks will shrink, but moving the heart is still human work. Rules on consent and fair pay are needed.
+? What do small studios need to survive?
+Contracts that let them keep at least some rights, and ways to sell to several countries at once.
+? Can viewers help?
+[t] Watch on official services and tell people about shows you enjoy. Illegal sites take away the money for the next one.
+? What should we watch in 2027?
+[st] Three things: whether drama output recovers, whether Korean companies hold more rights, and whether China's market really opens.
+
+== The next horizon
+@bg sunrise
+[st] The world already loves Korean stories. Now the people who make them need to be able to keep going.
+[st] Behind each drama are hundreds of people whose names you never hear.
+Applause should become a paycheck, and a paycheck the next show. What comes after dramas may not be a new genre, but building that road.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | ZDNet Korea, 2026 content industry review | https://zdnet.co.kr/view?no=20261210151310 | 2026.12.10 | C
+@src S2 | Sidae, K-content exports and production | https://www.sidae.com/article/2026101012595556435 | 2026.10.10 | C
+@src S3 | Yonhap via Korean Center, fewer productions and investment | https://www.koreancenter.or.kr/news/articleView.html?idxno=1456565 | 2026.12 | C
+@src S4 | Asia Business Daily, seminar on the content crisis | https://view.asiae.co.kr/en/article/2026121516595414611 | 2026.12.15 | C
+@src S5 | Digital Daily, joint press conference by drama groups | https://www.ddaily.co.kr/page/view/2026110415050318924 | 2026.11.04 | C
+@src S6 | Financial News, call to restore drama output | https://www.fnnews.com/news/202611041510216178 | 2026.11.04 | C
+@src S7 | The Korea Economic Daily, second-phase Korea-China FTA | https://www.hankyung.com/article/2026111855971 | 2026.11.18 | C

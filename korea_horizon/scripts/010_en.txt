@@ -1,0 +1,120 @@
+제목: Korean Technology at CES 2027
+쇼츠 제목: Korea Won Over Half the CES Awards. Real Skill?
+스레드 제목: Korean Robots Head to Las Vegas. What's New?
+소개: Today, we look at what South Korean companies are taking to CES, the technology show that opens in Las Vegas on January 6, 2027, using data published up to December 29, 2026.
+쇼츠 소개: South Korean companies won more than half of the innovation awards at CES, the world's largest technology show. Here is what that means.
+스레드 소개: Today, we look at the Korean technology to watch at CES 2027, and the work still to be done, using data published up to December 29, 2026.
+설명: CES runs from January 6 to 9, 2027, with 542 companies in the Korean pavilion. South Korea took 231 of the 398 innovation awards announced in the first round. Robots, AI, technology that helps older people, and the homework that remains.
+태그: CES 2027, robots, humanoid, physical AI, Samsung, LG, Kia, Korean startups, KoreaHorizon
+X: Korean companies won 231 of the 398 innovation awards announced for CES 2027. But awards and sales are not the same thing.
+기준일: December 29, 2026
+
+== The world meets in Las Vegas
+@bg crossing
+[s] Every January, new technology from around the world gathers in Las Vegas. The event is called CES.
+@num Over 4,100 | Companies taking part in CES 2027 | S1 ;; 542 | Companies in the Korean pavilion | S1 ;; 60 years | Since it began in New York in 1967 | S8
+[s] In 2027, it runs from January 6 to 9. More than 4,100 companies will be there, 542 of them in the Korean pavilion.
+[t] It began as a place to show off radios and televisions. At sixty, it brings together robots, artificial intelligence, cars and health technology.
+[t] The Korean pavilion has grown. Agencies that used to go separately now stand together under one name, "Korea."
+[t] Behind the bright lights, business is being done. The head of a small firm meets a buyer from abroad, swaps cards, and has five minutes to explain the company to investors.
+So CES is a spectacle, but also a doorway to the world market. Some firms began selling abroad after making their name here.
+@term CES | The world's largest electronics and technology show, held in Las Vegas each January. It is where many new products are seen first.
+[h] It is like a great market day for inventors, where they lay out new goods and bargain with customers.
+[x] The show floor covers about 267,000 square meters, 10.4 percent more than a year before. The number of exhibitors is still below the 4,419 of 2020. Samsung exhibits in a hotel rather than the main halls, and neither SK Group nor Hyundai Motor has a large group pavilion.
+
+== Winning the awards
+@bg tower
+[s] Before the doors even opened, South Korea had made its name through awards.
+@bar Innovation awards, first round | awards | S3 ;; South Korea=231* ;; United States=57 ;; China=44 ;; Hong Kong=18
+[s] Of the 398 awards announced in the first round, 231 went to Korean companies. That is nearly six in ten.
+[s] They also took 30 of the 46 top prizes, given to the best score in each category.
+[t] It was not only the giants. Many of the 174 winners are small firms and universities whose names few people know.
+[s] But let us pause here. Do many awards mean many sales? Not necessarily.
+[t] Companies apply for these awards themselves. In South Korea, the government and local agencies give a lot of help with applications, so there are more chances to win.
+[t] An award is a first step that shows ability. The real report card arrives a year later, in the form of orders.
+[h] It is like a restaurant that sweeps a cooking contest. Now we need to see whether customers pay and come back.
+[x] The first results came out on November 9, 2026, and the full list is due in early January. Counts of top prizes differ a little depending on when and how they were made. Korean winners rose from 131 companies at CES 2025 to 168 in 2026 and 174 in 2027.
+
+== Robots on two legs
+@bg night
+[s] The star of CES 2027 is the robot. AI that used to answer in words now has a body and moves.
+[s] Samsung is expected to show a human-shaped robot of its own for the first time. It has not yet given a name or details.
+[s] LG's robot, CLOiD, used to roll on wheels. This time it is due to appear walking on two legs.
+[t] Kia will show robots that carry goods, and a vehicle whose body can be swapped. It could take passengers by day and parcels by night.
+[t] A robot needs hands and eyes. LG Innotek is bringing around 40 parts that serve as them, and Hyundai Mobis will show the devices that move the joints.
+[t] So when will a robot do the housework? LG plans to start with factories and public places, and to reach homes around 2030.
+[t] For now, they are expensive and slow. Picking up a cup takes them longer than it takes us. They must also prove that they will not fall over near children or older people.
+@term Humanoid | A robot with a head, arms and legs, shaped like a person. It can use the same spaces and tools that people do.
+[h] AI had only a clever head. Now it is being given hands and feet.
+[x] Among robotics exhibitors, about 35 percent are Chinese, 28 percent American and 15 percent Korean. Of 42 companies showing humanoids, 25 are Chinese. China leads in low-priced finished robots, so South Korea hopes to compete with precise parts and data from its factories.
+
+== Technology for older people
+@bg hanok
+[s] Not everything is big and shiny. Some of it is close to daily life.
+[s] A small Korean company, Rebodis, won in three categories with a knee-support robot worn under clothes. It helps people whose knees hurt when they walk.
+[t] Another firm makes a display that blind people can read with their fingertips. This time, it helped design a device for use in self-driving taxis.
+[t] A robot that carries heavy materials on building sites won as well, and so did a vest that inflates when a worker falls. This is technology that keeps people from getting hurt.
+[t] The worries of an aging country are turning into a new industry. If these products are used and improved at home first, Japan and Europe will need them too.
+[t] But good technology is of no use if people cannot afford it. How health insurance or local governments will help has to be settled as well.
+[h] They are building robots with the same care that once went into making a back scratcher for a grandparent.
+[x] By category, AI leads the Korean winners with 30 awards, or 13 percent, and others are spread across construction, workplace safety and accessibility. To be sold as a medical device, a product needs clinical data and approval in each country, so it can take years to go from award to income. Having the public sector as a first customer shortens that gap.
+
+== Homework behind the glitter
+@bg han
+[s] The homework is clear too. South Korea builds the body of a robot well, but still relies heavily on others for the brain.
+[t] Experts say the country is behind in the AI models at the root of everything, and in general-purpose robot bodies.
+[t] Founders of award-winning firms agree that hardware is still the obstacle. They need motors that are light and strong, and batteries that last.
+[t] Optimists point out that few countries have car, chip and appliance factories all at once. The data gathered there is a great asset.
+[t] Others say that many small firms wear themselves out going from show to show. Each trip is costly, and without a contract nothing remains.
+[t] So what comes afterward matters more: calling the people they met, finding a place to test the product, and putting each failure into the next version.
+[x] When support is judged by the number of awards, effort goes into applying for more of them. Contracts, sales and repeat orders a year later should be tracked too. Liability insurance and safety standards for robots, and rules for sharing factory data, need to be ready before the market grows.
+
+== What will change for us?
+@bg park
+[st] So what will reach our homes first?
+Appliances will come before human-shaped robots. A refrigerator suggests a meal from what is left inside, and a washing machine recognizes the fabric.
+[t] Televisions turn as clear as glass, and car windows become screens. It is impressive, but it is fair to ask whether we need it.
+[t] Jobs will change too. Robots will carry heavy things, and more people will be needed to repair and train them.
+[t] The most important question is who the technology is for. If people who struggle with small print, or who are new to machines, can use it, then it is good technology.
+When you buy a new machine, ask where it can be repaired. A good product is one you can use for a long time.
+We should also check where personal information goes. As more eyes look into our homes, we must be able to turn them off.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? Can anyone go to CES?
+It is meant for people who work in technology or trade, so it is not easy for the general public to get in. Many presentations can be watched online.
+? What is the innovation award?
+[s] It is given by the American association that runs the show, for design and engineering. Only products that apply are judged.
+? How much does a humanoid robot cost?
+Most are not on sale yet, or are sold only to companies. It will take some years for prices to come down.
+? Will robots take our jobs?
+[t] Some jobs will shrink and others will appear. What matters most is giving people the chance to learn while things change.
+? Is China ahead in robots?
+In price and variety, yes. In precise parts and fitting robots to factories, South Korea can compete.
+? Can small Korean firms get help?
+Yes. The trade agency KOTRA, the startup agency and regional technology centers help with fees and interpreters.
+? Can I buy a knee-support robot now?
+It depends on the product. Check whether it is approved as a medical device, and ask your doctor whether it suits you.
+? How can a student learn about robots?
+Mathematics and physics are the foundation. There are also many clubs and contests where you can build one from cheap parts.
+? Why are robot hands so important?
+Because most human work is done by hand. Holding an egg without breaking it is still one of the hardest tasks.
+? What should we watch next?
+[st] Three things: whether robots can do new tasks and not only rehearsed ones, how many are sold, and whether the award winners are still here a year later.
+
+== The next horizon
+@bg sunrise
+[st] Sixty years ago, people marveled at a radio. Today, we marvel at a robot that walks.
+[s] An award-winning idea becomes real innovation only when it is used in our kitchens, hospitals and factories.
+Good technology does not push people aside. It holds them up. An arm that steadies someone who is about to fall would be a fine thing for South Korea to show the world.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Korea Report, Korean exhibits at CES 2027 | https://www.koreareport.co.kr/news/articleView.html?idxno=56327 | 2026.12.23 | C
+@src S2 | Business Plus, robots from Samsung, LG and Kia | https://www.businessplus.kr/news/articleView.html?idxno=122055 | 2026.12.24 | C
+@src S3 | Work Today, 231 innovation awards | http://www.worktoday.co.kr/news/articleView.html?idxno=93780 | 2026.12.15 | C
+@src S4 | Platum, startups that won awards | https://platum.kr/archives/298174 | 2026.11 | C
+@src S5 | SME Today, the winning technologies | http://www.sbiztoday.kr/news/articleView.html?idxno=27697 | 2026.12.14 | C
+@src S6 | Seoul Economic Daily, physical AI and hardware | https://m.sedaily.com/article/20131778 | 2026.12.29 | C
+@src S7 | RocketPunch, the gap in core technology | https://www.rocketpunch.com/discover/120121?list=true | 2026.12.25 | C
+@src S8 | Unicorn Factory, CES at 60 | https://www.unicornfactory.co.kr/article/2026121513253053921 | 2026.12 | C

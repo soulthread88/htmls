@@ -1,0 +1,128 @@
+제목: One Year of Korea's AI Basic Act
+쇼츠 제목: Made With AI? Do You Have to Say So in Korea?
+스레드 제목: One Year of Korea's AI Law. Has Life Changed?
+소개: Today, we look at what South Korea's law on artificial intelligence has changed in its first year and what it means for ordinary people, using data published up to December 29, 2026.
+쇼츠 소개: South Korea has a law that says pictures and text made by AI must be labeled. Does that include you? Here is the short version.
+스레드 소개: Today, we look at what has changed and what is still unsettled one year after South Korea's AI law began, using data published up to December 29, 2026.
+설명: South Korea's AI Basic Act took effect on January 22, 2026. Labels on AI content, high-impact AI, the delay on fines, and the changes discussed at a public hearing in December, explained in plain words.
+태그: AI Basic Act, Korea AI law, deepfake, AI labels, AI regulation, high-impact AI, digital safety, South Korea, KoreaHorizon
+X: No fines had been reported under South Korea's AI law by September 2026. Instead, 1,207 questions had reached the government's help desk.
+기준일: December 29, 2026
+
+== A law turning one
+@bg gov
+[s] The world is full of pictures and voices made by artificial intelligence. South Korea has a law for that.
+@num January 22, 2026 | The day the AI Basic Act took effect | S4 ;; Up to 30 million won | The highest fine | S4 ;; 1,207 | Questions sent to the help desk by September | S1
+[s] It is called the AI Basic Act. It took effect on January 22, 2026, and will soon be one year old.
+[s] It has two main ideas. If you use AI, say so. And if AI can strongly affect someone's life, take extra care.
+[t] Few places in the world have a law in force that covers AI as a whole. Along with Europe, South Korea was early.
+[t] That also meant doing many things for the first time. Companies and the government spent the year asking, answering and finding their way.
+[t] In the first week alone, 132 questions poured in. Two months later it was 44 a week. People were slowly getting used to it.
+@term AI Basic Act | A law that helps the AI industry grow while setting out what companies must do so that people can use AI with confidence.
+[h] It is like putting up the first traffic lights and signs on a brand-new road.
+[x] The law combines support for industry with regulation. The European Union sorts AI by level of risk, with bans and duties for each. South Korea sets duties along three lines: transparency, high-impact AI, and very powerful AI.
+
+== "This picture was made by AI"
+@bg night
+[s] First, labels. Services that create text, images or video with AI must tell people so.
+[s] Deepfakes, which look like real people, must be marked so clearly that anyone can tell.
+[s] So would a grandmother be fined for decorating a photo of her grandchild with AI? No.
+[s] The duty falls on companies that sell products or services using AI. People using it at home are not covered.
+[t] The same goes for a school project or an invitation to a family party. You can use AI pictures freely.
+[t] Labels were also what companies asked about most. Half of the questions in the first two months were about how to show them.
+@bar Questions in the first two months | % | S3 ;; How to label=51* ;; Is it high-impact?=19.6
+[t] For works where mood matters, such as cartoons or games, the notice can come at the beginning or the end. There are also invisible marks that only a machine can read.
+[t] But a label can be cropped out, or lost when someone films the screen. So do not rely on labels alone. A little doubt is healthy.
+@term Deepfake | Video or sound in which AI makes a person's face or voice look and sound real.
+[h] It is like listing the ingredients on a food package, but for pictures and videos.
+[x] Ordinary people still answer to other laws. False advertising, harmful fake information and sexual deepfakes each have their own rules, and some are crimes. The grace period in the AI Basic Act does not apply to them.
+
+== AI that shapes a life
+@bg crossing
+[t] The second idea is high-impact AI. This is AI used to diagnose illness, decide on loans, or choose who gets a job.
+[t] When it gets something wrong, a person's life can change. So companies must check for risks, explain the reasons, and keep a human watching.
+@num 16 | Requests the government reviewed by September | S6 ;; 2 | Judged to be high-impact | S6 ;; 0 | Fines reported by September | S6
+By September, the government had reviewed 16 requests and found only 2 to be high-impact. Both were face recognition for criminal investigations.
+[t] Some people think that is too few. If the definition is too narrow, those who need protection could be left out.
+[t] Imagine being refused a loan and hearing only, "The computer decided." You should be able to ask why.
+@term High-impact AI | AI that can strongly affect a person's life, safety or rights. It includes areas such as medicine, hiring and loans.
+[x] Being on the list of fields is not enough. The effect on life, safety or basic rights must be serious. Whether a person makes the final decision, and whether it can be reversed, are central, so records from the design stage matter.
+
+== Why no fines yet?
+@bg tower
+[s] By September, there had been no report of any company being fined under this law.
+[s] The government promised to guide companies before punishing them, for at least one year. This is called the grace period.
+[s] That year is up on January 22, 2027. As of December 20, there was still no decision on extending it.
+[t] Business groups and startups want more time. They say following the rules takes people and money, while the rules themselves are still blurry.
+[t] Civic groups see it differently. Harm is happening now, they say, and a law that is always postponed is no law at all.
+[s] One thing is easy to misunderstand. Fines were delayed, not the duty. The duty to label is already in force.
+[h] It is like a new traffic light where, for the first year, the police officer explains instead of writing a ticket.
+[x] The grace period is a government policy, not part of the law. Serious cases of injury or rights violations can still be investigated. Failing to label leads first to an order to fix it, and a fine follows only if the order is ignored.
+
+== What may change
+@bg palace
+[s] On December 18, the government held a public hearing and said it plans to revise the law.
+[t] First, it wants hospitals, banks and employers that make important decisions with AI to share responsibility. They would have to tell patients and applicants in advance.
+[t] Second, the duty to mark deepfakes would reach people who post them as part of their work, not only those who make them.
+[t] Third, companies with very powerful AI would have to report serious accidents to the government without delay.
+None of this is final. The government hopes to have a bill ready with the National Assembly in the first quarter of 2027.
+Changing a law often is a worry in itself. Companies may have to do the same work twice to keep up with new rules, so it is better to fix it well once.
+Industry worries that harmless uses will be caught too. Civic groups say the protection should be wider.
+[x] The plan divides companies into four types: those that develop models, build systems, provide products, and operate AI. The present split into developers and users makes it hard to see who is responsible. A panel of 49 experts met 49 times from March to draw it up.
+
+== How other countries do it
+@bg ship
+[t] The European Union wrote a stricter law, but has pushed back the start of its duties for high-risk AI. Companies said they needed more time.
+[t] In the United States, rules differ from state to state. China already requires labels on content made by AI.
+[t] No country can claim to have the perfect answer. If rules are too tight, technology leaves. If they are too loose, people get hurt.
+It would help if countries at least agreed on how to mark AI content, so that a label made in one place can be read in another.
+For South Korea's law to be a good example, its rules must be short and clear, so that even a small company can read them and act the same day.
+
+== What we can do ourselves
+@bg hanok
+[st] Even with a law, we need to protect ourselves. Please remember three things.
+[t] First, if a relative calls or sends a video asking for money in a hurry, hang up and call back. Both a voice and a face can be faked.
+[t] Second, when you see surprising news, check whether others are reporting it. If only one place says so, wait a little.
+Third, never tell an AI your ID number, your password or your bank account number.
+Children need to hear this too. Making a joke video with a friend's face is not a joke. It can leave a deep wound.
+It also helps to agree on a family password. It is the easiest way to check that it really is your grandchild.
+[h] A lock on the door works only if you also have the habit of not opening it to strangers.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? Do I have to label a picture I made with AI?
+[s] Not under this law, if it is a hobby. But saying so when you share it helps avoid misunderstandings.
+? What if I earn money on YouTube?
+It depends on the case. YouTube also has its own rules on labels. If it is a deepfake, always say so.
+? How much is the fine?
+The maximum is 30 million won. It depends on what was done and how many times.
+? Will enforcement start on January 22?
+[t] It has not been decided. The government is considering more time, so please check the announcements of the science ministry.
+? Do foreign companies have to follow it?
+Yes, if they serve people in South Korea. Large ones must name someone in the country to act for them.
+? Where can I report harm from a deepfake?
+In South Korea, call the police on 112, or 1366 for advice on digital sex crimes. Save the screen and the address first.
+? Can I tell whether a text was written by AI?
+There is no perfect way. Look for sources, and check that dates and names are right.
+? May I ask my hospital whether it uses AI?
+[t] Yes, you may. The planned changes would have hospitals tell you first.
+? Will this law slow down Korean AI?
+Some fear it will. Others say that a name for trustworthy technology will help Korean companies.
+? What should we watch next?
+[st] Three things: whether the grace period is extended, whether a revised bill appears, and what the first fine is for.
+
+== The next horizon
+@bg sunrise
+[st] Technology runs like a hare, and the law walks like a tortoise. Still, they have to travel the same road.
+[s] In the end, what the law wants is simple. People should be able to know what is real, and choose for themselves.
+A law that is one year old is still clumsy. But no child runs before learning to walk.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | DigitalToday, public hearing on the AI Basic Act | https://www.digitaltoday.co.kr/news/articleView.html?idxno=723857 | 2026.12.18 | C
+@src S2 | Sisa Journal-e, the grace period and Europe's delay | https://www.sisajournal-e.com/news/articleView.html?idxno=425423 | 2026.11.30 | C
+@src S3 | Etoday, support desk casebook | https://www.etoday.co.kr/news/view/2571288 | 2026.03.31 | C
+@src S4 | Guide to the AI Basic Act | https://kaiart.or.kr/ai-act/ | 2026.12.20 | C
+@src S5 | DigitalToday, extension under review (Nate) | https://m.news.nate.com/view/20261203n04059 | 2026.12.03 | C
+@src S6 | Core Today, high-impact AI reviews | https://core.today/blog/ai-basic-act-d111-2026 | 2026.10.03 | C
+@src S7 | Decent Law, AI labels and three laws | https://blog.decentlaw.io/ai-labeling-legal-risks | 2026.08 | C

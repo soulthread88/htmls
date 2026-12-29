@@ -1,0 +1,123 @@
+제목: How Far Can K-Food Go?
+쇼츠 제목: Korean Noodles Win. Do Korean Farmers?
+스레드 제목: The World Eats Korean Noodles. Who Gains?
+소개: Today, we look at how far Korean food has traveled around the world, and whether farmers and fishers at home share in the success, using data published up to December 29, 2026.
+쇼츠 소개: Korean instant noodles are selling fast around the world. So why are Korean farmers not smiling? Here is the short version.
+스레드 소개: Today, we look at noodles, seaweed and grapes going out into the world, and the homework left behind, using data published up to December 29, 2026.
+설명: South Korea exported $1.585 billion of instant noodles by October 2026, up 26.3 percent. Yet Korean ingredients make up around a tenth of them at most. The success of K-food and the work still to do, in numbers.
+태그: K-food, ramyeon, Korean noodles, gim, seaweed snack, Korean grapes, kimchi, food exports, KoreaHorizon
+X: South Korea sold $1.585 billion of instant noodles abroad in ten months. But at most about 10 percent of the ingredients are Korean.
+기준일: December 29, 2026
+
+== Korea in the world's kitchens
+@bg crossing
+[s] You can now find Korean noodles in a New York supermarket and a corner shop in Dubai.
+@num $11.88 billion | Food and farm product exports, January to October 2026 | S1 ;; 4.9% | Increase from a year earlier | S1 ;; $3.03 billion | Seafood exports in the same period | S4
+[s] By October 2026, South Korea had sold $11.88 billion worth of food and farm products abroad. That is a record.
+[s] Snacks, sauces, rice cakes and ready-cooked rice are also taking up more room on foreign shelves.
+[s] Seafood such as seaweed, tuna and oysters also set a record, passing $3 billion.
+[t] At first, the buyers were Koreans living abroad who missed the taste of home. Now they are people who have never set foot in the country.
+[t] They see an actor eating in a drama and try it for themselves. They film a spicy noodle challenge and send it to a friend. Word of mouth works better than advertising.
+[t] The idea that it is healthy helps too. Slowly fermented foods such as kimchi and soybean paste, and meals full of vegetables, are getting fresh attention.
+@term K-Food Plus | A figure that adds farm machinery, fertilizer and animal medicine to foods such as noodles, snacks and fruit.
+[h] It is like a small neighborhood kitchen opening a shop on the world's food street.
+[x] Agencies count differently. The farm ministry's total adds $2.81 billion of farm industry goods to $9.07 billion of food, and seafood is counted separately by the fisheries ministry. The trade agency combines food and seafood. That is why reports give different dates for passing $10 billion.
+
+== Noodles lead the way
+@bg night
+[s] Out in front, as ever, are instant noodles, known in Korean as ramyeon.
+@bar Exports of instant noodles | $100 million | S8 ;; 2024=12.4 ;; 2025=15.2 ;; 2026 to October=15.9*
+[s] In ten months, $1.585 billion worth was sold. That is more than in the whole of 2025.
+[s] China is the largest customer, followed by the United States. In Latin America, sales more than doubled.
+[t] They are cheap, they keep for months, and all you need is water. Where prices have gone up, noodles are a meal people can still afford.
+[t] On top of that, they have a character of their own: spice. Among many similar noodles, this is a taste you remember.
+Instant noodles began in South Korea in the 1960s as a way to fill empty stomachs. That humble meal has become a face of the country.
+Companies change the flavor for each country. They add cream where people are not used to spice, and change the ingredients where people do not eat pork.
+[t] But leaning on one product is risky. Fashions change, and more foreign companies are making something similar.
+[h] It is like a whole class becoming famous because of its most popular student.
+[x] Noodles made up about 17.5 percent of food exports to October. Sales to China rose 23.9 percent to $395.5 million, and to the United States 29.1 percent to $276.5 million. Noodles made in factories abroad are not counted as exports, so as local production grows, export growth may slow.
+
+== The quiet success of seaweed and grapes
+@bg ship
+[t] Behind the noodles are some quieter stars.
+@num $960 million | Seaweed exports to October 2026 | S4 ;; $100 million | Passed by grapes, a first for fresh produce | S1 ;; 177.3% | Growth in grapes sent to the United States | S5
+[t] Seaweed, called gim, is no longer only a side dish. It is a snack. Children abroad eat salty sheets of it instead of potato chips. Exports of the seasoned kind rose 8.7 percent.
+[t] Grapes became the first fresh farm product to pass $100 million. Seedless green grapes, eaten with the skin on, have reached large American stores.
+[t] Grapes and strawberries are grown in Korean fields. When they sell, much of the money goes back to farmers.
+But fresh fruit is hard to handle. A few days' delay spoils it, and every country has its own rules on insects and pesticides.
+[t] The sea is a worry as well. When the water gets warmer, seaweed does not grow well. More people want it, while there is less sea to grow it in.
+@term Seasoned gim | Seaweed roasted with oil and salt. It sells for more than plain dried sheets.
+[x] Total seaweed exports grew only 0.7 percent, as prices paused after a sharp rise and supply reached its limits. Seafood exports to the European Union grew fastest, by 36.6 percent. That market is strict about catch records and environmental labels.
+
+== Noodles smile, but do farmers?
+@bg han
+[s] Now for an uncomfortable question. Exports are at a record, but are Korean farmers smiling?
+@bar Korean ingredients in exported foods, highest estimate | % | S7 ;; Kimchi=97.4* ;; Chicken=95.1 ;; Biscuits=19.8 ;; Noodles=10.2
+[s] Only about 10 percent of what goes into the noodles is Korean, at the very most. Almost all the wheat comes from abroad.
+[s] However many are sold, very little reaches Korean wheat farmers. And 85 percent of food exports are processed products like this.
+[t] It is not simply that companies are to blame. Korean wheat is expensive and there is little of it. About eight in ten companies said they buy foreign ingredients because of price.
+[t] Kimchi is different. More than 90 percent of its ingredients come from Korean soil. When kimchi sells, cabbage and pepper farmers smile too.
+[s] Of course, noodles also support factory jobs and the firms that make packaging and seasoning. It becomes someone's pay, even if not a farmer's.
+[h] It is like a grand feast to which the owner of the rice jar was not invited.
+[x] Of the 19.05 million tons of ingredients used by food makers in 2024, 6.1 million were Korean, or 32 percent. If support is judged by export value alone, this link stays hidden. Some propose tracking the use of local ingredients, contract farming and what farmers are actually paid.
+
+== Rules at every door
+@bg gov
+[t] There are many doors on the way out to the world, and each has its own rules.
+[t] The United States charges tariffs. Europe looks closely at ingredients and packaging. Muslim countries may ask for halal certification.
+[t] Fakes are a headache too. Products with almost-correct Korean writing pretend to be from South Korea. Someone who eats a bad fake may never try the real thing.
+Keeping food fresh on a long journey is another problem. Without enough cold storage and ships, even good products sell for less than they are worth.
+For small firms, the doors are even higher, because paperwork and testing cost them as much as they cost a large company.
+This is where the government can help, by explaining each country's rules in plain words, and by handling tests and trademarks for them.
+@term Halal | Food made in a way that Islamic teaching allows. There are nearly 2 billion Muslims in the world.
+[x] Seafood exports to halal markets rose 20.3 percent to $210 million. In many countries, a trademark belongs to whoever registers first, so registration should come before exporting. One company's food safety problem can hurt the name of a whole country, so a shared response is needed.
+
+== Becoming a taste that lasts
+@bg palace
+[st] Fashions come fast and go fast. To last, a cuisine needs three things.
+[st] The first is a story. Italian pasta and Japanese sushi are culture as well as food. Korean food also needs to explain why it is eaten the way it is.
+[t] The second is restaurants. A taste puts down roots when there are noodles at home and a Korean restaurant down the street.
+[t] The third is ingredients from Korean soil. Rice cakes and rice wine made with local rice, or sauces made with local beans, are hard for others to copy.
+Farmers and companies can also agree in advance on what to grow. The farmer does not worry about finding a buyer, and the company gets good ingredients all year.
+There has to be a reason to pay a little more. A bag of seaweed that tells you which village it came from, and who grew it, gives people that reason.
+[h] The goal is not a restaurant people try once, but one they return to every week.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? Which Korean foods are most popular abroad?
+[s] It differs by country, but noodles, seaweed, dumplings and fried chicken do well. Frozen gimbap and spicy rice cakes are rising too.
+? Do Korean noodles sold abroad taste different?
+A little. Tastes differ, and so do the rules on ingredients.
+? When exports grow, do prices rise in South Korea?
+[t] They can. It happened with seaweed. As demand grew abroad, it became more expensive at home too.
+? Is it all right to eat instant noodles often?
+They are high in salt, so it is better to leave the soup. If you worry about blood pressure or your kidneys, talk to your doctor first.
+? Are there noodles made with Korean wheat?
+Yes, and they cost a little more. If more people look for them, wheat farming could recover.
+? Why doesn't kimchi sell as much as noodles?
+It keeps fermenting, so it is hard to ship, and the taste is new to many people.
+? I am a farmer in South Korea. Can I export?
+[t] It is hard alone, but possible through a cooperative. The state food trade corporation, known as aT, offers advice.
+? How can I spot fake Korean food?
+Check the maker and the country of origin. Odd Korean writing or no company name is a warning sign.
+? What will climate change do to Korean food?
+Apple orchards are moving north, and the season for seaweed is getting shorter. New varieties are urgently needed.
+? What should we watch next?
+[st] Three things: whether foods other than noodles grow, whether more Korean ingredients are used, and whether people who buy once come back.
+
+== The next horizon
+@bg sunrise
+[st] Food carries feelings even when words do not. A warm bowl of soup can turn a stranger from far away into a neighbor.
+[s] For Korean food to be loved for a long time, those who make it and those who grow it should both be smiling.
+We hope that bowl will hold more of the work of Korean farmers and fishers. Then the kitchen fire will keep burning long after the feast is over.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Ajunews, K-Food Plus exports | https://www.ajunews.com/view/20261119143019133 | 2026.11.19 | C
+@src S2 | ETNews, K-food exports by product | https://www.etnews.com/20261119000348 | 2026.11.19 | C
+@src S3 | Nate News, ramyeon exports | https://news.nate.com/view/20261119n27365 | 2026.11.19 | C
+@src S4 | Financial News, seafood exports | https://www.fnnews.com/news/202611191655059375 | 2026.11.19 | C
+@src S5 | News1, K-food exports by country | https://news.nate.com/view/20261119n27415 | 2026.11.19 | C
+@src S6 | Newsis, Korea Agro-Fisheries and Food Trade Corp. | https://www.newsis.com/view/NISX20260914_0003787747 | 2026.09.14 | C
+@src S7 | Newspim, share of Korean ingredients | https://www.newspim.com/news/view/20261123000877 | 2026.11.23 | C
+@src S8 | Food Today, ramyeon exports and ingredients | https://www.foodtoday.or.kr/news/article.html?no=199158 | 2025.10 | C

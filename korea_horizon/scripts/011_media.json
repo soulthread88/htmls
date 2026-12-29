@@ -1,0 +1,17 @@
+{
+ "videos": {},
+ "images": {},
+ "thumb": {
+  "longform": "gov",
+  "shorts": "crossing",
+  "threads": "hanok"
+ },
+ "art": {
+  "longform": "A small town with a city hall, fields and a distant sea seen from a hill at sunrise. No text, no logos, no recognizable people.",
+  "shorts": "Vertical view of two rivers joining into one wide river among green hills. No text, no logos, no recognizable people.",
+  "threads": "A village bus arriving at a small rural stop at dawn, two older passengers seen from behind. No text, no logos, no recognizable people.",
+  "crossing": "Two old shop walls opened into one bright large room, dust in sunlight. No text, no logos, no recognizable people.",
+  "palace": "A large glass jar less than half filled with coins on a wooden table, soft light. No text, no logos, no recognizable people.",
+  "night": "A quiet office at night with stacks of blank paper and one desk lamp. No text, no logos, no recognizable people."
+ }
+}

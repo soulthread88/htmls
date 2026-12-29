@@ -1,0 +1,17 @@
+{
+ "videos": {},
+ "images": {},
+ "thumb": {
+  "longform": "night",
+  "shorts": "crossing",
+  "threads": "ship"
+ },
+ "art": {
+  "longform": "A steaming bowl of spicy red noodles in the foreground with a glowing world map made of small lights behind. No text, no logos, no recognizable people.",
+  "shorts": "Vertical close view of chopsticks lifting spicy noodles with steam against a dark background. No text, no logos, no recognizable people.",
+  "threads": "A bowl of noodles beside green grapes, sheets of dried seaweed and fresh cabbage on a wooden table. No text, no logos, no recognizable people.",
+  "ship": "Seaweed farm rows on calm sea at dawn with one small boat. No text, no logos, no recognizable people.",
+  "han": "A farmer seen from behind standing in a golden wheat field at sunset. No text, no logos, no recognizable people.",
+  "palace": "Green grapes and strawberries in plain boxes under soft morning light. No text, no logos, no recognizable people."
+ }
+}

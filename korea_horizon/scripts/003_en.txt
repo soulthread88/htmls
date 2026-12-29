@@ -1,0 +1,129 @@
+제목: Why Young Koreans Struggle to Find Work
+쇼츠 제목: No Experience, No Job. So Where Do You Start?
+스레드 제목: Why Is the First Job So Hard to Get in Korea?
+소개: Today, we look at why jobs for young people in South Korea keep shrinking while jobs overall are growing, using data published up to December 29, 2026.
+쇼츠 소개: Companies want people with experience. But where do you get the first bit of experience? Here is the short version.
+스레드 소개: Today, we look at why it has become so hard for young South Koreans to get a first job, using data published up to December 29, 2026.
+설명: The employment rate of young South Koreans fell to 43.2 percent in November 2026, down for 31 months in a row. Hiring of experienced workers, AI, the gap between good and bad jobs, and the debate on later retirement, in numbers.
+태그: youth jobs, Korea employment, first job, experienced hires, AI and jobs, retirement age, Korean society, young Koreans, KoreaHorizon
+X: Overall unemployment in South Korea is just 2.0 percent. Yet the number of young people at work has fallen for 49 months in a row.
+기준일: December 29, 2026
+
+== Two report cards
+@bg crossing
+[s] South Korea's job market has two faces.
+@num 70.5% | Employment rate, ages 15 to 64, November 2026 | S1 ;; 43.2% | Employment rate of young people | S1 ;; 49 months | How long youth employment has been falling | S2
+[s] Among people aged 15 to 64, seven in ten have a job. That is the highest ever for a November.
+[s] But for those aged 15 to 29, the figure is 43.2 percent, and it has fallen for 31 months without a break.
+[s] In one year, the number of young people at work dropped by 146,000. The decline has lasted more than four years.
+[t] There are fewer young people than before, and that explains part of it. But the share is falling too, so population alone is not the answer.
+[t] Those in their early twenties have it hardest. Their employment rate is 40.0 percent, down 2.3 points in a year.
+[t] For people in their thirties, it is 82.0 percent, the highest ever for a November. Working life is starting later.
+@term Employment rate | How many people out of every hundred in an age group have a job. It is counted differently from the unemployment rate.
+[h] It is like a home where everyone is busy at work, and only the youngest is still waiting at the door.
+[x] This rate counts students, so it is lower than for other ages, and the direction matters more than the level. For the late twenties, it rose by 0.5 points to 71.9 percent. The blow falls on people looking for their very first job.
+
+== Companies want experience
+@bg tower
+[s] The biggest reason is that companies hire differently now.
+[s] They used to take in large groups of new graduates each spring and autumn, and train them. Now they hire one at a time, and want people who can start right away.
+@bar Share of young people among new hires | % | S3 ;; Average 2014-2019=36.9* ;; Average 2024-2026=29.3
+[s] Young people used to make up 37 percent of new hires. Now it is 29 percent.
+[s] Those fresh out of school struggle even to find a place to apply.
+[s] So they ask a simple question. If everyone wants experience, where do I get my first?
+[t] Companies have their reasons. Training costs time and money, and people often leave for another firm once they have learned the job.
+[t] So each company tries to hire people whom someone else has trained. When everyone does that, no one is left to teach.
+@term Rolling recruitment | Hiring a few people whenever a position opens, instead of a large group at a fixed time of year.
+[h] It is like an orchard where everyone buys grown trees and no one plants a seed.
+[x] In one survey, 49.5 percent of respondents named the spread of experience-first hiring as a reason, and 49.2 percent named smaller hiring plans. They could pick more than one. Unless an industry shares the cost of training, a single company has little reason to change.
+
+== Is AI to blame?
+@bg night
+[s] Many people blame artificial intelligence. That is half right, and the other half needs care.
+@num 285,000 | Youth jobs lost in four years | S3 ;; 94% | Of those, in fields strongly affected by AI | S3 ;; 66.5% | Workers who use AI on the job | S8
+[s] The Bank of Korea found that 285,000 youth jobs disappeared in four years, and 94 percent of them were in fields where AI has a strong effect.
+[t] Looking things up, making tables, writing a first draft. These were the tasks that taught new staff the job. AI now does them in seconds.
+[t] In the same fields, jobs for people in their fifties grew. Work that needs judgment from experience is still done by people.
+[t] But the central bank also said it is hard to put everything down to AI. Companies had hired many people during the pandemic, and later cut back.
+[t] AI is closer to a wind that sped up a change already under way. The door was getting narrower before it began to blow.
+[h] It is as if the lowest step of a ladder is gone, so those starting out have nowhere to put their foot.
+[x] The study compares pension records from July 2022 and June 2026. Losses in the same place do not prove a cause. Youth jobs fell 31.4 percent in information services and 27.4 percent in publishing, and both fields also moved strongly with the economy before AI.
+
+== Good jobs and bad jobs
+@bg gov
+[t] It is not that there are no jobs. There are not enough jobs that people want.
+Between large and small companies, and between permanent and temporary posts, there is a wide gap in pay and security. Once you start in a small place, it is hard to move to a large one.
+[t] So many young people take longer to land a good first job. It is not laziness. The price of a wrong first step is simply too high.
+[t] The Bank of Korea says that as youth employment fell, more of the young people who do work are in temporary or daily jobs.
+[t] Those who grow tired of waiting drift from one short job to the next, and that time does not count as experience. Then the next door is even narrower.
+[t] It is harder still outside the capital. Good jobs gather around Seoul, and moving there means paying high rent.
+@term Two-tier job market | A market split between secure, well-paid jobs and insecure, low-paid ones, with little movement between them.
+[x] In its October 2026 report, the central bank treats regular staff as the first tier and temporary and daily workers as the second. Since generative AI appeared, youth employment fell 2.8 points and the temporary share rose 1.3. A first job shapes pay for years, so the path between tiers matters more than the headline rate.
+
+== The 356,000 who are resting
+@bg han
+[s] Some 356,000 young people are neither working nor looking for work. The statistics simply call them "resting."
+[s] The good news is that this number has fallen for ten months. It is 60,000 lower than a year ago.
+[t] Behind the word "resting" are many stories. Some are worn out after being turned down again and again. Some are ill, and some are caring for family.
+[t] Rather than asking why they do not work, it is better to ask what is hard. That one question can give someone the strength to knock again.
+[t] To parents, we would like to say this. Your child has not failed. They were born at a time when the door is narrow.
+[x] Youth unemployment fell 0.7 points to 4.8 percent. When employment and unemployment fall together, more people are outside the job market, or studying for longer. Looking at unemployment alone would make things seem better than they are.
+
+== A father's retirement, a son's first day
+@bg palace
+[t] There is another big question: whether to raise the retirement age from 60 to 65.
+[t] Supporters say people should be able to work until they receive a pension, and that a shrinking country needs its experienced workers.
+[t] Others worry that a company's budget for wages is limited, so it will hire fewer young people.
+The debate is carrying over into the new year. It should not become a fight between parents and children over one chair.
+Other ideas are on the table too, such as sharing working hours, or setting pay by the job rather than by age.
+[h] The question is not who gets the chair, but how to add more chairs.
+
+== How to widen the door
+@bg park
+[st] So what can be done?
+The government says it is preparing a national jobs project that covers young people, retired workers and the elderly together. It also wants to find kinds of work that exist abroad but not yet in South Korea.
+[t] Another idea is for the state to share the cost when a firm trains a beginner for a year or two, and for that person to stay for an agreed time.
+[t] Experts say that creating a first job matters more than handing out money. Several companies could train newcomers together and share the cost.
+[t] A newcomer who uses AI well may be faster than a senior. As more companies trust such people with real work, the wind could change direction.
+Schools need to change as well, so that time spent using lessons in a real workplace counts as experience.
+When people believe they can start again after a failure, they find the courage to try small companies and new kinds of work.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? Who counts as young?
+In the statistics, it is ages 15 to 29. Many support programs go up to 34 or 39.
+? Aren't young people just avoiding hard work?
+[t] That is too simple. Dangerous work with low pay struggles to find people of any age.
+? Does a university degree make it easier?
+Less than it used to. The field of study and practical experience make a bigger difference now.
+? Where do I start without experience?
+[s] Internships, contract work and jobs at small firms all count. What matters is keeping something you can show.
+? Does AI only take jobs away?
+[t] No. There is new work in checking AI, choosing data, and connecting it with people. It is just growing slowly.
+? Where can I ask about government support?
+Job centers and the Work24 website have the details, and in South Korea you can also call 1350.
+? How can I help a child who is resting?
+Share a meal each day and listen, rather than push. If they seem to be struggling, professional support can help.
+? Is it hard for young people in other countries?
+Yes. Surveys in the United States and Europe also show fewer openings for beginners. In South Korea, the gap between large and small companies is unusually wide.
+? Is starting a business a good path?
+It can be, but not an easy one. It is safer to test an idea on a small scale than to begin with a large loan.
+? What should we watch next?
+[st] Three things: the employment rate of people in their early twenties, the number of openings for beginners, and whether more of them move from short jobs to stable ones.
+
+== The next horizon
+@bg sunrise
+[st] No one was born with experience. Somebody gave each of us a first chance.
+[s] Companies, schools and the government all have to help widen the door.
+That one chance is what young people need today. An orchard has a next autumn only if someone plants the seeds.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Ministry of Labor, November employment (Hwankyung Ilbo) | https://www.hkbs.co.kr/news/articleView.html?idxno=841408 | 2026.12 | C
+@src S2 | Asia Business Daily, November jobs report | https://view.asiae.co.kr/article/2026121609040638432 | 2026.12.16 | C
+@src S3 | Asia Business Daily, Bank of Korea on AI and youth jobs | https://view.asiae.co.kr/article/2026081814283987947 | 2026.08.18 | C
+@src S4 | Herald Business, Bank of Korea on weak youth employment | https://biz.heraldcorp.com/article/10915188 | 2026.10.26 | C
+@src S5 | Issue On, new hiring and a survey of employers | https://www.issueon.co.kr/news/articleView.html?idxno=14322 | 2026.11.05 | C
+@src S6 | News1, the national jobs project | https://www.news1.kr/economy/trend/6388196 | 2026.12.16 | C
+@src S7 | Nate News, later retirement and youth hiring | https://m.news.nate.com/view/20261227n10243 | 2026.12.27 | C
+@src S8 | The Power News, AI and jobs for the young | https://www.thepowernews.co.kr/view.php?ud=202611301521461314de3f0aa1be_7 | 2026.11.30 | C

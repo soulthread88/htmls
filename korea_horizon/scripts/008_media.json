@@ -1,0 +1,17 @@
+{
+ "videos": {},
+ "images": {},
+ "thumb": {
+  "longform": "gov",
+  "shorts": "hanok",
+  "threads": "night"
+ },
+ "art": {
+  "longform": "A kitchen table at night with a blank household ledger, a calculator, coins and a warm lamp. No text, no logos, no recognizable people.",
+  "shorts": "Vertical view of a small house model standing on three rising wooden steps, dark background. No text, no logos, no recognizable people.",
+  "threads": "A small shop at night with one light on, seen from across a wet street. No text, no logos, no recognizable people.",
+  "gov": "A large brass dial glowing red on one side and blue on the other on a dark wall. No text, no logos, no recognizable people.",
+  "park": "Cabbages, eggs and beef in a shopping basket at a traditional market. No text, no logos, no recognizable people.",
+  "hanok": "A family seen from behind around a table looking at a sheet of paper together. No text, no logos, no recognizable people."
+ }
+}

@@ -1,0 +1,133 @@
+제목: Korea and the US: Tariffs, Security, and the Bill
+쇼츠 제목: A $90 Billion Deficit. Is Korea to Blame?
+스레드 제목: Tariffs and Troops: Korea and the US Settle Up
+소개: Today, we look at what South Korea and the United States are asking of each other on tariffs and security, using data published up to December 29, 2026.
+쇼츠 소개: The US president says his country loses $90 billion in trade with South Korea. Here is what that number means.
+스레드 소개: Today, we go step by step through the money and promises between South Korea and the United States, using data published up to December 29, 2026.
+설명: At the summit on December 18, 2026, a $90 billion trade deficit and US troops in South Korea were raised together. Tariffs of 15 or 25 percent, a $350 billion investment pledge, defense costs and wartime command, in numbers.
+태그: Korea US relations, tariffs, defense costs, US troops in Korea, wartime command, nuclear-powered submarine, investment, summit, KoreaHorizon
+X: The $90 billion trade deficit cited by the US is close to its own statistics. But most of the increase comes from chips that America bought for AI.
+기준일: December 29, 2026
+
+== A number from Florida
+@bg palace
+[s] On December 18, 2026, the presidents of South Korea and the United States met in Florida.
+[s] President Trump said the United States runs a $90 billion trade deficit with South Korea. If that is not solved, he added, US troops could leave.
+@num $90.9 billion | US deficit over the latest 12 months, by US count | S1 ;; $81.7 billion | Of that, January to October 2026 | S1 ;; 73% | Increase from a year earlier | S1
+[s] The number is close to US government statistics. Over the latest twelve months, the total is $90.9 billion.
+[t] President Lee Jae Myung said his country would defend itself, and explained that it is raising its defense budget.
+[t] The two sides agreed to keep talking about nuclear-powered submarines, nuclear energy, and who commands South Korean forces in wartime.
+Trade and troops were discussed at the same table. Two matters that used to be handled separately are now being written on one bill.
+@term Trade deficit | The gap when a country buys more from another than it sells to it. It is not the same as a loss, because the goods remain.
+[h] It is like a good customer who buys a great deal, then asks the shopkeeper why he is the only one paying.
+[x] South Korea's own figures show an even larger surplus: $120.1 billion from January to November 2026. The two countries differ in how they count goods that pass through a third country, and in when they set the price.
+
+== Why did it grow?
+@bg ship
+[s] So why did it grow so fast? Did South Korea buy less from America?
+[s] No. It bought 19 percent more. But the United States bought 43 percent more from South Korea.
+@bar Increase from a year earlier, January to October 2026 | $100 million | S1 ;; US purchases from South Korea=454* ;; South Korean purchases from the US=109
+[s] The biggest reason is chips. American companies rushed to buy Korean memory to build computers for AI.
+[t] So part of this deficit is the cost of materials for America's own AI industry. Without the chips, the deficit would shrink, but the computers could not be built.
+[t] Something is missing from the number too. In services such as software and tuition, the United States earned a surplus of $13.3 billion from South Korea in 2025.
+[t] America's worry has its reasons as well. In towns that lost their factories, more imports can feel like fewer jobs.
+[t] Even the South Korean government finds its surplus uncomfortable. Its trade minister has said so himself.
+[h] It is like someone building a large house who complains about how much money went to the brick shop.
+[x] Chips and computers make up 47.4 percent of South Korea's exports to the United States. They carry almost no tariff, so raising tariffs does little to cut the deficit. If chip prices fall, the gap may shrink by itself, which makes the direction of prices important in 2027.
+
+== Tariffs: between 15 and 25
+@bg crossing
+[s] Next, tariffs. A tariff is a tax paid when goods cross a border.
+@num 15% | Limit the US has proposed for South Korea | S3 ;; 25% | Possible rate if talks fall short | S3 ;; January 25 | Public hearing | S3
+[s] The United States has proposed up to 15 percent on Korean goods. That is what the two countries had already agreed.
+[s] But it added that the rate could rise to 25 percent if it is not satisfied with the talks.
+[t] Nothing is final yet. Written comments are due by January 5, 2027, and a hearing follows on January 25 before the decision.
+@bar Rate if talks fall short | % | S5 ;; China=40 ;; South Korea=25* ;; Taiwan=25 ;; Japan=20 ;; European Union=20
+[t] For Japan and Europe, that higher rate is 20 percent. For South Korea and Taiwan it is 25, so a broken deal would hurt them more.
+[t] Cars already carry a 15 percent tariff. Under the free trade agreement, they used to pay nothing.
+Hyundai and Kia are estimated to have paid around 10 trillion won in tariffs from 2025 to the first half of 2026. Some fear the burden will be passed on to small parts makers.
+@term Section 301 | A US law that allows tariffs when another country's policies are judged to harm American trade.
+[x] In February 2026, the US Supreme Court struck down the "reciprocal" tariffs. The legal basis moved to Section 122 and then to Section 301. A tariff linked to forced labor now brings the total to 12.5 percent. The new plan would cap the total at 15, while chips and cars fall under a different law, Section 232.
+
+== The $350 billion promise
+@bg tower
+[t] In return for lower tariffs, South Korea agreed to invest a large sum in the United States.
+@num $200 billion | Investment in chips, energy and more | S9 ;; $150 billion | Cooperation in shipbuilding | S9 ;; $100 billion | Pledge to buy American energy | S10
+[t] The total is $350 billion, spread over many years. A gas power plant in Texas has been named as the likely first project.
+[t] Supporters call it the price of keeping the door to a big market open. Factories in America avoid tariffs and help both sides build technology.
+[t] Others ask about the jobs that money could have created at home. They also want it to be clear who pays if a project loses money.
+So the law passed by the National Assembly includes a condition: each project must make business sense.
+[h] It is like helping to build the market hall in order to keep your stall there. Whether the price is fair still has to be checked.
+[x] The $150 billion for shipbuilding includes loans and guarantees. If Washington judges the pledge to be falling short, that could become grounds for the 25 percent rate, so investment and trade talks are tied together. South Korea says chip investments decided by companies are separate.
+
+== Troops and who pays
+@bg gov
+[s] Now for the military. There are about 28,500 American troops in South Korea.
+@num 1.5192 trillion won | South Korea's share of the cost in 2026 | S6 ;; 8.3% | Increase from a year earlier | S6 ;; 3.5% | Long-term goal for defense, share of the economy | S2
+[s] South Korea pays 1.5192 trillion won in 2026. The amount was set by an agreement the two countries signed in 2024.
+[t] At the summit, President Trump said there were 45,000 troops, which does not match the actual number. He also spoke of an old deal for $3 billion a year. That was requested at the time, but never agreed.
+[t] It is worth hearing the American side. Many people there feel that allies who have become rich should pay more for their own defense.
+[t] South Koreans answer that the troops protect American interests too, and that their country provides land for bases and buys many American weapons.
+Many people worry that the troops might really leave. The US Congress has regularly considered laws that set conditions on cutting them. It is not something that happens with a single remark.
+@term Defense cost-sharing | South Korea's payment toward the cost of keeping US troops in the country. Much of it goes to Korean workers' wages and building work.
+[x] The current agreement sets how the amount is decided through 2030. A joint fact sheet from November 2025 also lists $33 billion in broad support and $25 billion in purchases of American equipment. The broad support includes things that are not cash, such as land and tax relief.
+
+== A country that defends itself
+@bg han
+[t] South Korea wants to take back the authority to command its own forces in wartime. This is known as wartime operational control.
+[t] The government is reported to be aiming for 2028. It hopes to settle on a target year at defense talks in early 2027.
+[t] Supporters say it is natural for a country to command its own army. Others fear that hurrying while North Korea's threat is growing could leave a gap.
+[t] Nuclear-powered submarines are another task. They can stay under water for a long time, but the fuel requires a new agreement with Washington.
+The two sides agreed to restart working talks in early 2027.
+[h] It is like learning to ride a bicycle that an older brother has been holding for years. What matters is agreeing on when to let go.
+[x] The transfer depends on conditions, not on a date: the ability to lead the combined defense, the ability to respond to North Korean nuclear weapons and missiles, and a suitable security environment. A second stage of checks on the future combined command has to be finished first.
+
+== What it means at home
+@bg hanok
+[st] What does a meeting far away have to do with an ordinary household?
+[t] When tariffs rise, companies that make cars and appliances struggle, and so do the small local factories that supply them.
+[t] When defense costs rise, less tax is left for other things. And when investment goes abroad, it can affect the jobs of our children.
+When promises are kept, exchange rates and stock markets calm down, and companies can plan with confidence.
+So rather than being startled by loud words, it is better to check what has actually been written down.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? Who pays a tariff?
+[s] The American company that imports the goods pays first. The cost is then shared between American buyers and Korean companies.
+? Is the free trade agreement gone?
+It still exists. But its benefits have shrunk a great deal, because the United States uses other laws to charge tariffs.
+? Will the tariff really go up to 25 percent?
+[t] No one knows yet. The basic plan is 15 percent, and the decision comes after the hearing in January 2027.
+? Could US troops leave South Korea?
+[t] It was raised as a possibility, not as a plan. No date and no number were mentioned.
+? Is the $350 billion paid from taxes?
+Not all of it. It mixes investment, loans and guarantees. But losses could fall on the public, so the National Assembly keeps watch.
+? What did Japan do?
+Japan also promised a large investment and received 15 percent. It settled its first project sooner than South Korea did.
+? What about relations with China?
+China is one of South Korea's largest customers. The closer Seoul gets to Washington, the more it needs to keep talking with Beijing.
+? Is a nuclear-powered submarine a nuclear weapon?
+No. A reactor gives it the power to move. That is different from carrying nuclear weapons.
+? Does the alliance end if wartime command changes?
+No. The promise to defend together stays. The commander would be a South Korean general.
+? What should we watch next?
+[st] Three things: the tariff rate after January 25, the defense talks in early 2027, and the terms of the first investment project.
+
+== The next horizon
+@bg sunrise
+[st] Even between old friends, accounts should be clear. That way, resentment does not build up.
+[s] When you know the numbers, loud words shake you less. It is time to look calmly at what is given and what is received.
+A good alliance does not last on a bill that makes only one side smile. When both write down what they gain, the next 70 years can begin.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Korea Economic Daily, five things missing from the $90 billion figure | https://www.hankyung.com/article/202612190238i | 2026.12.19 | C
+@src S2 | Financial News, the South Korea-US summit | https://www.fnnews.com/news/202612190906376721 | 2026.12.19 | C
+@src S3 | Etoday, the proposed Section 301 tariffs | https://www.etoday.co.kr/news/view/2653050 | 2026.11.26 | C
+@src S4 | Kyunghyang Shinmun, the 15 percent car tariff | https://www.khan.co.kr/article/202610041552001/ | 2026.10.04 | C
+@src S5 | ETNews, proposed rates by country | https://www.etnews.com/20261126000042 | 2026.11.26 | C
+@src S6 | Global Economic, sharing defense costs | https://www.g-enews.com/article/Politics/2026/12/20261219093231433324debea800_1 | 2026.12.19 | C
+@src S7 | Jaekyung Ilbo, 2028 target for wartime command | https://news.jkn.co.kr/post/1179769 | 2026.12.20 | C
+@src S8 | News1, what the summit left undone | https://www.news1.kr/politics/president/6392422 | 2026.12.19 | C
+@src S9 | Nate News, tariffs at a turning point in January | https://news.nate.com/view/20261227n01364 | 2026.12.27 | C
+@src S10 | Asia Business Daily, summit results and investment pledges | https://view.asiae.co.kr/article/2026121912461884305 | 2026.12.19 | C

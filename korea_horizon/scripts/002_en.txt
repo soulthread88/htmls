@@ -1,0 +1,131 @@
+제목: Korea's Chip Boom: Strength and Weak Spot
+쇼츠 제목: Half of Korea's Exports Are Chips. Is That OK?
+스레드 제목: What If Korea's Chip Boom Stops?
+소개: Today, we look at how computer chips came to make up half of South Korea's exports, and why that is both a strength and a weakness, using data published up to December 29, 2026.
+쇼츠 소개: Half of what South Korea sells to the world is now computer chips. Is that good news or a worry? Here is the short version.
+스레드 소개: Today, we look at how solid an economy built on chips really is, using data published up to December 29, 2026.
+설명: South Korea exported $121.64 billion in November 2026, and chips made up 51.8 percent. The reasons for the record, the race between Samsung and SK hynix, why it creates few jobs, and what happens when prices fall, in numbers.
+태그: Korean chips, exports, HBM, Samsung Electronics, SK hynix, AI, Korean economy, semiconductors, KoreaHorizon
+X: Chips made up 51.8 percent of South Korea's exports in November 2026. A year earlier it was 28.4 percent.
+기준일: December 29, 2026
+
+== $120 billion in one month
+@bg ship
+[s] South Korea has set a record by selling more than $120 billion worth of goods abroad in a single month.
+@num $121.64 billion | Exports in November 2026 | S1 ;; $62.98 billion | Of which chips | S1 ;; 51.8% | Share of chips | S1
+[s] That was November 2026, and it was double the same month a year before. More than half of the money came from one product, computer chips.
+[s] A year earlier, chips made up about 28 percent. In twelve months, they passed the halfway mark.
+[t] The ports of Busan and Pyeongtaek are full of ships and containers. But chips mostly travel by plane, because they are small, light and very expensive.
+[t] About 75 percent of the increase in exports came from chips. For every four dollars of growth, three came from them.
+The trend carried on into December. Exports up to the 20th reached $78.9 billion, a record for that period, and chips made up 49.8 percent.
+In 2026, South Korea passed $1 trillion in yearly exports for the first time.
+@term Chip | A tiny part made from material that can let electricity through or block it. Chips do the thinking and remembering in phones, cars and computers.
+[h] It is like a family whose income has doubled, but one person earns half of it.
+[x] The trade ministry puts the November share at 51.8 percent, while early customs figures show 49.7. The items counted and the timing differ, so compare within one series. Export value is price times volume, and this time price did more of the work.
+
+== Orders brought by AI
+@bg night
+[s] Why did sales jump so suddenly? The answer is artificial intelligence.
+[s] An AI that answers questions needs enormous warehouses full of computers, and those need mountains of memory chips.
+[s] The world's largest companies are racing to build them. Memory ran short, and prices shot up.
+[t] One product is especially famous, called HBM. It stacks memory chips like floors in an apartment building, which widens the road for data.
+@bar HBM shipments in 2026, estimated share | % | S6 ;; SK hynix=46* ;; Samsung=31 ;; Micron=22
+[t] Two Korean companies make about three out of every four. One forecast says Samsung will rise to 40 percent in 2027 and take first place.
+For the country, it is good to have two companies chasing each other. If one stumbles, the other can hold things up.
+@term HBM | Memory chips stacked on top of each other so that a great deal of data can move at once. AI computers cannot do without it.
+[h] It is like turning a narrow alley into a highway with thousands of lanes.
+[x] Most of the profit in 2026 came from ordinary DRAM, not HBM. Brokers put HBM at under 10 percent of operating profit at both companies. Making more HBM left less capacity for ordinary memory, which pushed prices up, so the two markets move together.
+
+== What two companies earn
+@bg tower
+[t] The profits of these two companies have grown to a size that is hard to imagine.
+@num About 133 trillion won | Samsung's chip profit, Q4 forecast | S7 ;; About 103 trillion won | SK hynix profit, Q4 forecast | S7 ;; Over 1,000 trillion won | Both companies, 2027 forecast | S7
+[t] Analysts expect Samsung's chip business to earn about 133 trillion won in the last three months of 2026, and SK hynix about 103 trillion.
+[t] Part of that becomes tax, which pays for roads, schools and hospitals.
+[t] But a forecast is only a forecast. In December, one broker lowered its number, saying that phones and computers were selling less well.
+If you own shares, it is wise to look at the worst case as well as the best.
+[x] Hana Securities expects Samsung to earn 134 trillion won in the fourth quarter, then to grow only 4.7 percent in the first quarter of 2027. Profits keep rising, but more slowly. Forecasts for Samsung in 2027 differ by more than 100 trillion won between brokers, which shows how uncertain this is.
+
+== Why your wallet feels the same
+@bg crossing
+[s] Many people ask a fair question. If exports are at a record, why does my own life feel the same?
+[s] It is because chips are made more by machines than by people.
+@num 2.4 jobs | Created per 1 billion won of chips made | S5 ;; 2.2% to 3.9% | KDI's growth forecast for 2027, raised | S3 ;; Two-thirds | Share of growth that comes from chips | S3
+[s] Making 1 billion won worth of chips creates 2.4 jobs. The money is large, but not much of it turns into work.
+[t] In the second quarter of 2026, chip output ran 4.9 percent above its usual trend. Other factories and services were slightly below theirs.
+[t] Those doing well are doing better, and those who struggle still struggle. People say it looks like the letter K.
+[t] For a neighborhood restaurant, a small workshop or a building site, talk of records can sound like news from far away.
+@term K-shaped | When one line goes up and another goes down. The average may look good while people's lives differ widely.
+[h] It is like a class whose average went up because one student scored full marks while the rest stayed the same.
+[x] The figure counts direct jobs and those in related industries. The more equipment and materials are bought abroad, the less spreads at home. So local suppliers and trained designers matter as much for jobs as new factories do.
+
+== The day prices fall
+@bg han
+[s] The bigger worry is what happens when prices fall.
+[s] Chip prices move like waves. When there is a shortage, everyone builds factories, and a few years later there are too many chips.
+[t] There is already a small signal. The price of memory sold on the open market fell 16 percent in December.
+[t] Large customers agree on prices months or years ahead, so nothing collapses overnight. Still, it pays to watch which way the wind blows.
+@bar Share of chips in total exports | % | S4 ;; 2025=24.4 ;; 2026=44.5 ;; 2027 forecast=50.7*
+[t] A state research institute expects chips to pass half of exports for the whole of 2027. It sees everything else growing by only 1.5 percent.
+[st] The Korea Development Institute warns that if investment in AI shrinks quickly, the country's growth could drop sharply.
+[t] Taxes work the same way. If the government spends as though this money will come every year, a bad year for chips becomes a bad year for the budget.
+[x] The risks come from three sides: power and funding for US data centers, Chinese rivals, and tariffs and export controls. If they arrive together, price and volume fall at once. On the other hand, if capacity grows faster than expected, growth could beat the forecast.
+
+== Without the chips
+@bg palace
+[t] What about everything else? It is doing better than you might think.
+[t] In November, exports without chips also grew, by 35 percent. Ships, medicines, cosmetics and food all helped.
+[t] But if you take chips out for every country, South Korea falls to eighth place in the world. That is based on figures up to July 2026.
+[t] Cars, steel and petrochemicals fed the country for decades. Now they are squeezed between tariffs and cheap Chinese goods.
+[t] Goods such as cosmetics and food earn less, but many small firms take part, so they create more jobs.
+[t] Optimists say this is the moment to use chip money to grow new industries. Others say that the stronger the pull of chips, the more people and money leave everything else.
+[t] Both can be true. It depends on where today's money goes: into more of the same, or into people and ideas that will carry the country when chips slow down.
+
+== More than one basket
+@bg gov
+[st] The answer is not to make fewer chips. It is to grow other baskets alongside them.
+The first step is to go beyond memory: designing chips that do the thinking, and making more of the chips that other companies design.
+The second is to help small firms that make materials and equipment. That way the money reaches other regions and becomes jobs.
+[t] The third is to save in good years. Setting aside part of the extra tax gives the country something to lean on later.
+Some of it should go to teaching people again. Workers from struggling factories need time to learn a new trade.
+Norway puts its oil income into a fund for the next generation. Chips are not oil, but there is a lesson there.
+[h] It is the old wisdom of filling the barn after a good harvest, and planting more than one crop.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? Who buys the most Korean chips?
+China, the United States, Taiwan and Vietnam are large customers. The chips go into computers and phones there, then out to the world.
+? If exports are at a record, will prices in shops fall?
+[t] Not directly. Prices move more with oil, exchange rates and the cost of food.
+? How long will the boom last?
+[s] No one knows for sure. Many forecasts are positive for 2027, but it could cool quickly if investment falls.
+? Should I buy shares in chip companies?
+We cannot make that decision for you. This industry swings widely, so first ask whether it is money you can afford to lose.
+? Will China soon catch up?
+In ordinary products, it is closing in fast. In the most advanced ones, Korean companies are still ahead.
+? Why are the factories all near Seoul?
+Engineers and suppliers are close by. But power and water are running short there, so more people want to spread them out.
+? What should I study to work in chips?
+Electronics, chemistry, mechanics and computing are all useful. There are also paths for technicians without a university degree.
+? Would higher tariffs hurt chips?
+[t] They could. But there are few other suppliers, so buyers would probably share the cost.
+? Do other countries rely on one thing?
+Taiwan leans on chips and Saudi Arabia on oil. Both are working hard to grow other industries.
+? What should we watch next?
+[st] Three things: the price of memory, how much the big American companies plan to invest, and whether exports without chips keep growing.
+
+== The next horizon
+@bg sunrise
+[st] South Korea built this strength over decades of hard work, and it has every reason to be proud.
+But a stool with one leg shakes in the wind. The best time to add a second and a third leg is while things are going well.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Ministry of Trade, November exports (Sisa Tongsin report) | https://www.sisats.com/news/articleView.html?idxno=319051 | 2026.12 | C
+@src S2 | Herald Business, exports for December 1-20 | https://biz.heraldcorp.com/article/10975800 | 2026.12.21 | C
+@src S3 | KDI Economic Outlook, second half of 2026 | https://www.kdi.re.kr/research/economy | 2026.11.18 | B
+@src S4 | Herald Business, KIET export outlook for 2027 | https://biz.heraldcorp.com/article/10946373 | 2026.11 | C
+@src S5 | New Daily, exports without chips and the effect on jobs | https://biz.newdaily.co.kr/site/data/html/2026/11/22/2026112250036.amp.html | 2026.11.22 | C
+@src S6 | TokenPost, Counterpoint HBM share | https://www.tokenpost.kr/news/tech/459294 | 2026.12 | C
+@src S7 | CEO Score Daily, Samsung and SK outlook for 2027 | https://www.ceoscoredaily.com/page/view/2026120412380411909 | 2026.12.04 | C
+@src S8 | VLSI Korea, memory spot prices and HBM4E | https://www.vlsi.kr/ko/daily-silicon-2026-12-28-ko/ | 2026.12.28 | C

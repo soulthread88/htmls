@@ -1,0 +1,17 @@
+{
+ "videos": {},
+ "images": {},
+ "thumb": {
+  "longform": "gov",
+  "shorts": "night",
+  "threads": "hanok"
+ },
+ "art": {
+  "longform": "A new traffic light standing on an empty futuristic road at sunrise, soft mist. No text, no logos, no recognizable people.",
+  "shorts": "Vertical view of a photograph on a table that is half real landscape and half dissolving into glowing dots. No text, no logos, no recognizable people.",
+  "threads": "An older person's hand holding a phone showing a blurred glowing shape, warm living room light. No text, no logos, no recognizable people.",
+  "night": "A magnifying glass over a printed photo with tiny patterned marks, dark desk. No text, no logos, no recognizable people.",
+  "crossing": "An abstract balance scale with a glowing cube on one side and a small paper figure on the other. No text, no logos, no recognizable people.",
+  "hanok": "A sturdy old wooden door with a brass lock, a warm light behind the paper window. No text, no logos, no recognizable people."
+ }
+}

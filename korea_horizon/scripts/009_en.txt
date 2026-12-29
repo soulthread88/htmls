@@ -1,0 +1,128 @@
+제목: Who Cares for an Aging Korea?
+쇼츠 제목: Caring for a Parent Costs a Fortune. Will It Change?
+스레드 제목: When Parents Fall Ill, Who Takes Care of Them?
+소개: Today, we look at who is caring for whom in South Korea, where one in five people is now over 65, and what is about to change, using data published up to December 29, 2026.
+쇼츠 소개: South Korea is preparing to let health insurance cover caregivers in some hospitals. Here is what could change.
+스레드 소개: Today, we look at how families and the state can share the care of aging parents, using data published up to December 29, 2026.
+설명: South Korea has 11.125 million people aged 65 and over, or 21.6 percent of the population. The start of integrated care, a pilot for insuring caregivers, the shortage of care workers and the debate on retirement age, in numbers and plain words.
+태그: aging Korea, elderly care, caregiver costs, nursing hospital, integrated care, long-term care insurance, retirement age, families, KoreaHorizon
+X: One in five South Koreans is now over 65. By 2050 it will be four in ten. Care is no longer someone else's story.
+기준일: December 29, 2026
+
+== One in five
+@bg palace
+[s] In South Korea today, one person in five is aged 65 or over.
+@num 11.125 million | People aged 65 and over, 2026 | S1 ;; 21.6% | Share of the population | S1 ;; 40.1% | Forecast for 2050 | S9
+[s] In a single year, the share rose from 20.3 to 21.6 percent.
+[s] That is a jump you can feel in any park or clinic.
+[s] By 2050, it is expected to be four in ten.
+[t] A long life is something to celebrate. A person who is 65 now can expect to live more than 21 years longer. That is as long as childhood and school put together.
+[t] The question is how, and with whom, those years are spent. When families were large, brothers and sisters shared the care of their parents. Now an only child may worry about both parents alone.
+[t] Many people have no children, or live far from their family. The family can no longer carry this by itself.
+[t] It is common to see a daughter over sixty caring for a mother of ninety. The caregiver is a senior too.
+@term Super-aged society | A society where more than 20 percent of people are 65 or over. South Korea crossed that line in December 2024.
+[h] It is as if there were one older person at every family table of five.
+[x] It took South Korea about 26 years to go from 7 to 20 percent, faster than Japan. From 2038, people aged 75 and over will outnumber those aged 65 to 74. The need for care rises sharply after 75, so the next ten years or so are the time to prepare.
+
+== Living alone
+@bg han
+[s] More than 6.5 million households are headed by an older person. In 38 percent of them, that person lives alone.
+@num 38.0% | Older households with one person | S2 ;; 43.4% | Older people who feel lonely | S3 ;; 37.7% | Poverty rate at retirement age | S2
+[t] More than four in ten said they usually feel lonely. More than one in four have no one to ask for help at home when they are ill.
+[t] Many struggle with money as well. Things are improving, but the poverty rate at retirement age is still among the highest in the developed world.
+[t] Something has changed, though. Three in four older people now cover their own living costs instead of relying on their children.
+[t] Many watch videos, shop and book hospital visits by phone. They do not only receive help. They work, and they help their neighbors.
+[h] Many are young at heart, in a quiet house, with a thin wallet.
+[x] Relative poverty is counted by income alone, so it includes people who own a home. Older households have average net assets of over 490 million won, but most of it is tied up in housing. Schemes that turn a home into monthly income help, though less in regions where houses are cheap.
+
+== The heavy cost of a caregiver
+@bg tower
+[s] For families, the heaviest burden is paying a caregiver.
+[s] In a nursing hospital, this can cost well over 2 million won a month. Until now, families have paid almost all of it.
+@num 335 | Nursing hospitals planned for the 2027 pilot | S5 ;; 20 to 30% | Patient's share, government plan | S5 ;; 360,000–790,000 | Expected monthly cost for the patient, in won | S5
+[s] The government plans to start a pilot in 335 nursing hospitals in the first half of 2027, with health insurance covering part of the cost.
+[s] Under this plan, a patient would pay about 360,000 to 790,000 won a month.
+[s] But it will not cover every hospital or every patient. Those who need the most care come first. And it is not final yet.
+[t] After four months in hospital, the patient's share would rise step by step, up to 70 percent. The aim is to reduce long stays that are not needed.
+[t] Some are worried. For people who stay in hospital because they have nowhere else to go, this could be a burden. Hospitals say they cannot find caregivers at the price the government has set.
+@term Caregiver cost | Money paid to someone who stays with a patient and helps with eating, washing and moving. It is separate from the treatment bill.
+[h] The largest cost, which used to sit outside the hospital bill, is starting to move inside it.
+[x] The pilot has two types: 20 hospitals that include all wards, and 315 with a dedicated ward. For patients with high medical needs, the median stay is 301 days, so raising their share from day 120 is disputed. Details will be settled by the health insurance policy committee.
+
+== The right to grow old at home
+@bg hanok
+[t] Many older people would rather live at home than in a hospital, with their own blanket, their neighbors, and the tree in the yard.
+[t] That is why integrated care began across the country in March 2026. It brings together doctors, care workers, meals and home repairs in one package.
+@num 46,215 | People who applied in the first three months | S4 ;; 37,304 | Of those, people who received help | S4 ;; 3.3 | Average services per person | S4
+[t] In three months, 46,000 people applied and 37,000 received help. On average, each was connected to three services.
+[t] Applying is simple. In South Korea, you can do it at the local community center or the National Health Insurance Service. A family member can do it for you.
+[t] But many people do not know about it. Four in ten middle-aged people said they had never heard of it.
+A word from a pharmacist, a neighbor or a welfare worker is often enough to show a family the way.
+There are gaps between regions, too. In rural areas without visiting doctors, there is less help to receive.
+@term Integrated care | A system that connects medical care, nursing care and help at home in one place, so that people do not have to search for each one.
+[x] Applications average 41 for every 10,000 people aged 65 and over, still few compared with the need. The test is not the number of applications but how long people can put off moving into a hospital or a home. Links after leaving hospital, and fees for home visits by doctors, are key.
+
+== Not enough hands
+@bg gov
+[s] Even a good system is of no use without people to provide the care.
+@bar Of 2.97 million people with a care worker's license | % | S7 ;; Working in care=21* ;; Not working in care=79
+[s] Some 2.97 million people hold a care worker's license. Only about one in five works in the field.
+[s] The work is hard and the pay is low. If we value those who care, our own parents will be cared for well.
+[t] It is work that hurts the back, and sometimes care workers are treated without respect.
+[t] Care takes skill as well as kindness: supporting someone so they do not fall, preventing bedsores, and reading what a person feels.
+[t] More help is coming from people from abroad. They first need time to learn the language and culture, and fair treatment.
+[t] Machines can help too. Devices that report a fall, and dolls that remind people to take their medicine, are already in use. But holding a hand is still a job for people.
+[h] It is like a village where many people have a driver's license, but no one drives the bus.
+[x] As the pilot grows, nursing hospitals and home care agencies will compete for the same workers. Improving conditions on one side empties the other, so staffing plans and pay standards should cover both.
+
+== Working longer, sharing the load
+@bg crossing
+[t] In the end, care is paid for by people who work. So it is linked to the question of working longer.
+[t] In December 2026, the ruling party introduced a bill to raise the retirement age to 61 in 2029 and to 65 by 2037. Unions and employers could not agree on it.
+[t] Supporters say income should not stop before a pension begins. Critics fear fewer openings for the young and higher costs for companies.
+How much to raise insurance payments is another hard question. There is no way to pay little and receive a lot.
+When older people stay healthy, care costs less. A good path to walk on, a shared lunch and a class to attend may be the cheapest medicine.
+What matters is honesty: saying openly how much it costs and who pays, and deciding together.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? Who can receive long-term care insurance in South Korea?
+[s] People aged 65 and over, or younger people with an age-related illness such as dementia. Apply on 1577-1000 and someone will visit your home.
+? Can I get help with caregiver costs right away?
+[t] Not yet. It is planned to begin at selected hospitals in the first half of 2027, and the details may change.
+? How is a nursing home different from a nursing hospital?
+A nursing home helps with daily life. A nursing hospital has doctors who treat patients. The costs and the insurance differ.
+? Where should I go if I am worried about dementia?
+In South Korea, each area has a dementia center that offers tests, and the helpline 1899-9988 is open all day. Only a doctor can make a diagnosis.
+? Can a family member be paid for giving care?
+If they hold a care worker's license, they can be paid for a set number of hours. Check the conditions with the insurance service.
+? I am worn out from caring for someone. What can I do?
+It is natural to be tired. Ask the insurance service about short-term care that gives families a break, and please tell someone close to you how you feel.
+? My parent lives alone and I worry.
+Community centers can arrange a device that calls for help in an emergency. A short phone call at the same time each day also means a lot.
+? What do other countries do?
+Japan has had care insurance since 2000. Germany helps anyone who needs care, whatever their age.
+? What can I prepare in advance?
+Talk with your family about where you want to live and what treatment you want. Sharing this while you are well is a gift to each other.
+? What should we watch next?
+[st] Three things: the final plan for the caregiver pilot, how care workers are treated, and whether more older people can stay at home.
+
+== The next horizon
+@bg sunrise
+[st] We all learned to walk holding someone's hand. One day, we will need a hand again.
+[s] Sooner or later, care becomes everyone's turn.
+[s] When that hand belongs not only to family but also to neighbors and the state, growing old becomes less frightening.
+Why not call a parent who lives far away this evening? Asking whether they have eaten is the oldest form of care.
+Turning care from a burden into a promise is the task before us now.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | 2026 Statistics on the Aged (KDI) | https://eiec.kdi.re.kr/policy/materialView.do?num=287674 | 2026.10.01 | A
+@src S2 | Asia Business Daily, older people and households | https://view.asiae.co.kr/article/2026100113111133822 | 2026.10.01 | C
+@src S3 | 1conomy News, older people living alone | https://www.1conomynews.co.kr/news/articleView.html?idxno=50653 | 2026.10 | C
+@src S4 | Kuki News, 100 days of integrated care | https://www.kukinews.com/article/view/kuk202607020139 | 2026.07.02 | C
+@src S5 | Rapportian, pilot for caregiving costs | https://www.rapportian.com/news/articleView.html?idxno=243474 | 2026.12.09 | C
+@src S6 | New Daily, patient share and long stays | https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950255.html | 2026.12.09 | C
+@src S7 | CareYou News, care workers | https://www.careyounews.org/news/articleView.html?idxno=12869 | 2026.12.11 | C
+@src S8 | Kuki News, the retirement age bill | https://www.kukinews.com/article/view/kuk202612030286 | 2026.12.03 | C
+@src S9 | iNews24, older population in 2050 | https://m.inews24.com/v/2010879 | 2026.10.01 | C

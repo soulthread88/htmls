@@ -1,0 +1,126 @@
+제목: Foreign Visitors Beyond Seoul
+쇼츠 제목: 20 Million Visitors. Who Really Benefits?
+스레드 제목: Korea's Visitors Are Starting to Leave Seoul
+소개: Today, we look at whether the more than 20 million visitors who came to South Korea this year are going beyond Seoul, and what smaller cities need to do, using data published up to December 29, 2026.
+쇼츠 소개: For the first time, over 20 million foreign visitors came to South Korea in one year. Do smaller towns benefit? Here is the short version.
+스레드 소개: Today, we look at whether the tourism boom is reaching the rest of South Korea, using data published up to December 29, 2026.
+설명: South Korea welcomed 21.15 million foreign visitors by November 2026. Arrivals at regional airports rose 36.6 percent. Yet areas outside the capital region, Busan and Jeju received only 3.8 percent of the spending. The story in numbers.
+태그: Korea travel, foreign visitors, regional tourism, medical tourism, Busan, Jeju, Gangneung, tourism spending, KoreaHorizon
+X: Over 20 million people visited South Korea. But all the areas outside the capital region, Busan and Jeju shared just 3.8 percent of what they spent.
+기준일: December 29, 2026
+
+== Past 20 million for the first time
+@bg crossing
+[s] On November 12, 2026, South Korea welcomed its 20 millionth foreign visitor of the year. That had never happened before.
+@num 21.15 million | Foreign visitors, January to November 2026 | S1 ;; 21.4% | Increase from a year earlier | S1 ;; 19.9 trillion won | Card spending on tourism | S2
+[s] By the end of November, the total was 21.15 million. They spent almost 20 trillion won by card on travel.
+[s] Visitors rose by 21 percent, but spending rose by about 45 percent. Each person is spending more.
+@bar Where they came from, January to November 2026 | 10,000 people | S2 ;; China=657* ;; Japan=389 ;; Taiwan=224 ;; United States=155
+[t] China sent the most, followed by Japan, Taiwan and the United States. Visitors from Europe and the Middle East also grew strongly.
+[t] Over the same period, arrivals in Japan and Thailand slipped a little. South Korea was moving the other way.
+[s] Dramas and songs, cosmetics and food, even hospitals: the reasons to visit have multiplied.
+[t] People walk the streets they saw in dramas, look for neighborhoods they heard about in songs, buy cosmetics, and visit clinics.
+[h] It is as if four visitors came for every ten people living in the country.
+[x] Card spending covers payments the ministry counts as tourism, without cash and some mobile payments. Someone who came twice is counted twice. The total for all of 2025 was 18.94 million, and for 2019, the best year before the pandemic, 17.5 million.
+
+== Regional airports are getting busy
+@bg ship
+[s] There is even better news. More visitors now fly straight to other regions without passing through Seoul.
+@num 5.91 million | Arrivals at airports and ports outside the capital region | S2 ;; 36.6% | Growth at regional airports | S2 ;; 52.8% | Growth in spending outside the capital region | S2
+[s] Some 5.91 million came in through airports and ports outside the capital region. At regional airports alone, arrivals rose 36.6 percent.
+[t] Spending outside the capital region grew by 52.8 percent, faster than in and around Seoul.
+[t] In Gangneung, on the east coast, visitors more than doubled what they spent on food and drink. Coffee, the sea and a fast train brought them there.
+[t] In Busan's Haeundae district, they spent 94.1 billion won in restaurants and cafes in nine months.
+[t] People on a return visit are more likely to leave Seoul. The first trip is Myeongdong. The second is the sea and a country market.
+@term Capital region | Seoul, Incheon and Gyeonggi Province together. Busan and Jeju are outside it.
+[h] Guests who always came through the front gate are now finding the side doors too.
+[x] Growth looks high partly because it began from a low base. In eleven tourist zones, food and drink spending by visitors rose 94.1 percent to 219 billion won, but growth ranged from 15.9 to 124.0 percent. Flight routes, cruise schedules and festivals made the difference.
+
+== The gap that remains
+@bg tower
+[s] Still, the warmth is not spread evenly.
+@num 32.5% | Visitors who go beyond the capital region | S3 ;; 96.2% | Share of spending in the capital region, Busan and Jeju | S4 ;; 3.8% | Share for everywhere else | S4
+[s] Two out of three visitors see only the capital region and go home.
+[s] The money is even more concentrated. Seoul, Incheon, Gyeonggi, Busan and Jeju took 96.2 percent. Everywhere else shared 3.8 percent.
+[t] So "outside Seoul" mostly means Busan and Jeju. For many towns in the south and center of the country, the boom is still far away.
+[t] Many who land at Cheongju Airport head straight for Seoul. The airport door is open, but places to stay and ways to get around are not joined up.
+[t] With no menu they can read and no way to pay by foreign card, visitors turn away at the door. It is not that there are no guests. The town is not ready for them.
+A lovely place is hard to reach if the bus runs only a few times a day. Renting a car is worrying when the signs are in Korean alone.
+[h] It is like a feast where the house is full of guests, but food is served in only one room.
+[x] The 96.2 percent covers spending in person, without online payments, from January to September 2026. The share for other areas was even lower than a year before. The whole grew while the gap did not close, and that is the task for policy.
+
+== Visitors who come for treatment
+@bg gov
+[t] One group stands out: people who come for medical care. They visit skin clinics, plastic surgeons, health check centers and traditional medicine clinics.
+@num Over 2.2 trillion won | Spent by foreigners on medical tourism | S6 ;; 7.75 million won | Average spent per person, approximate | S6 ;; 92.8% | Seoul's share of medical spending | S5
+[t] A medical visitor spends about 7.75 million won on average. Nearly half of that goes on flights, hotels and food.
+So when one clinic does well, hotels, restaurants and taxis benefit too.
+[t] But over 90 percent of the medical spending went to Seoul. Busan and Jeju are catching up, though the gap is wide.
+[t] There are worries as well. Care for local people must not be delayed because of foreign patients. And agents who hide the real price have to be stopped.
+Some families bring their parents for a health check. If they spend the days before the results in a nearby city, everyone gains.
+Other regions would do well to use what Seoul lacks, such as hot springs, forests and traditional medicine. They could be places to recover in peace.
+@term Medical tourism | Traveling to another country for treatment, beauty care or a health check, and enjoying a trip at the same time.
+[x] The 92.8 percent comes from one card company, BC Card, for the first half of 2026, so the whole picture may differ. With medical spending up 98 percent, what matters is whether interpreters, follow-up care and ways to settle disputes keep pace.
+
+== The plan: half and half
+@bg palace
+[s] The tourism agency wants visitors to be split evenly between the capital region and the rest of the country by 2029.
+@num 27 million | Target for visitors in 2027 | S3 ;; 30 million | Target for 2028 | S3 ;; 10 million | Target for arrivals outside the capital region | S3
+[t] The government moved its goal of 30 million visitors forward from 2030 to 2028. It plans to develop five airports, including Gimhae, Daegu and Cheongju.
+[t] Supporters say visitors follow flight routes. For regions losing people, guests from abroad can be a great help.
+[t] Critics remember airports that were built and then stood empty. They also warn that cheap group tours raise the count but leave little behind.
+[t] Places that are already crowded have other troubles: noisy streets, more rubbish, and rising rents that push residents out.
+Someone who stays two nights and eats at local restaurants helps a town far more than someone who steps off a bus, takes a photo and leaves.
+So we should count more than heads. How many nights did they stay, where did they spend, and are the residents smiling?
+[x] A little over 420 billion won is planned for the airports. The goal is to raise the share of nights spent outside the capital region from 30 to 40 percent. Airlines need seats filled both ways, so new routes also depend on local people traveling abroad.
+
+== A town worth coming back to
+@bg hanok
+[st] So what can a small city do?
+[st] First, join up the journey. From the airport or station to the town, people should be able to buy a ticket and leave a bag in their own language.
+[t] Second, create a day that exists nowhere else: a market at dawn, a meal by the harbor, or making kimchi with a village grandmother.
+Third, help small shops get ready. A menu with pictures and one machine that takes foreign cards can change a great deal.
+[t] Kind words last longer than big buildings. A smile and a pointing hand for someone who is lost is the best advertising there is.
+Safety matters as much as food and beds. Visitors relax when they know, in their own language, which hospital to go to and which number to call.
+[s] Neighboring cities should connect rather than compete. Gyeongju with Andong, or Jeonju with Namwon, can keep a guest for three days.
+[h] If Seoul is a department store, a small town can be the corner shop that people return to.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? What do foreign visitors spend the most on?
+[t] Shopping is still large. Lately, spending on medical care, activities and food has been growing faster.
+? Will foreign visitors come to my town?
+[s] Sights alone are not enough. They come when the road there, a place to rest and a place to eat are all connected.
+? Can I welcome guests without speaking their language?
+Yes. A phone translator and a menu with pictures are often enough. A smile is the best language.
+? What do I need to run a guesthouse in South Korea?
+You must register, and meet fire and hygiene rules. Conditions differ by area, so ask the city or county office first.
+? Do prices go up when visitors increase?
+They can in crowded places. In South Korea, you can report overcharging to the 1330 travel hotline.
+? Which regions do visitors like?
+Busan and Jeju come first. Gangneung, Gyeongju and Jeonju are becoming more popular.
+? Do Koreans travel within their own country?
+Many go abroad for holidays. More than 10 million trips were made to Japan alone by November 2026.
+? Do visitors come in winter?
+Winter is popular with people from Southeast Asia, where snow is rare. Ski resorts and snow festivals help.
+? How do exchange rates affect tourism?
+[t] When the won is weak, a trip to South Korea is cheaper. When it is strong, fewer people may come.
+? What should we watch next?
+[st] Three things: how many visitors spend the night outside the capital region, how much they spend beyond Busan and Jeju, and how many come back.
+
+== The next horizon
+@bg sunrise
+[st] Travelers remember people more than buildings. South Korea's small towns still have many stories to tell.
+When travelers walk through a village that young people have left, a shop that was about to close may keep its lights on a little longer.
+Twenty million is not the finish line. It is a door that has just opened, and it should not open only in Seoul.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Gukje News, visitors to Korea in November | https://www.gukjenews.com/news/articleView.html?idxno=3792101 | 2026.12.24 | C
+@src S2 | Discovery News, Ministry of Culture figures | https://www.discoverynews.kr/news/articleView.html?idxno=1110876 | 2026.12 | C
+@src S3 | Newspim, Korea Tourism Organization plans for 2027 | https://news.nate.com/view/20261225n01114 | 2026.12.25 | C
+@src S4 | Insight, regional gap in visitor spending | https://www.insight.co.kr/news/580346 | 2026.11.03 | C
+@src S5 | Supple, BC Card on visitor spending, first half | https://supple.kr/news/cmsck2bz0007nsxpd1pteaiij | 2026.08.03 | C
+@src S6 | Economy Queen, medical tourism | http://www.queen.co.kr/news/articleView.html?idxno=467026 | 2026.11.27 | C
+@src S7 | Asia Business Daily, visitor spending in regional tourist zones | https://view.asiae.co.kr/article/2026111207581061799 | 2026.11.12 | C
+@src S8 | Herald Business, top tourism news of 2026 | https://www.heraldk.com/article/2026122720350358955 | 2026.12.27 | C

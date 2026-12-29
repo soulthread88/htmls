@@ -1,0 +1,126 @@
+제목: What Local Governments Face This Year
+쇼츠 제목: Two Regions Became One. Is Life Better?
+스레드 제목: Will Your Town Be Better Off in the New Year?
+소개: Today, we look at the tasks facing South Korea's newly elected local governments as they begin their first full year, using data published up to December 29, 2026.
+쇼츠 소개: In South Korea, South Jeolla Province and Gwangju have merged into one special city. Here is what improves and what is hard.
+스레드 소개: Today, we look at how South Korea's cities and counties pay their way, and what changes in the new year, using data published up to December 29, 2026.
+설명: South Korea's first merged region, Jeonnam-Gwangju, opened in July 2026. Local governments raise 47.3 percent of their own money. The gains and frictions of the merger, changes to state grants, and the tasks for the new year, in plain words.
+태그: Korean local government, Jeonnam-Gwangju, merger, local finance, balanced growth, regional policy, South Korea, local budget, KoreaHorizon
+X: South Korea's local governments raise 47.3 percent of the money they spend. In one city, it is 11 percent. The work of the new year starts here.
+기준일: December 29, 2026
+
+== The first full year
+@bg gov
+[t] On June 3, 2026, South Koreans chose new people to run their towns: mayors, county heads, district heads and councilors.
+@num 61.0% | Turnout in the 2026 local elections | S8 ;; 227 | Mayors and heads of counties and districts elected | S8 ;; 4 years | Length of the term | S8
+[t] Turnout was 61 percent, about 10 points higher than four years before. People are paying more attention to how their towns are run.
+[t] The winners took office on July 1. But the budget for 2026 had been drawn up by those before them. In 2027, they work with their own budget for the first time.
+[t] A mayor can change our day more than a president can. Local governments decide how often the bus comes, when the rubbish is collected, and whether the senior center is heated.
+[t] Care works the same way. Who visits an older person living alone, and where parents can leave a child, is decided at the city or county office.
+[t] So the new year is a good time to check whether promises really appear in the budget. Words come out at election time. Intentions show in the budget.
+@term Local government | The bodies that run a province, city, county or district. Residents elect their leaders, and a council keeps watch.
+[h] The new housekeeper is finally writing the household accounts by hand.
+[x] The current term runs until June 2030. How much of the first budget goes to campaign promises, and which old projects are ended, shows the direction of the next years. To see whether checks are working, look at how much the council changed the budget and whether it explained why.
+
+== Two become one
+@bg crossing
+[s] On July 1, 2026, South Korea gained a new kind of city. South Jeolla Province and the city of Gwangju merged into Jeonnam-Gwangju.
+[s] It is the first time that two top-level local governments have joined. They separated in 1986, and came back together after 40 years.
+@num 20 trillion won | Support promised by the government over four years | S1 ;; 5 trillion won | First year's share, in the 2027 budget | S1 ;; 27 | Cities, counties and districts inside it | S2
+[s] The government promised 20 trillion won over four years if they merged. The first 5 trillion is in the national budget for 2027.
+[s] The plan is to use it to attract chip factories and create places for young people to work.
+[t] A larger body can do more. Hospitals, roads and universities can be planned together instead of twice.
+[t] Gwangju's large hospitals, the wide land of South Jeolla and electricity from the sea wind can now be placed in one plan.
+[t] Other regions are watching. If it goes well, more will follow. If not, they will stop.
+@term Merged special city | A new kind of local government formed when a province and a large city join. It receives extra support and some powers from the state.
+[h] Two shops that stood side by side have taken down the wall and opened one large store.
+[x] The first 5 trillion won is split into 1.5 trillion for chips and 3.5 trillion for a future response fund. The main opposition party called for it to be cut entirely, but it passed unchanged. A revision that would write the support clearly into law is still before the National Assembly, and support in later years depends on it.
+
+== One name, three offices
+@bg tower
+[s] Sharing a name does not mean sharing a heart right away.
+[s] The new city works from three headquarters. Departments with similar jobs overlap, and some people say they do not know where to go.
+[s] Its 27 cities, counties and districts are already in a tug of war over how to divide the money.
+[t] Supporters say confusion in the first years is natural. When people set up home together, they argue even about where to keep the dishes.
+[t] Others fear that money and people will gather in the big city, leaving small counties even lonelier.
+[t] What residents want is simple. They do not want to travel farther for a document, and they do not want fewer buses in their village.
+[t] The success of the merger should be judged not by the size of the building, but by whether daily life improved in the most distant island village.
+[h] The wedding is over, and now the couple is settling the rules of the new home.
+[x] After the money for chips and for the running of assigned tasks, the city can decide freely on 2.85 trillion won of the 5 trillion. Experts will judge plans sent in by each area. The dispute is over what should count most: population, land area, or how far behind a place has fallen.
+
+== Less than half of its own money
+@bg palace
+[s] The oldest worry of local governments is money.
+@bar Share of spending raised locally, 2026 | % | S3 ;; National average=47.3 ;; Gyeonggi Province=44.4 ;; Jeonju=22.6 ;; Mungyeong=11.0*
+[s] On average, they raise 47.3 percent of what they spend. In the city of Mungyeong, it is 11 percent. The rest comes from the state.
+[t] Broadly speaking, the state collects eight-tenths of all taxes and local governments two. Yet much of the work for residents is done locally.
+[t] Much of the money from the state comes with instructions. A village may need a bridge, but the money can only be spent on a park.
+[t] In December, Gangwon, Jeju, Sejong and North Jeolla spoke with one voice. They asked for the split to be changed to seven and three.
+When houses stand empty and shops close, tax income falls too. Then there is less money to repair roads and water pipes, and a struggling place struggles more.
+[t] There is an argument against it. If taxes are handed over, cities with many companies and people could simply become richer.
+@term Fiscal self-reliance | The share of a local budget that comes from its own taxes and income. The higher it is, the more a place can stand on its own.
+[x] This ratio falls when state support rises, so a lower figure does not always mean worse finances. It helps to look at the share of money that can be spent freely. For Mungyeong, that is 61.05 percent. If local taxes grow, the system that moves money from richer to poorer areas has to grow too.
+
+== Rules that change in the new year
+@bg night
+[s] In 2027, the rules for state grants to local governments change too.
+@num 67.5 trillion won | General grants in the 2027 budget plan | S5 ;; 20% | Increase in the penalty for unspent money | S5 ;; 50.7% | People living in the capital region, 2023 | S7
+[s] If a local government leaves its budget unspent, or carries it over to the next year, the penalty will be larger.
+[t] The message is not to let money sit. There are many needs, and money in an account helps no one.
+[t] But there is a worry. No one wants to see good pavements dug up at the end of the year just to use up the budget.
+[t] The government wants to develop the country as five large regions and three special provinces, because more than half of the people already live around the capital.
+Moving one factory or one university is not enough. People stay where there are hospitals, schools, cinemas and markets.
+For a grand plan to reach a village, people from the village need a seat at the table where it is made.
+@term General grant | Money the state shares with areas that cannot raise enough on their own. The local government decides how to use it.
+[x] For 2027, grants to the merged city are worked out separately on the old basis and then added up. The new category applies later. Limits on staff costs will also vary by region. The penalty for unspent money can hurt places with large building projects, so delays that could not be avoided, such as natural disasters, need to be treated separately.
+
+== What residents can do
+@bg hanok
+[st] So what can we do as residents?
+[st] First, look up your city's budget once. In South Korea, it is published on each website, often with simple pictures.
+[t] Second, send an idea to the participatory budget. This is how a crossing or a shelter gets built.
+[t] Third, turn on the broadcast when the council meets. You will soon see who came prepared and who is dozing.
+This is not only for the young. Older people who have walked the neighborhood longest know best where it is dark and where it is slippery.
+Keep a record of small complaints as well. When many people say the same thing, it becomes a policy.
+[h] The household accounts should not be left to the housekeeper alone. The whole family should look at them together.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? Does my address change after a merger?
+[s] The first part of the name does. The authorities update most documents for you. If in doubt, ask at the community center.
+? Will other regions merge too?
+[t] Some are discussing it. But residents must be heard and a law must be passed, so it takes time.
+? If my town raises little money, will it go bankrupt?
+No. The state makes up the difference. But the town can decide less for itself.
+? What is the hometown donation system?
+In South Korea, you can give to an area where you do not live, and receive a tax refund and a local product. It does not have to be your hometown.
+? What if a mayor breaks a promise?
+Progress on promises has to be made public. You can ask the council or civic groups, and in serious cases residents can vote to recall a mayor.
+? How do local and national taxes differ?
+Property and car taxes go to local governments. Income and company taxes go to the state. The tax on purchases is shared.
+? Does this matter to people in the capital region?
+Yes. If other regions cannot hold on, more people will move in, and housing and commuting will become harder.
+? Does moving public offices to the regions help?
+It brings jobs and customers. For the effect to last, families need schools and hospitals so that they can move together.
+? Can anyone take part in the participatory budget?
+[t] In most places, yes, if you live or work there. Ideas are usually accepted in spring and summer.
+? What should we watch next?
+[st] Three things: whether the law on support for the merged city is revised, whether the split of taxes changes, and whether the budget in your own town is spent on people.
+
+== The next horizon
+@bg sunrise
+[st] The true size of a country shows not in its largest city, but in its smallest village.
+[s] Merging is not the goal, and neither is dividing. The goal is to make each day a little easier for the people who live there.
+It is not distant politics but the small budget close to home that changes our day.
+In the first month of the year, why not write down what your mayor promised? A promise gains strength when someone is watching.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Kyunghyang Shinmun, Jeonnam-Gwangju and 20 trillion won | https://www.khan.co.kr/article/202612031415001/ | 2026.12.03 | C
+@src S2 | Segye Ilbo, five months after the merger | https://www.segye.com/newsView/20261201516229 | 2026.12.01 | C
+@src S3 | e-National Indicators, local fiscal self-reliance | https://www.index.go.kr/unity/potal/main/EachDtlPageDetail.do?idx_cd=2458 | 2026.06.04 | A
+@src S4 | City of Mungyeong, 2026 budget disclosure | https://www.gbmg.go.kr/portal/Downfiles/view_2026_01/2026%EB%85%84%20%EC%98%88%EC%82%B0%EA%B8%B0%EC%A4%80%20%EC%9E%AC%EC%A0%95%EA%B3%B5%EC%8B%9C.pdf | 2026.02 | A
+@src S5 | Wide Economy, changes to local grants for 2027 | https://www.widedaily.com/news/articleView.html?idxno=304291 | 2026.11.20 | C
+@src S6 | Jaekyung Ilbo, joint request by special provinces | https://news.jkn.co.kr/post/1186722 | 2026.12.22 | C
+@src S7 | Money Today, the capital region and balanced growth | https://www.mt.co.kr/policy/2026/01/05/2026010213437816285 | 2026.01.05 | C
+@src S8 | Wikipedia, 2026 South Korean local elections | https://en.wikipedia.org/wiki/2026_South_Korean_local_elections | 2026.12 | C

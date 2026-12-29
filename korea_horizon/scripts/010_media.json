@@ -1,0 +1,17 @@
+{
+ "videos": {},
+ "images": {},
+ "thumb": {
+  "longform": "night",
+  "shorts": "tower",
+  "threads": "crossing"
+ },
+ "art": {
+  "longform": "A friendly plain white humanoid robot of original design seen from behind on a wide stage before bright abstract lights. No text, no logos, no recognizable people.",
+  "shorts": "Vertical close view of a delicate robot hand holding an egg against a dark background. No text, no logos, no recognizable people.",
+  "threads": "A crowd seen from behind looking at a walking robot of original design in a large exhibition hall. No text, no logos, no recognizable people.",
+  "night": "Close view of a robot knee joint with fine metal parts under a warm lamp. No text, no logos, no recognizable people.",
+  "hanok": "An older person seen from behind climbing garden steps with a slim knee support under loose trousers. No text, no logos, no recognizable people.",
+  "han": "A small workshop at night with a half-built robot arm on a bench. No text, no logos, no recognizable people."
+ }
+}

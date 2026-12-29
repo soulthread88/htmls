@@ -1,0 +1,126 @@
+제목: Interest Rates, Prices, and Household Budgets
+쇼츠 제목: Rates Went Up Three Times. What About You?
+스레드 제목: Higher Interest, Same Paycheck. How Do Families Cope?
+소개: Today, we look at why interest rates and prices are rising in South Korea, and what families with debt should check, using data published up to December 29, 2026.
+쇼츠 소개: South Korea's central bank raised interest rates three times in 2026. How much more will a family pay? Here is the short version.
+스레드 소개: Today, we talk about interest rates, prices and household debt in South Korea in plain words, using data published up to December 29, 2026.
+설명: The Bank of Korea has raised its base rate three times since July 2026, to 3.25 percent. The average mortgage rate is 4.98 percent and household debt stands at 2,030 trillion won. What it means for families, and how to prepare, in numbers.
+태그: Korea interest rates, inflation, household debt, mortgage, Bank of Korea, cost of living, self-employed, Korean economy, KoreaHorizon
+X: The Bank of Korea has raised rates three times since July 2026. On a loan of 100 million won, that is over 60,000 won more a month.
+기준일: December 29, 2026
+
+== Three increases
+@bg gov
+[s] The Bank of Korea raised interest rates three times in the second half of 2026.
+@bar Bank of Korea base rate | % | S2 ;; Until June 2026=2.50 ;; July=2.75 ;; August=3.00 ;; November=3.25*
+[s] It moved in July, August and November. The base rate went from 2.50 percent to 3.25 percent.
+[s] Think of a family with a loan of 100 million won. If their rate rises by 0.75 points, they pay 750,000 won more a year, or over 60,000 won a month.
+[s] If their pay has not gone up as much, they have to cut back somewhere else.
+[s] With 300 million won, it is over 180,000 won a month. Several days of groceries now go to interest.
+[t] Not every loan rises in the same way. It depends on whether the rate can change, or was fixed from the start.
+[t] The November decision was not unanimous. Of seven members, five voted to raise and two wanted to wait. It was a hard call.
+Until the spring of 2026, the rate had stayed the same for more than a year. For families used to low rates, this is a sudden change.
+@term Base rate | The reference rate set by the central bank. When it rises, bank rates for loans and savings follow over time.
+[h] It is like a dial that controls the temperature of money. If things are too hot, the rate goes up to cool them. If too cold, it comes down.
+[x] The sums assume that the loan is not being paid down and that its rate moves exactly with the base rate. In practice, bond yields, discounts and repayment methods matter. Members' views of the rate in six months range from 3.25 to 3.75 percent, so one or two more increases are possible.
+
+== Why did it go up?
+@bg ship
+[t] Rates went up because the economy is running hot. Chip exports have soared, and the country is earning far more.
+@num 3.9% | Growth forecast for 2026 | S3 ;; 4.1% | Growth forecast for 2027 | S3 ;; 2.0% | The central bank's target for inflation | S3
+[t] When more money moves around, prices rise. The bank expects inflation to stay above its 2 percent target for some time.
+[t] Housing and debt were worries too. Many people still expect prices around Seoul to go up, so they keep borrowing to buy homes.
+[t] Here is the difficulty. The heat is in chips, but the cold water falls on the whole neighborhood.
+Restaurants, hair salons and small workshops have not felt the spring yet, but their interest has already gone up. The two members who voted to wait shared that concern.
+[h] It is like turning off the heating in the whole house because the kitchen is hot. The kitchen cools down, but the back room gets colder.
+[x] The bank raised its growth forecast for 2026 from 3.3 to 3.9 percent, and for 2027 from 2.9 to 4.1. When growth is concentrated in one industry, using rates against inflation costs local shops and the self-employed more. That is why some call for budget policy and lending rules to share the work.
+
+== Prices: what fell and what rose
+@bg park
+[s] What about prices? In November 2026, they were 2.7 percent higher than a year before.
+@bar Increase over one year, November 2026 | % | S4 ;; Fuel=11.1* ;; Processed food=3.2 ;; Eating out=3.0 ;; All items=2.7
+[s] Fuel rose the most, by more than 11 percent. War in the Middle East has pushed up oil since the spring.
+[s] There is good news too. Fresh food, such as vegetables and fruit, became 7.4 percent cheaper.
+[t] Cabbage fell by more than 27 percent, a relief for families making kimchi for the winter. Korean beef, on the other hand, rose by over 9 percent.
+[t] Processed foods such as noodles and snacks cost 3.2 percent more. Eating out rose 3 percent, so a family of four now thinks twice before going to a restaurant.
+[t] There is a reason we do not feel it when inflation slows. Prices are rising more slowly, but they have not gone back to where they were.
+[t] We also remember what we buy often. If lunch costs more every day, a cheaper washing machine does not cheer us up.
+@term Living cost index | A price index made only of things people buy often. It is closer to what families feel.
+[x] Leaving out food and energy, prices rose 2.9 percent, more than the total. So even without temporary factors, prices are climbing. It takes time for costs to spread to restaurants and services, so inflation comes down slowly even after oil settles.
+
+== Debt above 2,000 trillion won
+@bg tower
+[s] Now for debt. South Korean households owe more than 2,030 trillion won.
+@num 2,030.5 trillion won | Household debt, end of September 2026 | S6 ;; 1,202.3 trillion won | Of which loans for housing | S6 ;; 4.98% | Average mortgage rate | S8
+[s] About six-tenths of it is for housing. The average mortgage rate is 4.98 percent, the highest since the spring of 2012.
+[t] Some things have improved. Incomes grew faster than debt, so debt fell from 139 to 135.7 percent of income in a year.
+[t] But an average is not everyone's story. A worker at a large company who got a raise and a shopkeeper with fewer customers live in different worlds.
+[t] The share of household loans that are overdue edged up to 1.01 percent. It is higher at savings banks and similar lenders than at ordinary banks.
+[t] Among the self-employed who borrowed from several places and have low income or credit, about 12 percent of loans are not being repaid on time.
+@term Overdue rate | The share of loans on which payment is more than a month late.
+[h] The average height of the neighborhood has grown, but in some homes the water is still up to the neck.
+[x] Overdue household loans stand at 2.28 percent outside banks, over five times the 0.41 percent at banks. For vulnerable self-employed borrowers it is 12.54 percent, against 0.76 for others. The financial system can be stable while some families are in crisis. Both can be true.
+
+== Who smiles and who does not
+@bg crossing
+[t] Higher rates do not hurt everyone. People with savings and no debt earn more interest.
+[t] Many older people use that interest to help pay for daily life. For them, the years of low rates were harder.
+[t] Supporters say that if prices are not brought under control now, the pain will be greater later. Inflation eats away at pensions and wages.
+[t] Critics say that raising rates while business is slow makes small shops close first.
+[t] For a young couple hoping to buy a home, it cuts both ways. Interest is a burden, but slower price rises may give them a chance.
+Renters feel it too. When a landlord pays more interest, a request for higher rent may follow.
+So there is no rate that is good for everybody. What matters is having something in place so that the weakest can hold on.
+
+== What a family can do
+@bg hanok
+[st] So what can a family do?
+[st] First, write all your loans on one sheet of paper: who you owe, how much, at what rate, and when the rate changes.
+[t] Second, it usually helps to pay down the most expensive debt first. Card loans and cash advances carry especially high interest.
+[t] Third, you can ask your bank for a lower rate. In South Korea, you have the right to do so if your income or credit has improved.
+[t] If it becomes hard to pay, the most important thing is to ask for advice before you fall behind. In South Korea, you can call the Credit Counseling and Recovery Service on 1600-5500, or 1397 for help with low-income finance.
+Even a small fund that covers three months of living costs brings peace of mind. You will not need an urgent loan if you fall ill or lose work.
+Be careful with messages that offer easy loans. If they ask you to send money first, it is a scam.
+List what leaves your account each month as well. Channels no one watches and memberships no one uses add up quietly.
+Do not hide it from your family, either. What everyone knows about, everyone can help reduce.
+[h] It is better to check the roof when clouds gather than to look for an umbrella once it is raining.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? Will rates go up again?
+[s] It is possible. The next decision is on January 14, 2027, and it will depend on inflation and housing.
+? Should I switch to a fixed rate now?
+[t] It depends on your situation. Work out the switching fee and the years left, and ask two or three banks.
+? Should I put my savings away for a long time?
+No one knows for sure whether rates will rise more. Splitting savings over different periods lowers the risk of leaning one way.
+? When will inflation calm down?
+The central bank expects 2.4 percent in 2027, slightly lower. Another jump in oil could change that.
+? Is the country in danger with this much debt?
+Not right away. The central bank says the financial system is broadly stable. But there are weak spots.
+? Where can the self-employed get help?
+In South Korea, call 1357, the line for small businesses, for loans and advice.
+? Do house prices fall when rates rise?
+There is pressure to fall, but it is not certain. If new homes are scarce, prices can hold.
+? Are my savings safe if a bank gets into trouble?
+In South Korea, up to 100 million won, including interest, is protected at each institution. It is safer to split large sums.
+? What about people who live on a pension?
+The national pension rises each year with prices. Many private pensions do not, so it is worth checking.
+? What should we watch next?
+[st] Three things: the decision on January 14, 2027, the price of oil, and whether wages rise outside the chip industry.
+
+== The next horizon
+@bg sunrise
+[st] A rate is a number, but it is people who pay the interest. The weight of getting through a month does not appear in statistics.
+[s] Write down your debts, share them with your family, and ask for help early. It is the best preparation you can make today.
+In a year when the country does well, let us mend the roof of the weakest home. That is how we get through the next rain together.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Bizwatch, base rate raised to 3.25 percent | https://news.bizwatch.co.kr/article/finance/2026/11/26/0017 | 2026.11.26 | C
+@src S2 | Bank of Korea base rate history | https://finez.kr/blog/bok-base-rate/ | 2026.12 | C
+@src S3 | Asia Business Daily, monetary policy statement | https://view.asiae.co.kr/article/2026112610564805865 | 2026.11.26 | C
+@src S4 | Special Times, consumer prices in November | https://www.specialtimes.co.kr/news/articleView.html?idxno=492834 | 2026.12.02 | C
+@src S5 | Seoul Economic TV, prices by item in November | https://www.sentv.co.kr/article/view/sentv202612020016 | 2026.12.02 | C
+@src S6 | Etoday, household debt in the third quarter | https://www.etoday.co.kr/news/view/2649607 | 2026.11.18 | C
+@src S7 | Metro Seoul, Bank of Korea Financial Stability Report | https://www.metroseoul.co.kr/article/20261223500217 | 2026.12.23 | C
+@src S8 | Segye Ilbo, loan rates and vulnerable borrowers | https://www.segye.com/newsView/20261127510576 | 2026.11.27 | C
+@src S9 | Digital Times, overdue loans of the self-employed | https://www.dt.co.kr/article/12102100 | 2026.12.23 | C

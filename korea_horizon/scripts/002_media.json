@@ -1,0 +1,17 @@
+{
+ "videos": {},
+ "images": {},
+ "thumb": {
+  "longform": "tower",
+  "shorts": "ship",
+  "threads": "night"
+ },
+ "art": {
+  "longform": "Rows of glowing memory chips stacked like apartment towers beside a container port at dusk. No text, no logos, no recognizable people.",
+  "shorts": "Vertical close view of a tall stack of thin memory chips with warm golden light between the layers. No text, no logos, no recognizable people.",
+  "threads": "A stool with one thick leg standing on a dark polished floor, two thin new legs lying beside it, warm side light. No text, no logos, no recognizable people.",
+  "ship": "A cargo plane being loaded with small sealed crates at night on a wet airport apron. No text, no logos, no recognizable people.",
+  "night": "Endless aisle of a data center with soft blue light and one warm lamp at the end. No text, no logos, no recognizable people.",
+  "palace": "Several woven baskets on a wooden table holding different goods: a ship model, medicine bottles, cosmetics jars, fruit. No text, no logos, no recognizable people."
+ }
+}

@@ -1,0 +1,134 @@
+제목: Pensions and Retirement: How Long to Work?
+쇼츠 제목: How Long Should We Work? Korea's Answer
+스레드 제목: Retirement at 65: Who Would It Cover?
+소개: Today, we look at how retirement and the national pension are changing in South Korea, and how to prepare for later life, using data published up to December 30, 2026.
+쇼츠 소개: Older South Koreans say they want to work until they are 73.6 on average. Here is a short guide to retirement and pensions.
+스레드 소개: Today, we look at who would be covered by a bill to raise South Korea's retirement age to 65, and how pensions are changing, using data published up to December 30, 2026.
+설명: A bill before South Korea's National Assembly would raise the retirement age to 65 by 2037. How it differs by year of birth, a pension contribution rate of 10 percent in 2027, the gap before pensions begin, and worries about jobs for the young, in numbers.
+태그: retirement age, national pension, Korea pension, rehiring, older workers, pension reform, income gap, youth jobs, KoreaHorizon
+X: South Koreans leave their longest job at 53 on average. They want to work until 73.6. Twenty years lie in between.
+기준일: December 30, 2026
+
+== Between 53 and 73.6
+@bg han
+[s] How long do South Koreans want to work?
+@num 53.0 | Average age leaving the longest job | S1 ;; 73.6 | Age until which people want to work | S1 ;; 10.1 million | Workers aged 55 to 79 | S1
+[s] People aged 55 to 79 said they want to work until 73.6 on average, the highest age ever recorded.
+[s] Yet the average age at which they left their longest job is 53. That is a gap of twenty years.
+[s] How to live through those years has become a question for the whole country.
+[t] In 2026, the number of workers aged 55 to 79 passed ten million for the first time, 3.4 million more than ten years ago.
+[t] Asked why, more than half say they need the money for living costs. Nearly four in ten say they enjoy working.
+So the wish to work longer holds two feelings: the need to earn, and the hope of being useful.
+Let's look in turn at how retirement and pensions are changing.
+@term Retirement age | The age at which a company can end a person's job. South Korean law does not allow it to be set below 60.
+[h] The train tells you to get off at station 53, but you were going to station 73. You have to decide whether to walk or to change trains.
+[x] The average of 53.0 includes women who left for family reasons and people whose businesses failed. Slowdowns and closures accounted for 24.9 percent of departures and poor health for 22.1 percent. Few people reach the official retirement age in their main job, so changing the law alone will not solve the problem.
+
+== The road to 65
+@bg palace
+[s] A bill to raise the retirement age to 65 is before the National Assembly. It has not passed yet.
+@bar Retirement age under the bill | years | S2 ;; Now=60 ;; 2029=61 ;; 2031=62 ;; 2033=63 ;; 2037=65*
+[s] It would become 61 in 2029 and rise by one year every two years, reaching 65 in 2037.
+[t] Rehiring would fill the gap. From 2028, companies would in principle have to rehire people who reach retirement age and want to stay.
+[t] People born in 1967 turn sixty in 2027. Sadly, the bill as written does not cover them.
+[s] The aim is to close the empty years between a last paycheck and a first pension.
+[t] Those born in 1968 could work one more year. For those born from 1969 to 1972, the age would rise step by step from 62 to 65.
+[s] From those born in 1973, the retirement age itself would be 65.
+However, pay and duties may change on rehiring. The old salary is not guaranteed.
+[t] All of this could change in the National Assembly. Full review is expected in 2027.
+@term Rehiring | Leaving at retirement age and then signing a new contract with the same company. Pay and hours are set again.
+[x] The bill was introduced on December 3, 2026, and assumes a start date of July 1, 2027. Employers could refuse only for reasons such as health or a lost license, and workers could appeal within three months. The most disputed part would let employers change pay systems until 2036 through consultation, without majority consent.
+
+== What you pay and what you receive
+@bg gov
+[s] Next is the national pension. From January 2027, contributions go up.
+@num 9.5% → 10% | Contribution rate in 2027 | S4 ;; 13% | Rate in 2033 | S4 ;; 43% | Pension as a share of average income | S4
+[s] The rate rises from 9.5 to 10 percent of income. It will go up by half a point each year until it reaches 13 percent in 2033.
+[t] Employees split it with their company. On a monthly income of 3 million won, a worker's part rises from 142,500 won to 150,000 won.
+[t] People who run their own business pay it all. On the same income, that means 300,000 won instead of 285,000.
+[t] The target for benefits also rose, from 41.5 to 43 percent of average income. For people already receiving a pension, this changes nothing.
+[t] From 2027, more credit is given for time in military service and for having children.
+The law now also says that the state guarantees payment, to ease fears that the money will run out.
+[h] The whole family has agreed to put a little more rice into a shared storehouse, so that those filling it now will still find enough later.
+[x] The 43 percent assumes an average earner who pays in for 40 years. Most people pay for less time and receive less. The fund stood at 1,540 trillion won in January 2026, and 68 percent of it came from investment returns. Many experts say the reform delays the day the fund runs out but does not remove it.
+
+== The empty years before the pension
+@bg night
+[s] The trouble is that work ends before the pension begins.
+@num 63 | Age when pensions start now | S3 ;; 65 | Starting age from 2033 | S3 ;; Up to 5 years | Gap if you stop at 60 | S3
+[s] Today it starts at 63. It moves to 64 in 2028 and 65 in 2033.
+[t] Someone born in 1969 or later who stops working at 60 could have no income for five years.
+[t] This is called the income gap. It is the biggest reason for raising the retirement age.
+[t] Pensions are not large either. Adding up all kinds, people aged 55 to 79 receive an average of 880,000 won a month. That is little more than half of the 1.54 million won needed for one person's basic living costs.
+[t] Those who paid into the national pension for over twenty years do better, with about 1.17 million won a month. The longer you pay, the more you receive.
+You can start early, but each year earlier cuts it by 6 percent. Each year later adds 7.2 percent. Consider both your health and your finances.
+@term Income gap | The period between the end of work and the start of a pension. People have to work again or live on savings.
+[x] The 880,000 won comes from a survey that adds national, public employee, basic and private pensions. The average national old-age pension alone was 700,427 won in January 2026. Averages include people who paid for only a short time, so check your own estimate with the pension service.
+
+== Jobs for the young, costs for companies
+@bg crossing
+[st] People disagree about raising the retirement age.
+[t] Supporters say people should be able to work until their pension begins. With fewer people of working age, experience is needed.
+[t] Labor groups say the bill moves too slowly. They fear lower pay and worse conditions.
+The bill is meant to answer both sides, yet neither side is fully satisfied with it.
+[t] Companies talk about cost. If pay keeps rising with years of service, one business group estimates an extra 30 trillion won a year.
+[t] The young are worried as well. After the age was last raised to 60, one study found that each additional older worker went with 0.4 to 1.5 fewer young ones.
+[s] A bigger problem is that the benefits are uneven.
+@bar Workplaces with a retirement system | % | S3 ;; 300 or more workers=95.1* ;; Fewer than 30=20.8
+[s] Nearly all large companies have a retirement age. Among those with fewer than thirty workers, only one in five does.
+[t] So even if the law changes, it may feel distant to many people in small companies.
+A common proposal is to base pay on the job rather than on age, and to use the savings to hire young people. It is easy to say, but it asks everyone to give something up.
+[h] For one more person to sit on a long bench, everyone has to move over a little. The question is who moves, and how far.
+[x] The 0.4 to 1.5 figure is a Bank of Korea analysis of the 60-year rule that began in 2016, and the effect was clearest in large and unionized firms. Japan let companies choose among raising the age, ending it, or rehiring up to 65, and widened the duty over many years. Most chose rehiring.
+
+== What you can do today
+@bg tower
+[s] While we wait for the law, there are things we can do.
+[t] First, find out how much your pension will be. In South Korea, you can call the pension service at 1355.
+[t] Second, see whether you can fill in the periods you missed. You need ten years of payments to receive a monthly pension.
+[t] Third, write down how much you will need between leaving work and receiving a pension. When a vague worry becomes a number, a way forward appears.
+[t] Fourth, learn one more thing you could do for a living. It may be a certificate, or teaching what you already know.
+[s] Fifth, look after your health. A body without pain is the strongest pension of all.
+It is wise to reduce debt while you still have a salary. Think twice before using your retirement money to open a shop in a hurry.
+Couples should talk together too, about how long to work, where to live, and what they would like to do.
+[x] Voluntary enrollment, paying missed periods later, and continuing after 60 are the main ways to lengthen a pension record. Because the rate rises every year, the cost of paying later depends on when you apply. This is general information. Effects on tax and health insurance differ by person.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? Is retirement at 65 decided?
+[s] No. The bill is before the National Assembly, and full review is expected in 2027.
+? I was born in 1967. Am I covered?
+Not under the current bill. Ask your company whether it has its own rehiring system.
+? If I work longer, will my pay stay the same?
+[t] Not necessarily. Pay can be set again when hours or duties change.
+? How much will pension contributions rise?
+They become 10 percent of income in 2027. Employees pay half of that, or 5 percent.
+? I already receive a pension. Will it be cut?
+[t] This reform does not cut it. It rises a little every January in line with prices.
+? Is it good to start my pension early?
+Each year earlier reduces it by 6 percent, and the lower amount lasts for life. It is better to choose this only when you really need it.
+? Can I work while receiving a pension?
+Yes. If you earn a lot, part of it may be reduced, so ask at 1355 first.
+? Will I get nothing if the fund runs out?
+The law says the state guarantees payment. How to share the cost between contributions and taxes still has to be discussed.
+? The self-employed have no retirement age, do they?
+That is right. So it is even more important for them to keep up the national pension and their own savings.
+? What should we watch next?
+[st] Three things: how the National Assembly changes the bill, what help small companies receive, and whether it includes a promise of jobs for the young.
+
+== The next horizon
+@bg sunrise
+[st] Age is not a reason to stop working. It is a reason to change how we work.
+The experience of parents and the new energy of their children need not compete. One can carry on to the other.
+A country where those who want to rest can rest in peace, and those who want to work can work with respect: that is the horizon we can build together.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Segye Ilbo, 2026 survey of older people | https://www.segye.com/newsView/20260805511809 | 2026.08.05 | C
+@src S2 | Newsis, timeline of the retirement bill | https://newsis.com/view/NISX20261205_0003897088 | 2026.12.05 | C
+@src S3 | Yonhap News, outlook for retirement reform in 2027 | https://supple.kr/news/cmxzaebps5dzvcmlokw8l4cdp | 2026.12.23 | C
+@src S4 | National Pension On Air, pension changes in 2027 | https://www.npsonair.kr/advantages/4062 | 2026.12.23 | A
+@src S5 | Daum News, average national pension | https://v.daum.net/v/20260506050239229 | 2026.05.06 | C
+@src S6 | Kuki News, pensions after 20 years or more | https://www.kukinews.com/article/view/kuk202605030016 | 2026.05 | C
+@src S7 | Wikitree, pension fund and investment returns | https://www.wikitree.co.kr/articles/1132933 | 2026.04 | C
+@src S8 | Segye Ilbo, early and deferred pensions | https://www.segye.com/newsView/20261130510094 | 2026.11.30 | C

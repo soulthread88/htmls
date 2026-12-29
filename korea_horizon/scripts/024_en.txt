@@ -1,0 +1,131 @@
+제목: Can Biotech Be Korea's Next Big Export?
+쇼츠 제목: Can Biotech Be Korea's Next Big Export?
+스레드 제목: Korean Biotech: What Works and What Is Still Hard
+소개: Today, we ask whether South Korea's biotech industry can become a leading export after semiconductors, using data published up to December 30, 2026.
+쇼츠 소개: Medicines made in South Korea are reaching the world. Can biotech become the next big export? Here is a short answer.
+스레드 소개: Today, we look at what is going well in South Korean biotech and what is still hard, using data published up to December 30, 2026.
+설명: South Korea's medicine exports are estimated at $12 billion in 2026. Factories that make drugs for others, 23 trillion won in technology deals, failed trials and small firms short of money, in numbers. This is information, not investment advice.
+태그: Korean biotech, medicine exports, new drugs, contract manufacturing, Samsung Biologics, Celltrion, Hanmi, licensing, KoreaHorizon
+X: South Korean biotech firms signed technology deals worth about 23 trillion won in 2026. But the money on paper and the money in the bank are very different.
+기준일: December 30, 2026
+
+== A country that exports medicine
+@bg tower
+[s] For a long time, South Korea bought its medicine from others. Now it is becoming a country that sells it.
+@num $12 billion | Estimated medicine exports, 2026 | S1 ;; 15.4% | Growth from a year earlier | S1 ;; $13 billion | Forecast for 2027 | S1
+[s] South Korea's medicine exports are estimated at $12 billion in 2026, 15 percent more than a year earlier.
+[s] Nearly two-thirds are biologics, medicines made by growing living cells.
+[t] Biologics are not like ordinary pills. Cells are grown in large tanks, and the proteins they make are collected and turned into injections.
+[t] A small change in temperature can ruin a whole batch. Not every country can do this.
+[t] Still, South Korea's total exports passed $1 trillion in 2026. Medicine makes up only a little over 1 percent.
+[s] Many hospital injections for cancer and arthritis are medicines of this kind. Some made in South Korea are used on the other side of the world.
+It has grown a lot, but it is too early to compare it with semiconductors. Let's look separately at what works and what is hard.
+@term Biologic | A medicine made from substances produced by living cells. Many treatments for cancer and arthritis are biologics.
+[h] If a pill is a cookie baked from a recipe, a biologic is more like wine made with living yeast. With the same ingredients, skill decides the result.
+[x] Agencies define the industry differently. The trade ministry counts $16.6 billion of bio-health exports for January to November 2026. The Korea Health Industry Development Institute, which includes cosmetics, estimates $33.7 billion for the year. Mixing the two leads to wrong growth rates.
+
+== The factories that make other people's medicine
+@bg ship
+[s] What South Korea does best is making medicine for other companies.
+@num 1.49 trillion won | Samsung Biologics sales, third quarter | S2 ;; 1.58 trillion won | Celltrion sales, third quarter | S2 ;; 845,000 liters | Samsung Biologics capacity | S3
+[s] Samsung Biologics had sales of 1.49 trillion won in the third quarter of 2026. Of every 100 won, 43 were profit.
+[t] Its plants in Incheon and the United States can run tanks holding 845,000 liters, among the largest capacities in the world.
+[t] It has won $22 billion worth of orders so far. Big drug companies hand the work to South Korea instead of building plants.
+[t] Celltrion takes another path. It makes medicines that work the same as biologics whose patents have ended, and sells them for less.
+Clients rarely change plants. If they move, they must prove all over again that the medicine is the same.
+[s] Its third-quarter sales reached 1.58 trillion won, up by more than half in a year.
+Lotte finished its first plant in Songdo in November 2026. The district is turning into a town that makes medicine for the world.
+@term Contract manufacturing | Making medicine on behalf of another company. The key skill is making it exactly the same every time.
+[h] Samsung Biologics is like a huge kitchen that cooks for famous restaurants. Celltrion is like a restaurant that recreates a famous dish and sells it for less.
+[x] The operating margins of the two were about 43 and 33 percent. South Korea's output of biologics passed 7 trillion won for the first time in 2025, but over 98 percent of the increase came from Celltrion. A few companies shape the average for the whole industry.
+
+== Selling the technology
+@bg night
+[s] The second path is selling the technology behind new medicines.
+@bar Value of technology deals | trillion won | S4 ;; 2025=27.6 ;; 2026=23.2*
+[s] In 2026, South Korean companies signed 17 such deals worth about 23 trillion won, 16 percent less than in 2025.
+[t] Taking one new drug all the way takes more than ten years and a great deal of money. So many firms develop it part of the way and pass it to a bigger company.
+[t] Alteogen sold a method that turns a long drip into a quick injection under the skin. Hanmi licensed drugs for obesity and a rare disease to American companies.
+[s] But do not take the big numbers at face value. Most of the money comes only if the drug succeeds.
+[t] In Hanmi's three deals, the money promised up front is about 8 percent of the maximum.
+[t] And the top three companies account for more than 80 percent of the total. For many others, this is still a distant story.
+@term Technology deal | A contract that hands the rights to a developing drug to another company in return for payment. The more it succeeds, the more is paid.
+[h] It is like selling a young tree rather than a full-grown one, with a promise to share the fruit if it grows well.
+[x] The total adds up the maximum value of announced deals. Milestone payments require passing trials, winning approval and meeting sales goals. Rights are sometimes returned, as with a cancer drug candidate Hanmi licensed out in 2016, whose return was decided in 2026.
+
+== Four new drugs, and a painful failure
+@bg han
+[s] In 2026, four new drugs developed in South Korea were approved, the most in five years.
+@num 4 | New Korean drugs approved, 2026 | S3 ;; 45 | Total since 1999 | S3 ;; 85.7% | Share price one firm lost after failed trials | S3
+[t] One is a blood cancer treatment that takes a patient's own cells, changes them and puts them back. Another is an obesity injection made by a South Korean company.
+[t] But the failures were large too. A company developing a treatment for knee arthritis saw two final trials in the United States both miss their goals.
+[t] Its share price fell by more than 85 percent, a deep wound for investors who had waited for years.
+[s] That is how hard new drugs are. People in the field say only about one in ten thousand candidates ever reaches the pharmacy.
+Failure is nothing to be ashamed of. But a company must share bad news quickly and honestly if it wants people to believe in its next attempt.
+[x] Kolon TissueGene's cell and gene therapy missed the co-primary endpoints in both phase 3 trials. HLB's combination therapy for liver cancer was sent back by the US Food and Drug Administration in July and filed again in October. The target date for a decision is April 9, 2027.
+
+== A cold winter for small firms
+@bg crossing
+[s] The big companies are smiling, but the small ones are cold.
+@bar Operating margin by sales size, to September 2026 | % | S5 ;; Over 1 trillion won=19.3* ;; 500b to 1 trillion=10.5 ;; 100b to 500b=6.8
+[t] Companies with yearly sales above 1 trillion won kept 19 won of every 100. Smaller ones kept around 7 to 10.
+[t] Young firms doing early research have nothing to sell yet. When investment stops, the research stops as well.
+[t] One industry group compared 2026 to a cloudy day with hail. The totals look good, but the seeds are drying up.
+[s] The seeds of future medicines are mostly in small laboratories like these. If they freeze, there will be nothing to harvest in ten years.
+Government support grew, but much of it went to companies that had already matured. Critics say too little reached new laboratories.
+Some firms gave up plans to list on the stock market. When early investors cannot get their money back, new money does not come in.
+[x] Sales at 82 listed bio-healthcare firms rose 13 percent to 30 trillion won in the first nine months of 2026, and research spending rose 15.6 percent to 3.28 trillion won. The data include some makers of cosmetics and medical devices, and leave out unlisted start-ups.
+
+== Three mountains to cross
+@bg gov
+[st] To become a leading export, biotech has three mountains to cross.
+[t] The first is the United States, where pressure is growing both to make drugs at home and to lower their prices.
+[t] So Samsung Biologics and Celltrion have bought plants in America. That avoids tariffs, but it adds fewer jobs in South Korea.
+[t] The second is China. Its companies finish trials quickly and cheaply, and sell their technology to the world's largest drug makers.
+[t] The third is people and money. Patient investors are scarce, and so are people who understand both medicine and data.
+[t] Hospitals and factories should also help laboratories solve the problems that hold them back.
+There is a clear chance as well. By 2030, patents on many best-selling drugs will end, shaking up a market of about 400 trillion won.
+Optimists say South Korea's manufacturing skill will fill that space. Others warn that with only factories and no drugs of its own, the country will stay in someone else's kitchen.
+Both are right. The money earned by making has to flow into finding new medicines.
+[x] Contract manufacturing earns steady profits but needs huge plants, and sits idle if a client's drug fails. New drugs rarely succeed but earn a lot while patents last. Because the risks differ, growing both spreads the shock for the country as a whole.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? Can biotech grow as large as semiconductors?
+[s] Not any time soon. But it depends less on the business cycle, so it can become a steady pillar of exports.
+? Are medicines made in South Korea safe?
+Exported drugs pass strict inspections by the United States and Europe. Every medicine has side effects, so ask your doctor or pharmacist how to use it.
+? Are lower-cost biologic copies less effective?
+[t] They are approved after tests show no meaningful difference in effect or safety. Talk to your doctor before switching.
+? Can I trust news of deals worth trillions of won?
+[t] That is the most a company could receive. Look at how much is paid up front.
+? How long does it take to make a new drug?
+Usually more than ten years. Trials in people alone have three stages.
+? Should I buy biotech stocks?
+We do not recommend investments. Just remember that a single trial result can change the price greatly.
+? What kind of people do biotech companies look for?
+[t] Not only researchers. They need technicians to run plants, people who protect quality, and people who work with data.
+? Will our medicine get cheaper?
+Lower-cost versions can ease the burden on health insurance. But new drugs are expensive, so total spending may still rise.
+? Can artificial intelligence make drugs?
+It shortens the search for candidates. Trials in people still cannot be skipped.
+? What should we watch next?
+[st] Three things: American policy on drug prices and tariffs, actual sales of new Korean drugs, and whether money returns to small firms.
+
+== The next horizon
+@bg sunrise
+[st] Money can build a factory, but a new medicine takes time and trust.
+Hands that were good at making other people's medicine now dream of their own.
+When failure is not hidden and people are helped to try again, South Korea's biotech will become more than a number. It will reach people who are ill.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Dailypharm, health industry export outlook | https://www.dailypharm.com/user/news/345566 | 2026.12.10 | C
+@src S2 | Dailypharm, third-quarter results of ten drug makers | https://dailypharm.com/user/news/344310 | 2026.11.09 | C
+@src S3 | Biz Hankook, 2026 biotech review | https://bizhankook.com/articles/k-bio-global-expansion-management-dispute.html | 2026.12 | C
+@src S4 | Saturday Economy, 2026 technology deals | https://sateconomy.co.kr/news/view/1065597252655686 | 2026.12.22 | C
+@src S5 | Korea Daily, listed biotech firms by size | https://www.koreadaily.com/article/20261119000231417 | 2026.11.19 | C
+@src S6 | KorMedi, 2026 annual report on biotech | https://kormedi.com/2929570/ | 2026.12.23 | C
+@src S7 | Newsis, listed bio-healthcare firms to September | https://www.newsis.com/view/NISX20261221_0003917533 | 2026.12.21 | C
+@src S8 | Daily Medi, biologics output tops 7 trillion won | https://dailymedi.com/news/news_view.php?wr_id=943139 | 2026.11.30 | C
+@src S9 | Yonhap News, exports pass $1 trillion | https://www.koreancenter.or.kr/news/articleView.html?idxno=1444656 | 2026.11.25 | C

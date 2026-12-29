@@ -1,0 +1,125 @@
+제목: Living With New Neighbors in Korea
+쇼츠 제목: One in Twenty: Korea's New Neighbors
+스레드 제목: How to Live Well With Neighbors From Abroad
+소개: Today, we look at how many people from abroad now live in South Korea, and what it takes to live together as neighbors, using data published up to December 30, 2026.
+쇼츠 소개: One in every twenty people living in South Korea is a neighbor with roots abroad. Here is what is changing.
+스레드 소개: Today, we look at how South Korea is changing as more neighbors arrive from abroad, using data published up to December 30, 2026.
+설명: South Korea has 2.66 million residents with foreign backgrounds, 5.1 percent of the population. The 1.18 million who work, pay and discrimination, factories and farms, hopes and worries, and ways to live together, in numbers.
+태그: foreign residents, migrant workers, immigration policy, multicultural, employment permit, students, seasonal workers, Ansan, KoreaHorizon
+X: Nine in ten foreign residents of South Korea want to go on living there. One in six says they faced discrimination in the past year.
+기준일: December 30, 2026
+
+== One in twenty
+@bg crossing
+[s] On the bus, in restaurant kitchens and in hospital halls, we often meet neighbors who came from other countries.
+@num 2.66 million | Residents of foreign background, Nov. 2025 | S1 ;; 5.1% | Share of the population | S1 ;; 3.1% | Growth in one year | S1
+[s] South Korea has 2.66 million residents with foreign backgrounds. That is about one in twenty, the most ever.
+[s] The number includes people with foreign citizenship, people who have become Korean citizens, and their children.
+[t] The largest number, 860,000, live in Gyeonggi Province around Seoul. The capital itself has 450,000.
+[st] By share, however, farming areas and factory towns lead. In Yeongam County in the southwest, it is more than one in five, and Eumseong County is close behind.
+[t] Of the country's 228 cities, counties and districts, 191 saw an increase. This is no longer the story of a few neighborhoods.
+They come from many places. Ethnic Koreans from China are the largest group, followed by people from Vietnam, China and Thailand.
+@term Foreign-background resident | A person from abroad who has lived in South Korea for over three months, someone who has become a citizen, or their child.
+[h] Imagine a class of twenty students, with one friend from abroad in every classroom.
+[x] The interior ministry counts these residents as of November 1 each year. A separate survey by the statistics and justice ministries counts foreigners aged 15 or older who have stayed at least 91 days, and found 1.802 million in May 2026. The groups differ, so the two figures cannot be compared directly.
+
+== Who does what
+@bg ship
+[s] They are filling gaps in South Korea's economy.
+@bar Where foreign residents work, May 2026 | thousand | S2 ;; Factories, mining=523* ;; Shops, hotels, food=241 ;; Farming, fishing=125 ;; Construction=102
+[s] There are 1.18 million foreign residents at work. Of these, 523,000 are in factories.
+[t] Hands from abroad make tofu before dawn and weld steel at night.
+[t] Another 241,000 work in shops, restaurants and hotels, and 125,000 on farms and at sea.
+[st] The number in farming and fishing grew by 25 percent in a year. Without them, strawberries and seaweed would be hard to harvest on time.
+[t] For 2027, the government has approved 117,000 seasonal workers for farms and fishing villages. In 2017, there were only about 1,500.
+Young people who come to study are increasing quickly too. There are 274,000 students, up more than 17 percent in a year.
+[t] South Korea has few births and a shrinking working-age population. Some factories and schools that might have closed are still open thanks to these newcomers.
+[h] It is like a house that was growing empty, where new family members arrive and help run the home.
+[x] Growth in foreign employment slowed from 99,000 in 2025 to 71,000 in 2026, and construction jobs fell 4.8 percent. The ceiling for employment permits was cut from 130,000 in 2025 to 80,000 in 2026, while seasonal and skilled workers are taking a larger role.
+
+== What they earn and how they live
+@bg han
+[s] What is life like for them?
+@num 49.5% | Earn 2 to 3 million won a month | S2 ;; 37.0% | Earn 3 million won or more | S2 ;; 24.9% | Growth in those staying 3+ years at one job | S3
+[st] Nearly half of foreign employees earn between 2 and 3 million won a month. Almost four in ten earn 3 million or more.
+[t] About 420,000 have worked at the same place for more than three years, up 25 percent in a year. They are becoming long-term colleagues rather than short-term visitors.
+[s] More than eight in ten say they are satisfied with life in South Korea.
+[s] Nine in ten want to go on living there.
+[t] Some send money to parents back home. Some are raising children here. Their lives are not so different from ours.
+South Koreans once left to work too, in the mines and hospitals of Germany and on building sites in the Middle East. Many older people still remember how lonely it was.
+
+== Stories that still hurt
+@bg night
+[s] But there are painful stories as well.
+@num 16.5% | Faced discrimination in the past year | S3 ;; 48.2% | Of them, said it was their nationality | S3 ;; 35.2% | Said it was their Korean skills | S3
+[s] One in six said they had faced discrimination in the past year.
+[st] The most common reason was the country they came from, followed by limited Korean.
+[st] Some are still not paid on time, or spend cold winters in housing made of plastic sheeting.
+[t] Rules that limit changing jobs are also seen as a problem, because they make people endure bad conditions.
+In 2026, the government proposed easing those limits and letting people work longer without first leaving the country. The details still have to be settled.
+[t] From March 2027, a construction company that breaks labor laws will be barred from hiring new foreign workers at any of its sites, not only the one involved.
+@term Employment permit system | A system that lets companies hire from abroad when they cannot find local workers. People come from seventeen countries.
+[x] Those who want to lift limits on changing jobs say it would prevent forced labor and build skills. Those who want to keep them fear that workers would move to the capital area and large firms, hurting small regional factories. One compromise is to limit moves during the first contract and widen them later.
+
+== Welcome and worry
+@bg palace
+[st] People disagree about the growing number of newcomers.
+[t] Those who welcome it say factories, farms and care work would stop without them. They also pay taxes and insurance and spend money, which keeps towns alive.
+[t] Those who worry ask whether jobs and wages will suffer, and whether language gaps will cause conflict. They also point to costs for schools and hospitals.
+[st] Both deserve a hearing. If worries are ignored, resentment grows. If needs are ignored, villages empty.
+[t] What matters is fair rules. Equal pay for equal work protects the wages of South Koreans as well.
+Many also say that illegal stays should be handled firmly, while the rights of children and people who are hurt must still be protected.
+We should be careful with rumors. When one person's wrongdoing is used to describe a whole nation, neighbors get hurt.
+[h] When a new person joins a household, you first agree on who uses the bathroom when. Clear rules come first, and warmth follows.
+[x] Studies differ on how foreign workers affect local wages. The effect is small when the two groups do different jobs, and can be larger in low-paid work where they compete. That is why minimum wages and labor inspections protect both groups.
+
+== How some towns do it
+@bg hanok
+[s] Some towns are already finding answers.
+[t] The city of Ansan, southwest of Seoul, is home to 110,000 such residents. It has help desks in many languages and a street known for food from around the world.
+[t] In some farming areas, the local cooperative hires the workers and sends them to farms by the day. Farmers carry less of the burden, and workers worry less about unpaid wages.
+[t] Helping people learn the language comes first. When people understand each other, accidents and quarrels fall, and friendships begin.
+[t] It is even more urgent for children. Nearly 300,000 children of such residents were born in South Korea, and they should be able to speak of their dreams in the language around them.
+If they also learn their parents' language, they can become a precious bridge between two countries.
+Small promises help as well, such as when to put out the trash and when to be quiet at night, explained with pictures and simple words.
+A greeting from a neighbor means a lot. Once you know someone's name, a foreigner becomes somebody's father or somebody's mother.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? How many people from abroad live in South Korea?
+[s] There are 2.66 million, including new citizens and children. That is 5.1 percent of the population.
+? Where do most of them come from?
+Ethnic Koreans from China are the largest group, followed by people from Vietnam, China and Thailand.
+? Do they take jobs from South Koreans?
+[t] Mostly they fill jobs that employers cannot fill. But there is competition in some fields, so enforcing wage rules matters.
+? Do they pay taxes and insurance?
+Yes. People who earn money pay taxes, and most who stay longer than six months must join the national health insurance.
+? Does crime rise when their number grows?
+[t] A larger number does not by itself mean more danger. To judge fairly, we need to consider age and living conditions as well.
+? Can anyone come and work?
+No. The countries, types of work and numbers are set in advance, and the company must get permission first.
+? Can they become citizens?
+After living there for a required period, they can apply. The review looks at language, income and whether they have kept the law.
+? How can I help a worker who has not been paid?
+Tell them about the labor ministry's hotline, 1350. Advice is available in several languages.
+? What if my neighbor and I do not share a language?
+The translator on your phone helps a lot. Use short sentences, speak slowly, and smile.
+? What should we watch next?
+[st] Three things: how the rules on changing jobs are revised, whether housing and pay on farms improve, and whether children do well at school.
+
+== The next horizon
+@bg sunrise
+[st] When we call for workers, it is not only hands that come. A whole life comes with them.
+South Korea has gone from a country people left to a country people come to.
+Keep the rules the same for everyone, and be the first to say hello. Then a stranger becomes a neighbor, and a neighbor becomes one of us.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Nocut News, foreign-background residents 2025 | https://www.nocutnews.co.kr/news/6598323 | 2026.10.28 | C
+@src S2 | Newsis, 2026 immigrant residence and jobs survey | https://www.newsis.com/view/NISX20261221_0003917159 | 2026.12.21 | C
+@src S3 | iNews24, job tenure and discrimination | https://inews24.com/view/9990332 | 2026.12.21 | C
+@src S4 | KDI, summary of the immigrant survey | https://eiec.kdi.re.kr/policy/materialView.do?num=291729&topic=O | 2026.12.21 | A
+@src S5 | Gukje News, seasonal workers for 2027 | https://www.gukjenews.com/news/articleView.html?idxno=3785480 | 2026.12.18 | C
+@src S6 | Labor ministry, 80,000 work permits for 2026 | https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=18774 | 2025.12.22 | A
+@src S7 | Herald Business, easing limits on changing jobs | https://www.heraldk.com/article/2026042921000056765 | 2026.04.30 | C
+@src S8 | Herald Business, stricter hiring bans from March 2027 | https://biz.heraldcorp.com/article/10841164 | 2026 | C

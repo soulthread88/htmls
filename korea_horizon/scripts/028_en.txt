@@ -1,0 +1,130 @@
+제목: Hanok and Hanbok in Daily Life
+쇼츠 제목: Hanok and Hanbok Leave the Museum
+스레드 제목: Hanok and Hanbok Are Coming Back
+소개: Today, we look at whether hanok, traditional Korean houses, and hanbok, traditional clothing, are returning to daily life, and what stands in the way, using data published up to December 30, 2026.
+쇼츠 소개: More than two million people visited South Korea's palaces in hanbok in one year. Here is how tradition is becoming part of life.
+스레드 소개: Today, we look at how hanok houses and hanbok clothing are coming back to daily life in South Korea, using data published up to December 30, 2026.
+설명: In 2025, 2.07 million people visited South Korea's palaces in hanbok, and 540,000 visited Seoul's public hanok. Staying and living in a hanok, high building costs, the worries of Bukchon's residents, and a new hanbok law, in numbers.
+태그: hanok, hanbok, Bukchon, Jeonju Hanok Village, hanok stay, Gyeongbokgung, Korean tradition, Seoul travel, KoreaHorizon
+X: Building a hanok costs at least half as much again as an apartment. Yet 2,093 people applied for seven public hanok homes in Seoul.
+기준일: December 30, 2026
+
+== Skirts return to the palace
+@bg palace
+[s] In front of Gyeongbokgung Palace, bright skirts move like waves. You may even see a young visitor from abroad in a horsehair hat.
+@num 2.07 million | Palace visitors in hanbok, 2025 | S1 ;; 540,000 | Visitors to Seoul's public hanok, 2025 | S2 ;; 30% | Rise in searches for hanbok, 2026 | S1
+[s] In 2025, more than 2.07 million people visited the royal palaces and the Jongmyo shrine in hanbok, Korea's traditional clothing.
+[s] Around the world, internet searches for hanbok rose 30 percent in 2026.
+[t] Many visitors got on a plane after seeing horsehair hats and hanbok in dramas and songs. Tradition has become a reason to travel.
+[t] Wearing hanbok gives free entry to the palaces. Word that it makes beautiful photos has helped too.
+[t] Young people in South Korea call this trend hip tradition.
+Hanbok used to come out only on holidays, and a hanok, a traditional house, was something you saw at your grandmother's. Now people go out of their way to wear one and stay in the other.
+[t] But a tradition that ends with one photo is different from one you use every day. Let's look at what lies between them.
+@term Public hanok | Traditional houses that the city of Seoul owns and opens as galleries, rest areas or homes. Many are free to visit.
+[h] It is like a grandchild opening an old wardrobe, taking out what was hidden there, and saying it looks wonderful.
+[x] The heritage agency counts people admitted free in hanbok at four palaces and Jongmyo, without separating locals from foreigners. Most wear rented clothes, so this is not the number of people who buy hanbok.
+
+== A night in a hanok
+@bg hanok
+[s] The hanok is changing from a house to look at into a house to sleep in.
+@num About 200 | Hanok stays on one booking site | S3 ;; Over 10% | Foreign guests' share of payments | S3 ;; 5–6% | Their share in 2023 | S3
+[s] One South Korean booking company handles about 200 hanok stays, a quarter of all its listings.
+[t] In two years, the share paid by foreign guests has nearly doubled to more than 10 percent. Many come from Singapore, the United States, Canada and Taiwan.
+[t] For a family of four, a whole hanok can cost less than two hotel rooms. There is a courtyard, and no neighbors behind the wall.
+[t] You lie on a warm floor, watch the morning light through paper windows, and listen to the rain from a wooden porch. That is the gift of a hanok.
+This is not only about Seoul, Gyeongju and Jeonju. Empty country houses are becoming tea rooms and inns, bringing guests to quiet villages.
+[x] These figures come from a single booking company, not the whole country. Registered hanok stays, guesthouses and unregistered places are mixed together, and building one reliable set of statistics remains a task for the government.
+
+== A lovely house, but an expensive one
+@bg han
+[s] Could you live in one? The biggest hurdle is money.
+@bar Cost to build 3.3 square meters | million won | S4 ;; Hanok=15* ;; Apartment=10
+[s] One expert says a hanok costs more than 15 million won for every 3.3 square meters. An apartment costs around 8 to 10 million.
+[t] That is because people cut and join the wood by hand. Skilled carpenters are getting older, and few young people are learning.
+[s] For the same size, a hanok costs at least half as much again.
+[t] Some also worry about cold winters and insects. New hanok have thicker walls and windows, with modern kitchens and bathrooms.
+[t] Even so, many people want one. When Seoul offered seven public hanok for newlyweds to rent, 2,093 people applied. That is 299 for each house.
+Since 2011, the government has trained 1,580 people to design, build and repair hanok. Researchers are also working on parts made in a factory and fitted together on site.
+In fact, the pillars and beams of a hanok were always joined with almost no nails. It may be the oldest kind of prefabricated house.
+@term Ondol | The Korean way of heating a room from under the floor. Today, warm water runs through pipes.
+[h] A hanok is like a suit sewn by hand, and an apartment is like one from a factory. Most of the difference in price is human work.
+[x] In the chart, 15 million won is a minimum and 10 million is the top of the range for apartments. Of South Korea's 20.18 million homes in 2025, 65.8 percent were apartments, so hanok add variety rather than replace them. Rules on fire safety, insulation and building records are being revised.
+
+== What the people of Bukchon feel
+@bg night
+[s] Popularity has brought new worries.
+[s] Bukchon in Seoul is a place where people live. Yet tourists take photos at front doors and look over the walls into homes.
+[t] So the busiest alley is closed to tourists from 5 in the evening until 10 the next morning. Breaking the rule can cost 100,000 won.
+[t] Residents are glad that evenings are quiet again. Shop owners sigh that they have fewer customers.
+[t] In Jeonju's hanok village, the number of residents fell from 1,316 to 841 in ten years. Shops and inns took the place of homes.
+[s] Without residents, a hanok village is only a pretty film set. It needs laundry on the line and the smell of dinner to be a village.
+[t] Some places use part of their tourism income to repair residents' homes, or keep tour buses at a distance.
+[t] Visitors can help as well. Speak softly, do not photograph inside the gates, and take your trash with you.
+[x] Limits on visiting hours set residents' right to a normal life against shopkeepers' income and everyone's right to walk a public street. Limits should be narrow, and their results made public. Overnight guests, friends of residents and shop customers are exempt.
+
+== Hanbok in everyday clothes
+@bg crossing
+[s] Hanbok is changing too. More of it is easy to wear.
+[t] The lines of the jacket remain, but ribbons become buttons, and the cloth can go in the washing machine. Some people wear the jacket with jeans.
+[t] It appears on stage with singers, on athletes, and as uniforms in restaurants and schools.
+[t] In August 2026, 149 companies took part in a hanbok fair in Seoul. Another in Busan in July had its best sales ever.
+[s] But the people who make hanbok are not well off. Even at weddings, more families rent it or go without.
+[t] In the markets, the lights are going out one by one in shops that lived by the needle.
+[t] Many of the clothes rented near the palaces are made cheaply abroad. There are arguments over outfits with lace and glitter.
+One side says the original form must be protected. The other says clothing has always changed, and survives only when people wear it.
+We need both. When someone knows the roots, the branches can grow freely.
+[h] We need homes that keep grandmother's soybean stew exactly as it was, and others that make new dishes with the same soybean paste.
+[x] The official survey of the industry has been suspended since 2022, so recent numbers of firms and sales are unclear, and the effect of support cannot be measured. Some scholars also ask that the style of the late Joseon period not be treated as the only standard.
+
+== A new law and what remains to be done
+@bg gov
+[st] In 2027, South Korea's first law to support hanbok takes effect. It begins on April 29.
+[t] There were already laws to support Korean food and hanok houses. Hanbok had none of its own.
+[t] With the new law, the government can make plans and has a basis for helping those who teach and those who make.
+[t] Some also suggest more time in school for wearing and learning about hanbok. Clothes you wore as a child do not feel strange later.
+A law alone is not enough. If money is spent only on events, winter returns for the makers as soon as the event ends.
+The same is true of hanok. Repairing empty houses in the countryside is as urgent as building new ones.
+Supporting tradition does not mean putting it in a glass case. It means making it comfortable for those who use it, and a living for those who make it.
+[x] Whether the law works will depend on restoring statistics, labeling where clothes are made, training specialists and public purchasing. Steady orders, such as uniforms and ceremonial dress, give the industry more strength than one-time events.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? Is entry to the palaces really free in hanbok?
+[s] Yes. You can enter Gyeongbokgung, Changdeokgung, Changgyeonggung, Deoksugung, Jongmyo and the royal tombs without paying.
+? Is a hanok cold in winter?
+Old ones can be. Newly built ones have thick walls and windows and are much warmer.
+? What should I check before staying in one?
+[t] Ask whether you sleep on the floor or in a bed, whether the bathroom is inside the room, and whether there are steep steps.
+? When can I visit Bukchon?
+The busiest alley is open to visitors from 10 in the morning to 5 in the evening. People live there, so please walk quietly.
+? Is there help with repairing a hanok?
+[t] Seoul and several other local governments share the cost. Conditions differ, so ask your local office before work begins.
+? How much does hanbok cost?
+Everyday styles start at around 100,000 won. Tailored hanbok varies widely with the cloth and the sewing.
+? Are rental hanbok not real hanbok?
+Many are designed for photos. If you want the original form, ask the shop for traditional hanbok.
+? Is hanbok hard to wash?
+Silk should go to a specialist. Everyday hanbok made of cotton or mixed cloth can be washed at home.
+? Are there hanok in other countries?
+[t] Yes. Projects are under way in more than ten countries, including Vietnam and Canada.
+? What should we watch next?
+[st] Three things: whether building costs fall, whether the hanbok law reaches the makers, and whether residents stay in their villages.
+
+== The next horizon
+@bg sunrise
+[st] Tradition that is only protected becomes a relic. Tradition that is used becomes life.
+Things we once threw away as old have been picked up again by our children and by guests from far away.
+Sit on the wooden porch of a hanok one weekend, or put on a hanbok jacket next holiday. Small days like these make tomorrow's tradition.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Korea Policy Briefing, hanbok in numbers | https://m.korea.kr/multi/visualNewsView.do?newsId=148970077 | 2026.08 | A
+@src S2 | Dailian, 540,000 visit Seoul's public hanok | https://www.dailian.co.kr/news/view/1611442/%EC%A7%80%EB%82%9C%ED%95%B4-54%EB%A7%8C%EB%AA%85-%EC%B0%BE%EC%9D%80-%EC%84%9C%EC%9A%B8-%EA%B3%B5%EA%B3%B5%ED%95%9C%EC%98%A5K-2026 | 2026.02.17 | C
+@src S3 | Money Today, foreign guests in hanok stays | https://www.mt.co.kr/article/2026062416181940830 | 2026.07.05 | C
+@src S4 | Korea Economic Daily, hanok costs and industry | https://www.hankyung.com/article/202601198470i | 2026.01.19 | C
+@src S5 | Korea Economic Daily, 299 applicants for a public hanok | https://www.hankyung.com/article/202601226819i | 2026.01.22 | C
+@src S6 | Financial News, 1,580 trained hanok specialists | https://www.fnnews.com/news/202601190736219831 | 2026.01.19 | C
+@src S7 | Biz Hankook, Bukchon visiting limits after 17 months | https://bizhankook.com/articles/bukchon-tourist-curfew-split-reactions.html | 2026.08.07 | C
+@src S8 | Jeonbuk Ilbo, residents leave Jeonju's hanok village | https://www.jjan.kr/article/20241115580003 | 2024.11.15 | C
+@src S9 | Segye Ilbo, the law to promote hanbok | https://www.segye.com/newsView/20261004508064 | 2026.10.04 | C
+@src S10 | Nocut News, 2026 hanbok fair | https://nocutnews.co.kr/news/6561010 | 2026.08.11 | C

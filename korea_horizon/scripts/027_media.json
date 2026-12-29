@@ -1,0 +1,17 @@
+{
+ "videos": {},
+ "images": {},
+ "thumb": {
+  "longform": "ship",
+  "shorts": "ship",
+  "threads": "gov"
+ },
+ "art": {
+  "longform": "Shiny small magnets and raw dark mineral rocks on a dark steel table, one beam of gold light. No text, no logos, no recognizable people.",
+  "shorts": "Vertical macro view of one small shiny metal magnet held between fingertips, dark background. No text, no logos, no recognizable people.",
+  "threads": "A huge orderly warehouse with stacked drums and one worker seen from behind, warm light. No text, no logos, no recognizable people.",
+  "ship": "A halted car assembly line with half-built car bodies in dim blue light, no logos. No text, no logos, no recognizable people.",
+  "gov": "A large storehouse with rows of sealed metal drums, warm light from the door. No text, no logos, no recognizable people.",
+  "park": "Old mobile phones and small circuit boards without logos piled in a wooden box, golden light. No text, no logos, no recognizable people."
+ }
+}

@@ -1,0 +1,132 @@
+제목: A Hard Winter for Korea's Small Shops
+쇼츠 제목: Exports at a Record, So Why Are Shops Cold?
+스레드 제목: A Hard Winter for Small Shops: What Went Wrong?
+소개: Today, we look at why small shops are struggling while exports boom in South Korea, and what can help, using data published up to December 30, 2026.
+쇼츠 소개: South Korea's exports are at a record high, yet neighborhood shops are cold. Here is why.
+스레드 소개: Today, we look at why South Korea's small shops are struggling and what help is available, using data published up to December 30, 2026.
+설명: In the third quarter of 2026, average sales at South Korea's small businesses fell 4.36 percent and profits fell 8.3 percent. Overdue loans of 16.4 trillion won, delivery app costs, the debate over a fee cap, and support for closing or starting again, in numbers.
+태그: small business Korea, self-employed, shop closures, delivery app fees, small loans, support programs, local shops, Korean economy, KoreaHorizon
+X: One in three businesses that closed in South Korea in 2025 had survived for more than five years. This is not only a story about beginners.
+기준일: December 30, 2026
+
+== In front of a dark shop
+@bg night
+[s] A sheet of paper is taped to the door of a favorite soup restaurant. It says, thank you for all these years.
+@num 46.6 million won | Average sales per shop, third quarter | S1 ;; -4.36% | Sales, from a year earlier | S1 ;; -8.3% | Profit, from a year earlier | S1
+[s] In the third quarter of 2026, a small South Korean business had average sales of 46.6 million won, down more than 4 percent from a year earlier.
+[s] What was left over fell even more. It was 10.2 million won for three months, down over 8 percent.
+[s] Sales fell even more at the snack bars, burger shops and home-style diners we visit most often.
+[t] That is about 3.4 million won a month. Loan interest and the family's living costs have to come out of it.
+[t] In the same year, South Korea's exports passed $1 trillion. Big factories are busy, but side streets are quiet.
+[t] Export earnings are concentrated in a few fields such as semiconductors, and it takes time for that money to reach the local diner.
+Let's look at how this happened, and at what owners, customers and the government can do.
+@term Small merchant | Someone who runs a small shop or workshop, usually with fewer than five or ten workers, depending on the business.
+[h] It is like a river that overflows upstream while the rice fields below are still dry.
+[x] These figures are estimates by Korea Credit Data, based on shops that use its bookkeeping service. Very small and cash-only shops may be underrepresented, so they should be read alongside official surveys.
+
+== How many people this touches
+@bg crossing
+[s] This is not the story of just a few people.
+@num 6.63 million | Self-employed and family helpers | S2 ;; 22.7% | Share of all workers | S2 ;; 41.0% | Of them, aged 60 or older | S2
+[s] Counting owners and family members who help without pay, there are 6.63 million. That is more than one in five workers.
+[t] Four in ten are over sixty. Those over seventy number 965,000, the most ever.
+[t] Many people open a shop because they have nowhere else to go after leaving a company job. Their retirement money becomes the capital.
+[t] About 4.3 million owners work alone. Hiring someone would leave nothing, so they hold on by themselves from dawn to night.
+[t] Many open even when they are sick, afraid of losing customers if they rest for a day or two.
+Young owners are increasing too. Many who cannot find a job begin with deliveries or an online store.
+[x] The share of non-wage workers hit a record low of 22.6 percent in 2025 and edged up to 22.7 percent in 2026, the first rise since 2012. Hotels and restaurants lost 47,000 while wholesale and retail gained 75,000, so conditions differ by field.
+
+== Shops that lasted for years are closing
+@bg han
+[s] How many businesses are closing?
+@bar Businesses that closed | thousand | S3 ;; 2023=986 ;; 2024=1008* ;; 2025=976
+[s] In 2025, 976,000 closed. That is slightly fewer than in 2024, when the number passed one million for the first time.
+[s] There is a sadder figure. Of those, 317,000 had lasted more than five years, the most ever recorded.
+[t] It used to be mostly beginners who closed. Now it is shops with regular customers and real skill.
+[t] Asked why, half say business was simply too slow. Ingredients, electricity and rent cost more, but menu prices are hard to raise.
+[t] People also shop online, hold fewer company dinners, and eat alone more often. Those are lasting changes.
+So even if the economy improves, not every customer will return. The way of doing business has to change as well.
+Some owners are already trying: a smaller menu, morning hours, or a kitchen shared with a neighbor.
+[h] Some shops will recover when the rain stops. For others, the river itself has moved.
+[x] The tax agency's count includes registrations for property rental and online sales, so it is not the same as the number of closed storefronts, and one person may be counted more than once. The closure rate fell from 9.04 percent in 2024 to 8.64 percent in 2025.
+
+== Overdue debts are piling up
+@bg tower
+[s] When a shop shakes, its debts shake too.
+@num 16.4 trillion won | Overdue business loans | S1 ;; 21.5% | Growth from a year earlier | S1 ;; 2.45% | Overdue rate for the smallest shops | S4
+[s] Overdue loans to small businesses have reached 16.4 trillion won, up by more than 20 percent in a year.
+[s] Put simply, more shops can no longer cover their interest from what they sell.
+[t] The smaller the shop, the harder it is. Among those with yearly sales under 30 million won, the overdue rate is ten times that of large ones.
+[t] When sales fall, owners borrow to pay the rent, then borrow again to pay the interest. After that, it is hard to escape alone.
+[t] More than 500,000 businesses have already closed but still carry loans. Some owners cannot even close because of their debt.
+[t] So the most important thing is not to hide it, but to ask for help early. There are ways to extend the period or lower the interest.
+Worse than calls from lenders is carrying it all alone. Speaking to your family and an adviser is the first step.
+@term Overdue rate | The share of loans that are not being paid back on time. When it rises, banks become reluctant to lend.
+[x] The overdue rates of 2.45 and 0.24 percent are preliminary official figures for the end of 2025, while the 16.4 trillion won is for the third quarter of 2026. They come from different sources and dates and should be read separately.
+
+== Delivery apps and the 15 percent debate
+@bg ship
+[s] What owners talk about most these days is the cost of delivery apps.
+@bar Cost of online platforms as a share of sales | % | S5 ;; Delivery apps=26.2* ;; Online malls=20.6 ;; Lodging apps=18.3
+[s] In one survey, 26 percent of sales made through delivery apps went to costs. On a meal of 20,000 won, that is more than 5,000 won.
+[t] This adds up commissions, delivery, advertising and payment fees. It rose by more than 5 percentage points in a year.
+[t] Bills in the National Assembly would limit these costs to 15 percent. But they did not pass in 2026.
+[t] Supporters say small shops cannot bargain with giant companies, so the law must protect them.
+[t] Opponents say a forced limit could cut the pay of delivery riders or raise what customers pay for delivery.
+The bills also differ on whether delivery costs count toward the 15 percent. What matters is whether the total an owner pays really goes down.
+Customers can help too. If the shop is nearby, order by phone and pick it up. More of the money stays with the owner.
+[x] One bill caps the sum of commission, payment and advertising fees at 15 percent and sets separate limits for delivery. Another includes delivery in the 15 percent. A third focuses on lower rates for very small shops. Experts warn that costs may simply move to other fees unless the law prevents it.
+
+== Where to find help
+@bg gov
+[st] Public support is growing as well, but you have to know about it.
+@num 8.59 trillion won | Support budget for 2027 | S7 ;; 4.55 trillion won | Public loans | S7 ;; 315.3 billion won | Help to close and start again | S7
+[t] The 2027 budget to support small businesses is more than 8.5 trillion won, up 27 percent from the year before.
+[t] People who want to close can get help with clearing the shop, legal advice and training for a new job. It is called the Hope Return Package.
+[t] A new program will pay owners up to 100,000 won when they have a health checkup, because many put it off rather than close for a day.
+Some critics say loans alone are not enough. Lending more to a shop that cannot repay may only make the debt bigger.
+Even after deciding to close, it takes nearly eight months on average. The rent keeps going out all that time.
+So we need both: helping shops that can survive, and helping others close with less pain.
+[t] In South Korea, you can call 1357 for advice, or visit a local center of the Small Enterprise and Market Service.
+[h] When someone is in the water, do not hand them a heavier backpack. Help them put it down and reach the shore.
+[x] Public lending rises 35 percent from 3.362 trillion won in 2026, and the budget behind regional credit guarantees doubles. A larger total does not automatically raise any one person's limit. Detailed conditions will be set in program notices in early 2027.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? If exports are strong, why are shops struggling?
+[s] Export earnings are concentrated in a few fields, and higher interest and prices have made people spend less.
+? Is this a good time to open a shop?
+Do not hurry. Check whether you could last six months without customers, and whether you can test the idea on a small scale first.
+? What should I do first if I have to close?
+[t] Ask about support before you clear out the shop. If you do things in the wrong order, you may lose money you could have received.
+? What if I cannot repay my loans?
+[t] In South Korea, call the Credit Counseling and Recovery Service at 1600-5500. Avoid covering one loan with another.
+? Should I quit delivery apps?
+It is safer to build up pickup and phone orders little by little than to stop suddenly.
+? Will the fee cap start soon?
+It did not pass in 2026. The National Assembly may take it up again in 2027, but no date has been set.
+? Can the self-employed get unemployment benefits?
+Yes, if they chose to join employment insurance, paid for the required period, and had to close for reasons they could not avoid.
+? Are franchises safer?
+[t] Not always. Their number grew, but in 2025 average sales per store fell for the first time in five years.
+? What can we do as customers?
+Visit a local shop one more time each month, and use local gift certificates when you can.
+? What should we watch next?
+[st] Three things: whether overdue loans stop growing, how the delivery app bills are settled, and whether people spend in their neighborhoods again.
+
+== The next horizon
+@bg sunrise
+[st] A shop does more than sell things. It is a light on the street and a way of knowing that a neighbor is well.
+People are not closing because they did not work hard. The world simply changed too quickly.
+When shops that can stay are helped to stay, and others are helped to begin again, spring will reach the side streets too.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Newsis, sales fall and overdue loans rise | https://www.newsis.com/view/NISX20261224_0003922911 | 2026.12.27 | C
+@src S2 | Nocut News, self-employment survey, August 2026 | https://nocutnews.co.kr/news/6601917 | 2026.11.04 | C
+@src S3 | Financial News, closures after five years or more | https://www.fnnews.com/news/202607060551374331 | 2026.07.06 | C
+@src S4 | Dealsite, overdue rates and franchise sales | https://dealsite.co.kr/articles/175358 | 2026.12.26 | C
+@src S5 | Kyongbuk Maeil, survey of online platform costs | https://kbmaeil.com/article/20260915500178 | 2026.09.15 | C
+@src S6 | News2day, delivery fee bills stall in 2026 | https://news2day.co.kr/article/20261213500046 | 2026.12.13 | C
+@src S7 | KB Think, small business support in 2027 | https://kbthink.com/business/tips/2027-small-business.html | 2026.12.21 | C
+@src S8 | The Check, comparing the 15 percent cap bills | https://thecheck.co.kr/delivery-app-fee-cap-15-percent-bills/ | 2026.12.14 | C

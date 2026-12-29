@@ -1,0 +1,132 @@
+제목: Why K-Beauty Is Rising Again
+쇼츠 제목: K-Beauty Is Back, and Small Brands Lead It
+스레드 제목: K-Beauty Is Back. What Is Different This Time?
+소개: Today, we look at why South Korean cosmetics are selling well around the world again, and what to be careful about, using data published up to December 30, 2026.
+쇼츠 소개: South Korean cosmetics are flying off the shelves again, but the stars have changed. Here is why.
+스레드 소개: Today, we look at what is different about the new boom in South Korean cosmetics, using data published up to December 30, 2026.
+설명: South Korea exported $11.1 billion of cosmetics in the first nine months of 2026, up 31.1 percent. The shift from China to the United States and Europe, small brands, the factories behind them, closures and new safety rules, in numbers.
+태그: K-beauty, Korean cosmetics, indie brands, Cosmax, Kolmar Korea, Amazon, skincare, cosmetics exports, KoreaHorizon
+X: In 2022, nearly half of South Korea's cosmetics exports went to China. In 2026 it was 14 percent. Yet exports are at a record high.
+기준일: December 30, 2026
+
+== South Korea on the dressing table
+@bg crossing
+[s] From New York to Paris, more shoppers are asking for South Korean cosmetics.
+@num $11.1 billion | Exports, January to September 2026 | S1 ;; 31.1% | Growth from a year earlier | S1 ;; $1.45 billion | Exports in November alone | S2
+[s] In the first nine months of 2026, South Korea exported $11.1 billion worth of cosmetics, 31 percent more than a year earlier.
+[s] That is almost as much as in the whole of 2025, when the total was $11.4 billion.
+[s] On average, more than $40 million worth left the country every day.
+[t] November alone brought in $1.45 billion, up by more than half from November 2025.
+[t] In 2025, South Korea became the world's second-largest exporter of cosmetics after France, passing the United States for the first time.
+[t] Only a few years ago, people said K-beauty was over. Sales in China had fallen, and the big companies were shaken.
+Now the buyers, the sellers and the way of selling have all changed. Let's look at those three in turn.
+[h] It is like a shop that lived off one regular customer and now serves the whole neighborhood.
+[x] Totals differ slightly by agency. The food and drug safety ministry's preliminary figures and the trade ministry's monthly data use different categories and cut-off dates, so they should not be added or compared directly. The Korea Health Industry Development Institute puts 2026 exports at $15.2 billion.
+
+== From China to the United States
+@bg ship
+[s] The biggest change is who buys.
+@bar Share of South Korea's cosmetics exports | % | S1 ;; China 2022=46.7 ;; China 2026=14.2* ;; US 2022=10.8 ;; US 2026=21.1*
+[s] In 2022, nearly half of these exports went to China. In 2026, it was 14 percent.
+[s] The United States filled the gap. Its share grew from 11 percent to 21 percent.
+[t] In nine months, the United States bought $2.35 billion worth. China bought $1.58 billion, and Japan $890 million.
+[t] Europe is growing quickly too. Exports to Britain and the Netherlands have more than doubled in a year.
+[t] In 2025, South Korean cosmetics went to 202 countries and territories, up from 172 the year before.
+Orders also come from the Middle East, Latin America and Eastern Europe. Exports to Poland more than doubled in 2025.
+[st] Not depending on one country is the greatest strength of this boom. If one door closes, others stay open.
+In China, more young people now choose local brands. The companies that did well were those that looked for new customers instead of waiting for old ones.
+[x] Exports to China rose 0.4 percent in the first nine months of 2026, which suggests the fall has stopped. Some goods sent to Europe pass through hubs such as the Netherlands and move on, so figures by country are not the same as sales there.
+
+== Small companies take the lead
+@bg han
+[s] The second change is who sells.
+[s] Expensive creams from big companies used to lead the way. Today, small companies with unfamiliar names are in front.
+@num $7.65 billion | Small firms' exports, nine months | S5 ;; 26.4% | Growth from a year earlier | S5 ;; 97.5% | Growth in online exports, third quarter | S5
+[s] Small and medium-sized firms alone exported $7.65 billion of cosmetics in nine months.
+[s] That means smaller companies made more than two-thirds of all these exports.
+[t] They are often called indie brands. They focus on one or two products, listen to customers, and improve quickly.
+[t] They become known through short videos rather than costly advertising. One clip from a happy user can do the work of thousands of store shelves.
+[t] If customers say a cream feels sticky, a lighter version may appear within months. In a big company, that used to take more than a year.
+[t] On Amazon in the United States, one in three beauty shoppers now looks at South Korean products. Two years ago, it was one in five.
+[t] Fair prices help as well. Even when money is tight, many people feel they can afford one good cream.
+@term Indie brand | A small brand that does not belong to a big company. It has fewer products, but it decides quickly and has a clear character.
+[h] It is like a skilled shop in a side street that draws longer lines than the department store.
+
+== The factories you do not see
+@bg tower
+[t] How can a small company make such good products? Behind it stands a large factory that makes them on its behalf.
+@num 875.8 billion won | Cosmax sales, third quarter | S7 ;; 49.6% | Growth from a year earlier | S7 ;; 828.2 billion won | Kolmar Korea sales, third quarter | S7
+[t] Cosmax and Kolmar Korea are the best known. They help plan a product, develop the formula, and make it.
+[t] Sales at Cosmax reached 875.8 billion won in the third quarter of 2026, up by nearly half in a year.
+[t] So a person with an idea can start a brand without owning a factory, and new products reach the market quickly.
+Demanding customers at home help too. Products that survive in South Korea often succeed abroad.
+Companies that make bottles, design packages and ship goods abroad are close by too. This whole cluster is South Korea's strength.
+[t] There are worries. Orders are piling up faster than factories can grow, and some say products from the same factories are starting to look alike.
+@term Contract developer | A company that develops and makes products for other brands. The industry calls this ODM.
+[x] These manufacturers serve brands at home and abroad, so Korean and foreign labels may share the same technology. Their profits are steadier because they win orders whichever brand becomes popular. If the trend fades after a big expansion, though, fixed costs remain.
+
+== Many companies are closing
+@bg night
+[s] But not every company is smiling.
+@num 31,524 | Cosmetics sellers, 2023 | S8 ;; 28,412 | In 2025 | S8 ;; About 11,690 | Gone within two years | S8
+[s] The number of companies selling cosmetics fell from about 31,500 in 2023 to 28,400 in 2025.
+[s] In two years, more than 11,000 disappeared, while about 8,600 were newly registered.
+[t] Making a product has become easy, but surviving has become hard. Advertising and distribution cost more, and similar products arrive every day.
+[t] A product made famous by one video can be pushed aside by the next. A company lasts only when customers come back a second time.
+[s] Becoming famous is easy. Getting people to buy again is hard, and that decides a company's fate.
+South Korea is strong in skincare but still weak in hair care and makeup. In hair care on Amazon, its share is only around 1 percent.
+[h] Opening the shop has become cheap. Keeping the sign up has become expensive.
+[x] Adding 8,579 new registrations to a net fall of 3,112 gives about 11,690 companies lost in two years. The count includes firms that registered but never sold anything, so it should not be read as that many failed businesses.
+
+== Keeping trust
+@bg gov
+[st] To be loved for long, a product needs trust first. After all, it goes on your face.
+[t] From 2028, South Korea will begin requiring companies, step by step, to hold data showing that their cosmetics are safe. Europe, the United States and China already have such rules.
+[t] Supporters say this will earn trust abroad and make it easier to sell in strict markets.
+[t] Critics worry about small firms. If every product needs costly tests, starting a new brand becomes harder.
+So in 2026 the government advised 1,545 companies, and it is building shared data on ingredients.
+[t] Stopping fakes is urgent too. When a copy harms someone's skin, the real company loses trust as well.
+Companies must also avoid exaggerated claims. Cosmetics are not medicine, and no one may say they cure disease.
+Tariffs and rules that differ by country are further hurdles. Problems too big for one small firm need the government and the industry to work together.
+[x] The duty begins in 2028 with functional cosmetics and widens in stages. Some in the industry estimated an extra cost of 10 million won or more per product, but the real figure will depend on how far ingredient data can be shared. Getting other countries to accept Korean assessments is the next task.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? Where does South Korea rank in cosmetics exports?
+[s] It was second in the world in 2025. France was first.
+? Which country buys the most?
+The United States, followed by China and Japan.
+? Why is it popular now?
+[t] Prices are fair, many users find the products gentle, and short videos spread the word easily. The popularity of Korean songs and dramas helps too.
+? Are expensive cosmetics better?
+Not always. What suits your skin matters more than the price. Try a little on the inside of your arm before using something new.
+? What are the big companies doing?
+[t] They are relying less on China and expanding in the United States and Japan. Some are buying successful small brands.
+? Could I start a cosmetics brand?
+Starting is not hard. But more than 11,000 sellers disappeared in two years, so first work out where you will sell and what you will earn.
+? How can I avoid fakes?
+Buy from official sellers, and be suspicious of prices that are far too low. Strange wording on the package is another warning sign.
+? Will this popularity last?
+[t] Selling across many countries is a good sign. But trends change quickly, so no one can promise it.
+? Who benefits when cosmetics sell well?
+Makers of bottles and ingredients, delivery companies, and young researchers all get more work.
+? What should we watch next?
+[st] Three things: whether customers in America and Europe buy again, whether hair care and makeup take hold, and whether the safety rules settle in well.
+
+== The next horizon
+@bg sunrise
+[st] Videos create a trend, but trust creates a name that lasts.
+The pain of depending on one country led to today's wider market.
+When the courage of small brands and the skill of large factories move together, South Korea on the dressing table can become a lasting habit rather than a passing trend.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Cosmorning, cosmetics exports to September | https://cosmorning.com/mobile/article.html?no=53670 | 2026.10.11 | C
+@src S2 | Saturday Economy, cosmetics exports in November | https://sateconomy.co.kr/news/view/1065607268857327 | 2026.12.01 | C
+@src S3 | Insight, world No. 2 in cosmetics exports | https://www.insight.co.kr/news/555346 | 2026.05 | C
+@src S4 | Dailypharm, health industry export outlook | https://www.dailypharm.com/user/news/345566 | 2026.12.10 | C
+@src S5 | Herald Business, small firms' cosmetics exports | https://biz.heraldcorp.com/article/10920585 | 2026 | C
+@src S6 | Bizwatch, K-beauty on Amazon | https://news.bizwatch.co.kr/article/consumer/2026/10/27/0032 | 2026.10.27 | C
+@src S7 | MTN, third-quarter results of cosmetics makers | https://news.mtn.co.kr/article/2026111116403077894 | 2026.11.11 | C
+@src S8 | Korea Economic Daily, cosmetics firms opening and closing | https://www.hankyung.com/article/2026070102821 | 2026.07.01 | C
+@src S9 | Financial News, support for cosmetics safety assessment | https://www.fnnews.com/news/202612220924232887 | 2026.12.22 | C

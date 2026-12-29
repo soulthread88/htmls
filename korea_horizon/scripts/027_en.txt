@@ -1,0 +1,129 @@
+제목: Economic Security: Guarding Supply Chains
+쇼츠 제목: One Missing Magnet Can Stop a Car Factory
+스레드 제목: Rare Earths and Gallium: What If Supply Stops?
+소개: Today, we look at where the materials in everyday products come from, and how South Korea is preparing for the day a route is blocked, using data published up to December 30, 2026.
+쇼츠 소개: A magnet the size of a fingernail can bring a car factory to a stop. Here is a short story about supply chains.
+스레드 소개: Today, we look at what happens if materials such as rare earths and gallium stop arriving, using data published up to December 30, 2026.
+설명: China mines 69.2 percent of the world's rare earths and refines 91 percent of those used in magnets. South Korea bought 98 percent of its gallium from China. Export controls, stockpiles, new partners and recycling, in numbers.
+태그: supply chain, rare earths, gallium, critical minerals, economic security, stockpile, magnets, recycling, KoreaHorizon
+X: South Korea bought 98 percent of its gallium from China. Four years earlier it was 43 percent. While people talked about cutting dependence, it grew.
+기준일: December 30, 2026
+
+== Small materials can stop big factories
+@bg ship
+[s] A car has tens of thousands of parts. If just one is missing, the factory stops.
+@num 69.2% | China's share of rare earth mining | S1 ;; 91% | Share of refining for magnets | S1 ;; 94% | Share of strong magnets made | S1
+[s] The motor of an electric car needs very strong magnets, and making them takes materials called rare earths.
+[s] China mines 69 percent of the world's rare earths. It does 91 percent of the refining for magnets.
+[s] More than nine in ten of the finished strong magnets come from China. It leads even more in making than in mining.
+[t] These magnets are also in phones, washing machines, wind turbines and hospital scanners. They are hidden all around us.
+[t] In 2021, South Korea ran short of a simple fluid that diesel trucks need. People learned then that one cheap material could stop traffic across the country.
+[t] Truck drivers waited in line for hours to buy a single can, and the price rose several times over.
+Keeping materials and parts flowing is called economic security. It has become as important as tanks and guns.
+@term Rare earths | Seventeen metals needed for magnets and electronics. They are not so much scarce as difficult and dirty to separate, so few countries produce them.
+[h] It is like a kitchen full of rice but out of salt. You need only a little, but without it you cannot cook the meal.
+[x] The weak point is separation and refining, not the mine. Concentration rises along the chain: 69.2 percent in mining, 91 percent in refining for magnets, 94 percent in sintered magnets. Opening mines elsewhere does not help if the ore still goes to China for refining.
+
+== How much does South Korea depend on China?
+@bg tower
+[s] South Korea's position is harder, because it has almost no metal ore of its own.
+@bar Share South Korea bought from China | % | S2 ;; Gallium=98* ;; Indium=93 ;; Magnesium=84 ;; Niobium=78
+[s] For gallium, used in chips and chargers, 98 percent came from China. In 2020, it was 43 percent.
+[t] So while people talked about reducing dependence, it more than doubled. Companies chose Chinese supplies because they were cheap and good.
+[t] For indium, used in screens, it was 93 percent. For magnesium, used in lighter car bodies, 84 percent.
+[t] Of 33 critical minerals named by the government, 14 came mostly from China.
+South Korea is not alone. Japan, Europe and the United States share the same worry, so there is room to solve it together.
+[s] One study found that losing rare earths could cut exports of car parts by 24 percent and batteries by 11 percent.
+A low price is a real advantage. But if you buy from only one shop, you go hungry on the day it closes.
+@term Critical mineral | A mineral that industry cannot do without but that comes from only a few countries, such as lithium, nickel or rare earths.
+[x] The gallium and other figures are based on 2024 import value and were reported in July 2025 from Korean geoscience data. Shares by value move with prices and should be read with volumes. The export losses of 24.2 and 10.8 percent are model estimates by a government-funded institute.
+
+== When materials become weapons
+@bg night
+[s] Why has this become such a big issue? Because materials are now weapons in negotiations.
+[t] The United States stopped selling its most advanced chips to China. China began requiring permits for exports of gallium, graphite and rare earths.
+[t] In April 2025, seven of the seventeen rare earths came under permits, including some that motor magnets cannot do without.
+[t] To get a permit, a buyer must explain how the material will be used and wait for weeks. Meanwhile, the factory calendar keeps turning.
+[t] From January 1, 2027, the United States will block Chinese materials in magnets for weapons at every step, even when they are processed in another country.
+[s] South Korea is caught in between. It buys materials from China and sells products to the United States.
+Washington is preparing a law to tighten chip controls further. Many expect China to answer with rare earths.
+Each time the two argue, factories in South Korea count what is left in the warehouse.
+[h] Two neighbors are quarreling, and your water comes from one and your electricity from the other. Rather than take sides, you dig your own well.
+[x] American defense purchasing rules will cover mining, separation, refining and magnet production from 2027. Korean firms selling defense parts will have to prove where materials came from. That is a burden, but it also opens a market that pays more for magnets made outside China.
+
+== Filling the storehouse
+@bg gov
+[s] The government is filling the storehouse first.
+@num 180 → 365 days | Stockpile goal for risky minerals | S4 ;; 340 | Items the government watches | S5 ;; 200 billion won | 2027 budget for production bases | S5
+[s] For minerals most at risk, the goal has been raised from half a year's supply to as much as a full year.
+[t] The list of items under constant watch grew from 327 to 340, adding materials for chips and space.
+[t] This is not only about large companies. If a small parts maker cannot find materials, the big factory stops too.
+[t] In March 2027, an early warning system will formally begin, bringing together information that ministries used to keep separately.
+[t] Storing things costs money. Some materials spoil with time and must be replaced little by little.
+[t] Still, think of it as an insurance premium. A factory that stops for a month loses far more.
+[x] In August 2024, average stocks covered only 57.5 days, well short of the goal. Stockpiles buy time but do not end dependence. They need to be combined with shared reserves, company inventories, and price floors that protect alternative mines when prices crash.
+
+== Building more than one road
+@bg crossing
+[s] The next step is to build more than one road.
+[t] One Korean cable company buys raw material in Australia, turns it into metal in Vietnam, and plans to make magnets in South Korea and the United States.
+[t] A POSCO company agreed to invest $200 million with an American partner in a refining plant. Korea Zinc is preparing to recover rare earths from used magnets.
+[t] In Yeongwol, in the mountains of Gangwon, the Sangdong mine is producing tungsten again after 33 years. This very hard metal is used in tools and weapons.
+[s] The problem is price. Materials made outside China cost more, and someone has to pay the difference.
+[t] South Korea has agreed to share stockpiles with Canada and to end tariffs on minerals with Mongolia.
+[t] Supporters say we should pay for safety. Once supply stops, money cannot buy it back.
+[t] Others worry that costly materials will raise prices and hurt exports. They add that turning away from China is a loss too.
+The most practical answer is to share, not to cut: keep trading with China, but always keep other roads open.
+[s] Cutting ties is not the answer, and neither is leaning on one country as before.
+[x] After a dispute with China in 2010, Japan invested in an Australian mine and developed ways to use less, but it took more than ten years. South Korea, which lost heavily on overseas resources in the past, is reopening direct investment cautiously, only alongside private firms and with minority stakes.
+
+== Mining what we throw away
+@bg park
+[st] Mines are not only under the ground. Some are in your drawer.
+[t] Old phones and appliances hold gold, copper and rare earths. People call this the urban mine.
+[t] The government aims to get 20 percent of ten key minerals from recycling by 2030.
+As electric cars spread, used batteries will increase too. Plants that recover lithium and nickel from them are already running.
+Using less is important as well. Researchers are working on strong magnets that need smaller amounts of costly rare earths.
+[t] Putting an old phone in a collection box is a small act of economic security. Just erase your photos and contacts first.
+[h] When the rice jar is empty, you can buy a new field. You can also sweep up the rice you spilled.
+[x] Recycled material has high security value because it is found at home, but collection costs and purity are obstacles. For used magnets, a steady collection system matters more to the economics than the technology itself.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? What exactly is a supply chain?
+[s] It is the whole route a product takes: digging the material, refining it, making parts, putting them together, and bringing it to you.
+? Does South Korea have rare earths?
+There are some underground, but quantity, quality and environmental problems make them hard to use.
+? What if China really stopped selling?
+[t] At first, factories would use what is in storage. If it lasted, makers of cars, appliances and batteries would struggle one after another.
+? Why not buy from many countries from the start?
+Chinese supplies were cheap and plentiful. For a company it was a natural choice, but the risk built up.
+? Is the truck fluid problem solved?
+South Korea now buys from more countries and stores more. Even so, dependence on any single country needs watching.
+? Do large stockpiles solve everything?
+[t] No. They only buy time. That time must be used to find other routes.
+? Will this make products more expensive?
+Perhaps a little. It can be seen as the price of safety, but how to share the cost needs discussion.
+? Is there anything I can do at home?
+Put unused phones and small appliances in a collection box. Repairing things and using them longer helps too.
+? Should I buy shares in these companies?
+We do not recommend investments. Prices in this field swing widely with policy and disputes between countries.
+? What should we watch next?
+[st] Three things: whether China widens its controls, whether the storehouse fills up as planned, and whether refineries outside China really start running.
+
+== The next horizon
+@bg sunrise
+[st] In good years, no one thanks the storehouse. In a bad year, it saves the family.
+We are moving from an age of choosing only what is cheap to an age of also choosing what will not run out.
+Store, spread your purchases, and use things again. Keep doing all three, and no small material will be able to stop a whole country.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Kyunghyang Shinmun, rare earths and new supply routes | https://www.khan.co.kr/article/202612270700011 | 2026.12.27 | C
+@src S2 | Korea JoongAng Daily, critical mineral dependence | https://www.koreajoongangdaily.com/business/supply-chain-diversification-lags-despite-koreas-critical-mineral-challenges/12044351 | 2025.07.28 | C
+@src S3 | POSCO Group, China's mineral export controls | https://newsroom.posco.com/kr/?p=132067 | 2026.08.12 | B
+@src S4 | MTN, mineral refining and stockpiles | https://news.mtn.co.kr/article/2026111007582174998 | 2026.11.10 | C
+@src S5 | Korea Policy Briefing, supply chain committee | https://www.korea.kr/news/policyNewsView.do?newsId=148973318 | 2026.10.12 | A
+@src S6 | Asia Business Daily, supply chain early warning in 2027 | https://view.asiae.co.kr/en/article/2026122209172360442 | 2026.12.22 | C
+@src S7 | Korea Policy Briefing, 20 percent recycling goal | https://www.korea.kr/news/policyNewsView.do?newsId=148953591 | 2025.10.31 | A
+@src S8 | KDI, public-private meeting on critical minerals | https://eiec.kdi.re.kr/policy/materialView.do?num=289633&topic=P | 2026.11.16 | A

@@ -1,0 +1,17 @@
+{
+ "videos": {},
+ "images": {},
+ "thumb": {
+  "longform": "ship",
+  "shorts": "ship",
+  "threads": "night"
+ },
+ "art": {
+  "longform": "A huge unfinished ship hull in a dry dock at dawn under tall gantry cranes, tiny workers seen from behind for scale. No text, no logos, no recognizable people.",
+  "shorts": "Vertical close view of a welder in a mask seen from the side, bright sparks against a dark steel hull. No text, no logos, no recognizable people.",
+  "threads": "A shipyard harbor town at night, cranes with lights reflected on calm water, small restaurants lit. No text, no logos, no recognizable people.",
+  "night": "A large gas carrier ship with plain white tanks sailing on a dark blue calm sea at night. No text, no logos, no recognizable people.",
+  "tower": "Close view of a gleaming corrugated stainless steel tank interior with one small lamp. No text, no logos, no recognizable people.",
+  "gov": "An older and a younger shipyard worker in helmets seen from behind looking up at a steel hull. No text, no logos, no recognizable people."
+ }
+}

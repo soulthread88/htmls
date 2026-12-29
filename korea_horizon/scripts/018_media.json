@@ -1,0 +1,17 @@
+{
+ "videos": {},
+ "images": {},
+ "thumb": {
+  "longform": "night",
+  "shorts": "tower",
+  "threads": "hanok"
+ },
+ "art": {
+  "longform": "A wide valley at dusk with transmission towers, a distant plain power plant dome, solar panels and wind turbines sharing one skyline. No text, no logos, no recognizable people.",
+  "shorts": "Vertical view looking up at a tall transmission tower against a deep blue evening sky, one cable glowing warm. No text, no logos, no recognizable people.",
+  "threads": "A warm lit kitchen at night with a pendant lamp, a blank paper bill and a small plug on a wooden table. No text, no logos, no recognizable people.",
+  "crossing": "A long line of transmission towers crossing green Korean hills in morning mist. No text, no logos, no recognizable people.",
+  "gov": "Quiet coastal power plant with plain domes seen from far across the sea at sunrise. No text, no logos, no recognizable people.",
+  "palace": "A hand switching off a lamp beside an old electricity meter, warm side light. No text, no logos, no recognizable people."
+ }
+}

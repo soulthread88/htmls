@@ -1,0 +1,134 @@
+제목: The Return of Korean Shipbuilding
+쇼츠 제목: Korea's Shipyards Are Full. Where Are the Workers?
+스레드 제목: Korean Shipyards Are Smiling. Will It Last?
+소개: Today, we look at how South Korea's shipbuilding industry got back on its feet, and what it should be careful about, using data published up to December 29, 2026.
+쇼츠 소개: South Korea's shipyards are overflowing with orders, but there are not enough people to build the ships. Here is why.
+스레드 소개: Today, we look at how long the good times at South Korea's shipyards may last, using data published up to December 29, 2026.
+설명: South Korea's three big shipbuilders won about $48.8 billion in orders in 2026 and earned 7.05 trillion won in nine months. The strength of gas carriers, China's chase, the shortage of workers and cooperation with the United States, in numbers.
+태그: Korean shipbuilding, LNG carrier, HD Hyundai, Hanwha Ocean, Samsung Heavy, MASGA, Ulsan, Geoje, KoreaHorizon
+X: South Korea's three big shipbuilders earned more in nine months than in all of 2025. Yet the number of Korean production workers fell by over 15,000 in two years.
+기준일: December 29, 2026
+
+== The lights are back on
+@bg ship
+[s] The lights are bright again at South Korea's shipyards.
+@num About $48.8 billion | Orders won by three shipbuilders, 2026 | S1 ;; 7.05 trillion won | Operating profit, first nine months | S1 ;; 5.93 trillion won | Operating profit in all of 2025 | S1
+[s] HD Korea Shipbuilding, Samsung Heavy Industries and Hanwha Ocean won orders worth about $48.8 billion in 2026.
+[s] By September they had earned 7.05 trillion won. In nine months, they passed what they had made in the whole of 2025.
+[t] Only a few years ago, this industry was a source of worry. Orders dried up, many people lost their jobs, and shops in Ulsan and Geoje closed along with them.
+[t] Today there is more than three years of work lined up. Anyone who wants a new ship has to wait.
+[t] Profits are rising because the yards are now building ships that were ordered at high prices. A ship is finished two or three years after the order.
+[t] When a shipyard comes back to life, evenings in the city change too. Restaurants fill up, and lights come on in rooms that stood empty.
+@term Order | A request to build something. Ships are expensive and take years to make, so today's orders are the income of the years ahead.
+[h] It is like a restaurant that is fully booked for three years, at better prices than before.
+[x] The total adds up company announcements made at slightly different dates in November and December. Yards record sales as work progresses, so today's profit reflects prices agreed in 2023 and 2024. The effect of 2026 prices will show around 2028.
+
+== A ship that carries minus 163 degrees
+@bg night
+[s] The ship South Korea builds best is the natural gas carrier.
+[s] Natural gas turns to liquid only when chilled to minus 163 degrees Celsius. These ships must keep it that cold for weeks at sea.
+@bar Orders for gas carriers, 2026 | ships | S1 ;; South Korea=44* ;; China=32
+[s] Of the 76 ordered around the world in 2026, South Korea took 44. That is nearly six in ten.
+[t] One costs around $250 million, about as much as selling ten thousand cars.
+[t] In early December, Hanwha Ocean won an order for ten at once. Worth more than 3.2 trillion won, it was the largest commercial ship contract in the company's history.
+War and weather keep changing the routes that energy takes, so more countries want gas delivered by ship. New gas from the United States and Qatar needs ships as well.
+@term LNG | Natural gas made so cold that it turns to liquid. It shrinks to one six-hundredth of its size, so ships can carry it far.
+[h] It is like building a giant thermos that crosses the ocean, only to keep something extremely cold instead of hot.
+[x] The boil-off rate is a key measure of value. A difference of 0.1 percent a day adds up to a large loss over the ship's 20 or more years. Korean yards narrow it by combining reliquefaction systems with dual-fuel engines.
+
+== Paying for someone else's technology
+@bg tower
+[t] There is a sore point, though. The technology for the tanks that hold the gas belongs to a French company.
+@num About 5% | Share of the ship's price paid as royalties | S5 ;; About 13 billion won | Average paid per ship | S5 ;; About 7.29 trillion won | Paid over 30 years | S5
+[t] Korean builders pay an average of about 13 billion won for every ship. Over 30 years, that has come to more than 7 trillion won.
+South Korea developed a tank of its own, but the first attempt had problems on large ships and was stopped.
+[t] A second design is now sailing on a small ship. To be used on large ones, it needs a record of several years without trouble.
+Fixing a failed technology takes patience as well as money, because safety comes first for the owner of a ship.
+[x] The shipowner chooses the tank, so good technology without a track record is hard to sell. The government is preparing a trial on a large ship of 174,000 cubic meters. Sharing the risk of the first ship through guarantees and insurance is seen as the key.
+
+== China is closing in
+@bg crossing
+[s] Next door, China is catching up fast.
+@bar Share of world ship orders, January to November 2026 | % | S2 ;; China=78* ;; South Korea=14
+[s] Counting both size and the work involved, China took 78 percent of the world's orders in 2026. South Korea had 14.
+[t] Chinese yards are said to offer prices 10 to 15 percent lower. In ordinary cargo ships, they are already far ahead.
+[t] Even in gas carriers, South Korea's pride, China's share jumped from 8 percent in 2025 to 42 percent in 2026.
+[st] So South Korea cannot win by building more. It has to win by building the difficult ships well.
+[t] New fields are the stage: ships powered by wind and electricity, ships that find their own way, and data centers that float on the sea.
+[h] While the shop next door draws customers with low prices, you compete with a dish that no one else can cook.
+[x] Orders are measured in a unit that multiplies a ship's size by how hard it is to build. World orders rose 58 percent, with China up 94 and South Korea up 26. Yards with three years of work can be selective, so market share alone does not settle the question of strength.
+
+== Not enough people to build them
+@bg gov
+[s] The biggest worry is people.
+@num 72,021 | Korean production workers, 2025 | S6 ;; 87,601 | In 2023 | S6 ;; 22.7% | Share of migrant workers, 2024 | S7
+[s] The number of Korean production workers fell from about 87,600 in 2023 to 72,000 in 2025. Orders went up, but hands went down.
+[s] Workers from abroad are filling the gap. In 2024, they made up more than two in ten.
+[s] Many young people feel that the pay does not match such hard and dangerous work. They also remember who was let go first when orders dried up.
+[t] Skill with steel does not come overnight. When an experienced worker leaves, the craft in those hands leaves too.
+[t] Those who come from abroad are neighbors as well. Skills build up only when they can work safely, get paid on time, and stay if they wish.
+[t] It also matters whether profits reach the smaller partner companies and the shop floor. Then people will stay through the next downturn.
+@term Partner company | A smaller firm that takes on part of a large company's work. In shipyards, they do much of the welding and painting.
+[x] Foreign workers on a general skilled visa rose from 1,017 in 2022 to 13,297 in 2025. Pay gaps, limits on changing employers and short stays are said to keep skills from building up. Some propose publishing safety records and the share of permanent staff alongside order figures.
+
+== A hand from the United States
+@bg palace
+[st] A new chance is coming from the United States as well. Its power to build ships has weakened, and it wants South Korea's help.
+[t] The two countries have promised cooperation in shipbuilding worth $150 billion, often called MASGA.
+[t] Hanwha bought a shipyard in Philadelphia, and will build a ship for the US Navy there for $269 million.
+HD Hyundai is working with an American company on a new shipyard, and Samsung Heavy is moving further into repairing US ships.
+[t] But actual orders are still small next to the promise. US law requires warships, and ships that travel between its own ports, to be built at home.
+The United States is also short of skilled shipbuilders and of the small firms that supply parts. Teaching people takes longer than buying a yard.
+Building a ship there costs far more than in South Korea. Some also worry that jobs at home will shrink as work moves abroad.
+[x] The $150 billion includes loans and guarantees as well as direct investment, so it is not the same as cash spent. How far warships may be built overseas, technology transfer, and how losses are shared are still open questions.
+
+== Getting ready for the next downturn
+@bg han
+In shipbuilding, good times and bad times are far apart.
+[t] Optimists expect a long boom. Old ships are due to be replaced, and stricter environmental rules call for new ones.
+[t] Others warn that when there are too many ships, freight rates fall and orders stop. It has happened before.
+[t] So the time to prepare is now, by cutting debt, investing in technology, and training people.
+Letting people go takes a day. Bringing them back takes years. That is the biggest lesson of the last downturn.
+Schools and shipyards can train young workers together, and older masters can stay on longer as teachers.
+Cities need to prepare too, by building up tourism and new industries so they do not depend on one shipyard.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? Where does South Korea rank in shipbuilding?
+[s] Second to China in the amount of orders. In difficult ships such as gas carriers, it is in the lead.
+? How long does it take to build a ship?
+A large gas carrier usually takes two to three years from design to delivery.
+? Why did orders suddenly grow?
+[t] More countries want gas delivered by ship, and many old ships are due to be replaced.
+? Will China soon catch up?
+[t] The gap in gas carriers is narrowing. Many owners still rate South Korea highly for quality and for delivering on time.
+? What should I learn to work in a shipyard?
+Welding, painting and electrical work are the basics. People who can handle robots and design on computers are also in demand.
+? Are shipyards safer now?
+They are improving, but accidents still happen. The busier the yard, the more it must put safety first.
+? Will investing in America reduce jobs in South Korea?
+[t] That worry is real. If parts and design stay at home, both sides could grow together.
+? Can ships run on electricity?
+Small ships on short routes already do. Large ones are testing new fuels such as methanol and ammonia.
+? How does a strong shipbuilding industry help ordinary people?
+Money flows to shops and homes in Ulsan and Geoje, and to small firms that make parts. It is also a large part of the country's exports.
+? What should we watch next?
+[st] Three things: whether prices for new ships hold, whether young people return to the yards, and whether American orders really arrive.
+
+== The next horizon
+@bg sunrise
+[st] Ships are made of steel, but shipbuilding is made of people.
+[s] The question now is whether young people will come back to the yards.
+Those who stayed through a long winter lit today's lights.
+It takes years to call back people who have left. If this money finds its way to them, the return of Korean shipbuilding will be a long voyage, not a short boom.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Money Today, 2026 orders of three shipbuilders | https://www.mt.co.kr/article/2026122410133431614 | 2026.12.25 | C
+@src S2 | The Fact, 2026 shipbuilding and defense review | https://news.tf.co.kr/read/ogmeta/2404994.htm | 2026.12.26 | C
+@src S3 | Daum News, 3.5 years of work and LNG ships | https://v.daum.net/v/20260103060218106?f=p | 2026.01.03 | C
+@src S4 | Bridge Economy, the technology of LNG carriers | https://viva100.com/article/20260114500953 | 2026.01.14 | C
+@src S5 | Biz Hankook, LNG tank royalties and local technology | https://bizhankook.com/articles/korean-shipbuilding-localization-struggle.html | 2026 | C
+@src S6 | News2day, labor shortage in shipbuilding | https://www.news2day.co.kr/article/20260619500023 | 2026.06.19 | C
+@src S7 | The Fact, migrant workers in shipbuilding | https://news.tf.co.kr/read/economy/2292723.htm | 2026.02.13 | C
+@src S8 | The Fact, US investment and naval orders | https://news.tf.co.kr/read/ogmeta/2387591.htm | 2026.11.12 | C

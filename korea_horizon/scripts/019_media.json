@@ -1,0 +1,17 @@
+{
+ "videos": {},
+ "images": {},
+ "thumb": {
+  "longform": "hanok",
+  "shorts": "night",
+  "threads": "park"
+ },
+ "art": {
+  "longform": "A small Korean farming village between green hills at dusk, a few windows newly lit with warm light. No text, no logos, no recognizable people.",
+  "shorts": "Vertical view of a small village shop with its lights on at night on an otherwise dark street. No text, no logos, no recognizable people.",
+  "threads": "Neighbors of different ages seen from behind sharing a table under a big old village tree. No text, no logos, no recognizable people.",
+  "gov": "A plain blank card and a basket of fresh vegetables on a wooden shop counter in a village market. No text, no logos, no recognizable people.",
+  "night": "A narrow village street at night with one bakery window glowing warm. No text, no logos, no recognizable people.",
+  "park": "A visitor with a small suitcase seen from behind walking a stone-walled village path in spring. No text, no logos, no recognizable people."
+ }
+}

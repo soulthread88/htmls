@@ -1,0 +1,130 @@
+제목: Does Korea Have Enough Electricity?
+쇼츠 제목: Korea Makes the Power. Why Can't It Move It?
+스레드 제목: What Will Happen to Korea's Power Bills?
+소개: Today, we look at whether South Korea will have enough electricity, and how it may balance nuclear and renewable power, using data published up to December 29, 2026.
+쇼츠 소개: Even with new power plants, South Korea lacks the lines to carry electricity. Here is the problem in brief.
+스레드 소개: Today, we look at why South Korea's power bills have not changed, and what may come next, using data published up to December 29, 2026.
+설명: South Korea's forecast for 2040 power demand jumped about 30 percent in four months. The advice on nuclear power, the 100-gigawatt renewable goal, the end of coal, the shortage of transmission lines and KEPCO's debt, in numbers.
+태그: Korea electricity, nuclear power, renewable energy, power grid, KEPCO, data centers, electricity bills, coal phase-out, KoreaHorizon
+X: From 2003 to 2023, South Korea's power plants grew 154%, but its transmission grid only 26%. The hard part is not making power. It is moving it.
+기준일: December 29, 2026
+
+== How much power will be needed?
+@bg night
+[t] We turn on lights, cook rice and charge phones with electricity. Will there always be enough of it?
+@bar Highest forecast for 2040 demand | terawatt-hours | S1 ;; Power made in 2025=595.6 ;; April forecast=694.1 ;; August forecast=885.1*
+[t] The official outlook changed sharply in four months. In April, experts said 2040 would need 694 terawatt-hours at most. In August, that rose to 885.
+[t] The reason is artificial intelligence and chips. New factories and data centers use a great deal of power, day and night.
+[t] Some say the figure is too high, because not every planned data center will be built. The minister in charge has said the forecast could be lowered again.
+[t] Build too much, and the public pays for idle plants. Build too little, and power could run short. That is why the forecast matters.
+@term Terawatt-hour | A unit for a very large amount of electricity. One would supply about 280,000 homes for a year, if each used 300 kilowatt-hours a month.
+[h] It is like deciding how much rice to cook for a party when you do not know how many guests will come.
+[x] Data centers totaling 20.8 gigawatts are planned by 2040, but only about half, 10.8 gigawatts, is counted. Critics note that of 96 projects that passed grid review, only 4 are receiving power. Reserved demand and firm demand should be read separately.
+
+== What makes the power today
+@bg tower
+@bar How power was made in 2024 | % | S6 ;; Nuclear=32.5* ;; Natural gas=29.8 ;; Coal=29.4 ;; Renewables=6.9
+[t] In 2024, nuclear power had the largest share at 32.5 percent. Natural gas and coal were each close to 30, and renewables such as solar and wind were at 6.9.
+[t] That leaves the country open to shocks from outside. South Korea buys nearly all of its gas and coal abroad. When war breaks out or its currency weakens, power costs more to make.
+It happened in 2026, when war in the Middle East pushed up fuel prices. In November, buying power from plants cost 41.5 percent more than a year earlier.
+@term Renewable energy | Power from sources that do not run out, such as sun, wind and water. No fuel is burned, so it releases little greenhouse gas.
+[h] South Korea is like a household that has to buy more than half of its groceries from a distant market.
+[x] Figures based on traded power miss some solar energy that people use themselves. The current plan aims for 35.2 percent nuclear, 29.2 percent renewables, 10.1 percent coal and 10.6 percent gas in 2038. The next plan will reset these shares through 2040.
+
+== Harder than making it
+@bg crossing
+[s] South Korea has an unexpected problem with electricity. Moving it is harder than making it.
+@num 154% | Growth in power plants, 2003 to 2023 | S2 ;; 26% | Growth in the grid over the same period | S2 ;; 55.3 trillion won | Planned grid spending through 2030 | S3
+[s] In the 20 years from 2003, power plant capacity grew 154 percent. The transmission lines that carry the power grew only 26 percent.
+[s] Many plants stand on the east coast and in the southwest. The biggest users are in Seoul and Gyeonggi Province. The road between them is too narrow.
+[s] So on sunny days, solar plants in the southwest and on Jeju Island are sometimes told to stop. Power that could be made is lost.
+[s] Villages in the path of the towers often object. A key line from the east coast to the capital area has been delayed for nearly ten years.
+[s] Their worry is not small. Cities use the power, but the tall towers stand in the countryside. Listening well and paying fairly have to come first.
+[st] Korea Electric Power Corporation, or KEPCO, plans to spend 55.3 trillion won on the grid through 2030. Some also suggest moving power-hungry factories closer to the plants.
+[s] In other words, one more line may be more urgent than one more plant.
+@term Transmission grid | The tall towers and wires that carry electricity from power plants to faraway places.
+[h] The harvest is plentiful, but the road for carrying the rice to town is too narrow.
+[x] When lines are full, cheap plants must stop and costly ones must run, which raises the total bill. That is why regional pricing, storage, and small plants near users are being studied along with new lines.
+
+== The choice over nuclear power
+@bg gov
+[t] The hottest debate is about nuclear power.
+[t] A public panel of citizens and experts met for three months. It advised a nuclear share of at least 30 and under 50 percent if demand grows very large.
+[t] Supporters of more nuclear power say it releases almost no greenhouse gas and makes a great deal of power in any weather.
+[t] Opponents worry about accidents and nuclear waste. They add that plants take too long to build to fix a shortage soon.
+[t] A large reactor takes about 14 years from plan to power. Even a decision made now would bring electricity only around 2040.
+In one survey, 79.2 percent said new reactors are needed. Having one built near your own home is another matter.
+@term Public deliberation | Citizens study a hard national question, debate it, and give their advice before the government decides.
+[x] The advice covers the share of power, not the number of reactors. If demand stays below 750 terawatt-hours, it suggests 30 to 40 percent and says even less could be considered. As renewables grow, reactors must adjust output more often, and the strain on equipment is disputed.
+
+== How fast sun and wind can grow
+@bg sunrise
+[t] Renewable power is growing quickly, but the goal is still far away.
+@num 41.5 gigawatts | Renewable capacity by November 2026 | S1 ;; 100 gigawatts | Goal for 2030 | S1 ;; 14 gigawatts a year | Pace needed to reach it | S2
+[t] By November, 41.5 gigawatts had been built. The goal for 2030 is 100, which means adding 14 every year. In 2026, nearly 4 were added in ten months.
+[t] Sun and wind need no fuel. But there is no sun at night, and some days the wind rests.
+[t] That is why large batteries are needed, to store extra power and use it later.
+Solar and wind have another strength. They can be built far faster than a nuclear plant.
+They also use farmland and sea, so the lives of farmers and fishers matter. In a growing number of villages, residents invest together and share the income.
+@term Gigawatt | A measure of how much power can be made at one moment. One large nuclear reactor usually makes a little over one gigawatt.
+[h] It is like saving rainwater in a barrel and using it on a dry day.
+[x] Solar panels run far fewer hours than reactors, so one gigawatt of each does not produce the same power over a year. The Korea Development Institute calculates that at least 6.8 gigawatts are needed every six months. The bottleneck is less the panels than the grid they connect to.
+
+== Saying goodbye to coal
+@bg han
+The government has decided to phase down 60 coal plants, step by step.
+By 2032, 23 will be replaced with other sources, and most will close by the late 2030s. Nine will be kept for emergencies.
+Coal is cheap and easy to handle, but burning it releases a great deal of greenhouse gas and dust.
+The air will be cleaner, but towns around the plants are worried. People who spent their whole lives working there, and the shops nearby, could both suffer.
+For decades, coal plants gave factories and homes cheap power. That work deserves respect as the next path is found.
+Without training and new industries prepared in advance, a few regions would carry the whole burden.
+[x] The road map replaces 23 units by 2032 and 16 more from 2033 to 2037, then closes 12 early in 2038 and 2039. The date for each unit and what will replace it are left to the next plan, so they are not yet settled.
+
+== Why bills have not changed
+@bg palace
+[st] Fuel costs went up, but household power rates did not. Why?
+@num 209.6 trillion won | KEPCO's total debts, September 2026 | S3 ;; 11.9 billion won | Interest paid each day | S3 ;; 19 quarters | Fuel charge left unchanged | S3
+[st] Rates will stay the same through March 2027. The part that should follow fuel prices has not moved for 19 quarters, almost five years.
+[st] Instead, KEPCO's debts piled up. They reached 209.6 trillion won in September, and interest alone costs 11.9 billion won a day.
+[t] Holding rates down feels good today. But it leaves less money for the grid, and bills could jump all at once later.
+[t] Raising them would hurt poor households and small shops. Many say any increase should be slow, with help for those who need it.
+[t] There are things to do at home, too. Unplug what you do not use, leave a gap behind the refrigerator, and seal window cracks in winter.
+[h] It is like buying on credit and writing it in the book again and again without paying.
+[x] By the formula, the fuel charge should be 12.9 won per kilowatt-hour, but it is capped at 5. A wider limit of 10 won has been reported. With a wider limit, bills would follow fuel prices faster, both up and down.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? Is there a risk of blackouts right now?
+[s] There is no large shortage of power plants today. The worry is rising demand and a narrow grid.
+? How many new reactors will be built?
+[t] Two are in the earlier plan. Whether to add more will be set out in the government's plan in early 2027.
+? Can nuclear and renewables work together?
+[t] Many countries use both. It takes storage, and the skill to lower nuclear output on bright days.
+? Does solar power harm nature?
+It can, when hills are cut away for it. Many suggest using roofs, parking lots and idle land first.
+? Why not bury the power lines?
+It is possible, and it is done in cities. But repairs are harder and it is far more expensive. Buried lines are used first where they are most needed, such as near homes.
+? Will data centers use up all the power?
+They are growing quickly but are still a part of the whole. Where they are built and what they pay will matter.
+? When will bills go up?
+They stay the same through March 2027. Nothing has been announced for the months after that.
+? Is it worth putting solar panels on my roof?
+It depends on sunlight and how much power you use. Compare public support and the installer's guarantee carefully.
+? What do other countries do?
+They differ. Some are adding reactors, while others have closed them and turned to renewables. South Korea cannot share power with a neighbor, so its choices are harder.
+? What should we watch next?
+[st] Three things: the demand forecast in the new plan, how fast lines are built, and power rates after March.
+
+== The next horizon
+@bg hanok
+[st] The future of electricity will not be settled by taking sides between nuclear and sunshine. Making it, moving it and saving it all have to work together.
+[s] Each time we turn on a light, we borrow a little of a distant village's land and the next generation's sky. How to share that cost is the question that remains.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Yonhap News, outlook for the 12th electricity plan | https://supple.kr/news/cmxzd97xe8aogcmlo46x3loe6 | 2026.12.23 | C
+@src S2 | Financial News, electricity plan pushed to January | https://www.fnnews.com/news/202612271814505186 | 2026.12.27 | C
+@src S3 | The Korea Times, KEPCO debt and frozen rates | https://www.koreatimes.co.kr/economy/policy/20261221/kepcos-financial-strain-deepens-as-power-rates-remain-frozen | 2026.12.21 | C
+@src S4 | Digital Daily, data center power and the grid | https://www.ddaily.co.kr/page/view/2026011006072823805 | 2026.01.10 | C
+@src S5 | Bridge Economy, nuclear debate and polling | https://viva100.com/article/20261218500821 | 2026.12.20 | C
+@src S6 | Economist Korea, 2024 power mix | https://economist.co.kr/article/view/ecn202502090005 | 2025.02.09 | C

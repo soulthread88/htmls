@@ -1,0 +1,132 @@
+제목: How Korea's Shrinking Towns Hold On
+쇼츠 제목: Can Monthly Cash Save Korea's Villages?
+스레드 제목: People Are Returning to Korea's Fading Villages
+소개: Today, we look at how South Korea's shrinking towns are holding on, and what changed when everyone received monthly money, using data published up to December 29, 2026.
+쇼츠 소개: Ten rural counties in South Korea gave every resident money each month. Here is what happened.
+스레드 소개: Today, we look at whether people are really coming back to villages that were expected to disappear, using data published up to December 29, 2026.
+설명: In ten South Korean counties with a rural basic income, the population rose 5.1 percent in a year and card spending rose 22.7 percent. Yet many newcomers may only have moved their address. Results, limits and how towns hold on, in numbers.
+태그: Korea population decline, rural Korea, basic income, shrinking towns, depopulation, regional policy, village life, KoreaHorizon
+X: Ten Korean counties paid every resident about 150,000 won a month. Their population grew 5.1% while others shrank 0.5%. Look closer, and the story changes.
+기준일: December 29, 2026
+
+== The list grows to 92
+@bg hanok
+[t] In much of rural South Korea, the sound of children has faded. Schools close, buses come less often, and shop lights go out one by one.
+@num 92 | Areas of population decline, 2026 | S3 ;; 3 | Increase in five years | S3 ;; Even in Busan | A big city joins the list | S3
+[t] The government names cities, counties and districts that are losing people quickly. In October 2026 the list grew from 89 to 92.
+[t] Geumjeong District in Busan, Dongducheon near Seoul and Tongyeong in the south were added. This is no longer only a story about the countryside.
+Families leave to find a school, and when the school closes, more families leave. Once it starts, it is hard to stop.
+When a village empties, life gets harder for those who stay. The hospital is far away, the grocery shop is gone, and there is no neighbor to call when you are ill.
+[t] Cities are part of this story too. Their food, their water and their places to rest come from the countryside.
+@term Area of population decline | A city, county or district losing people so fast that the state has agreed to give it special help with taxes and budgets.
+[h] It is a sign the state puts up to say, "This place needs care right away."
+[x] Areas that improve are moved to a separate group and keep their support for five years. The count depends on how the rules are drawn, so the movement of young people and access to services tell you more than the number on the list.
+
+== An experiment with monthly money
+@bg gov
+[s] In 2026, a large experiment began in ten rural counties. It is called the rural basic income.
+[s] Everyone who lives there receives 150,000 won a month, whatever their age or income. In Sinan and Yeongyang it is 200,000.
+[s] It is not cash. It is a local currency that works only in that area, so the money keeps moving around the town.
+@bar Population change in a year, September 2026 | % | S1 ;; Ten basic income counties=5.1* ;; Sinan, the largest rise=9.0 ;; Cheongyang, the smallest=3.2
+[s] In one year, the ten counties grew by 5.1 percent, or about 16,000 people. Over the same time, 59 other counties shrank by 0.5 percent.
+[s] The number of people in their twenties and thirties rose 9.2 percent. In the other counties, that group fell by 2.3 percent.
+[t] For the first time in many years, the numbers in these places changed direction.
+@term Local currency | Money that can be spent only at shops in a certain area. It works by card or phone, and many large stores do not accept it.
+[h] It is like giving everyone in town a voucher each month that works only in the town's own shops.
+[x] The comparison leaves out counties inside big cities and seven that joined later. The ten applied and were chosen, so they may have been more prepared from the start. Researchers say a separate study is under way to filter out that difference.
+
+== Lights on in the shops
+@bg night
+[s] Local shops felt a change as well.
+@num 22.7% | Rise in card spending, ten counties | S1 ;; 8.1% | Rise in other counties | S1 ;; 90.6% | Rise in Sinan County | S1
+[s] From February to July, card spending in the ten counties rose 22.7 percent. That is far more than the 8.1 percent elsewhere.
+[t] The biggest gains were close to daily life: butchers, pharmacies, opticians and hair salons. People got the new glasses and the haircuts they had been putting off.
+[t] At a government event in December, a story about the first restaurant ever to open in one village won the top prize in a video contest.
+In Sinan, Yeoncheon and Jangsu, traveling markets carry goods to islands and mountain villages. For older people who find it hard to walk, the shop comes to the door.
+In Boeun, the money helped keep a small township's pharmacy going.
+Not every shop is smiling. Some say customers gather at bigger stores in the main town, and that remote villages have few places to spend.
+[h] With customers coming every month, a shop owner can finally plan for tomorrow.
+[x] The gap in spending growth was 2.4 points in the six months before payments, and 14.6 points after. But the number of new everyday businesses fell in both groups. Whether more spending leads to new shops and jobs has not been shown yet.
+
+== The story behind the numbers
+@bg crossing
+[s] Look closely, and the numbers tell another story too.
+[s] About 60 percent of the increase is thought to be people who already lived there and only moved their registered address. Truly new faces may be fewer than they seem.
+[s] And 82.7 percent of the year's growth came before any money was paid. News of the selection was enough for people to register.
+[t] Many came from nearby towns. When one place grows, the place next door may shrink.
+[t] Jobs did not grow as fast as people. The number covered by job insurance rose 1.7 percent, less than the 2.2 percent in other counties.
+[t] For young people to stay, money is not enough. They need work, a home and friends.
+@term Moving-in report | A notice to the local office that you have a new address. A region's population is counted from these reports.
+[h] The club's member list has grown longer, but there are not many new faces in the room.
+[x] A change of address still matters, because population decides local budgets and services. To judge the policy, though, we should look at days really spent there, use of schools and clinics, and how many remain after three years.
+
+== Neighbors who live elsewhere
+@bg park
+[st] These days, towns count more than residents. People who come and stay for a while are seen as a strength too.
+@num 23.32 million | People who stayed in declining areas, monthly average, third quarter 2025 | S5 ;; 4.8 times | Compared with residents | S5 ;; 122,000 won | Average card spending per visitor | S5
+[t] In the third quarter of 2025, an average of 23.32 million people a month stayed for a time in these areas. That is 4.8 times the number who live there.
+[t] They include families who tend a weekend garden, young people trying out a month of village life, and people on business trips.
+[t] In 20 of these areas, visitors spend more by card than residents do.
+[t] Making a place that people want to visit often may work faster than competing to take residents from each other.
+[t] But guests alone cannot save a town if the locals are unhappy. Trash, parking and house prices need care as well.
+@term Living population | The people who live in an area, plus those who come and stay there for work or travel.
+[x] A visitor is counted after staying at least three hours in a day, at least once a month. The figure jumps in months with holidays and festivals. One-day trips and repeat visits should be counted apart to measure what really stays in the region.
+
+== What towns that hold on have in common
+@bg palace
+[st] Towns that hold on have a few things in common.
+[st] First, residents take the lead. In Gokseong, Okcheon and Cheongyang, they meet, find out what is needed, and do it together.
+[st] Second, they solve small problems first, such as laundry, meal delivery, and a ride to the hospital.
+[st] Third, they treat newcomers as neighbors, not guests. They explain old customs and ask for opinions.
+[t] This costs less than putting up large buildings, and it lasts longer. Some villages repair empty houses and rent them to young people.
+Patience matters as well. When one new family gets through its first year, the next one hears about it and comes.
+Not every village can be filled as before. Several can share one center with a clinic, a school and shops.
+
+== Who will pay?
+@bg han
+Making this experiment bigger will cost a great deal.
+@num 17 to 36 | Counties in the program in 2027 | S7 ;; 5 trillion won | Estimated cost of going nationwide | S6
+[t] The program will grow from 17 counties to 36 in 2027. One estimate says 5 trillion won would be needed to cover the whole country.
+[t] Supporters say that 20 years of buildings could not stop the decline, but money given directly to people changed its direction.
+[t] Critics say people will leave when the money stops. It is also a burden that poorer counties must pay a large part of the cost.
+[t] Others would rather spend the same money on buses, clinics and schools. Either way, the results should be watched for years and shared openly.
+[x] The whole program cost 533 billion won in 2026, with the state paying 304.7 billion. Provinces and counties cover the rest. The weaker a county's finances, the greater the risk of cuts to other welfare, so the state's share is the next point of debate.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? Who can receive the rural basic income?
+[s] Residents who are registered and really live in a chosen county. Age and income do not matter.
+? If I move there, do I get it at once?
+[t] No. The county checks that you have really lived there for a set time. Rules differ, so ask the county office first.
+? What if someone only changes their address?
+[t] People who do not live there cannot receive it, and a false report may mean paying the money back.
+? Can the money be used at a clinic?
+Many local clinics and pharmacies accept it. The county publishes a list of places.
+? How should I prepare for a move to the countryside?
+[t] Try living there for a month or two before you buy a house. Seeing both summer and winter is even better.
+? Can I live there without farming?
+Yes. More people run shops, work in care, or work from home by computer. But it is true that there are fewer jobs than in cities.
+? What has improved for older people?
+More help comes close to home, such as traveling markets, meals, and rides to the hospital.
+? Is a village finished when its school closes?
+It is hard, but not the end. Some turn the old school into a library or a workplace that brings people together.
+? Does this happen in other countries?
+Yes. Villages are emptying in Japan, Italy and Spain too. Some sell empty houses cheaply or work to attract regular visitors.
+? What should we watch next?
+[st] Three things: whether newcomers are still there in a few years, whether new shops and jobs appear, and whether towns next door lose people.
+
+== The next horizon
+@bg sunrise
+[st] What keeps a village alive, in the end, is not a number but people who know each other's names.
+Where someone sees a light in your window and asks how you are, others will gather.
+Money can open the door. People stay because of work, neighbors, and faith in tomorrow.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Weekly Kyunghyang, rural basic income areas analyzed | https://weekly.khan.co.kr/article/202611020600041?nv=stand | 2026.11.02 | C
+@src S2 | Korea Rural Economic Institute, population in pilot counties | https://www.krei.re.kr/attach/pdf/0596133a-02ff-49e7-9730-f6d03a975090.pdf | 2026.08.12 | B
+@src S3 | Money Today, areas of population decline redesignated | https://www.mt.co.kr/policy/2026/10/08/2026100719594659816 | 2026.10.08 | C
+@src S4 | Ministry of Agriculture, results from 17 counties | https://www.mafra.go.kr/bbs/home/792/582583/artclView.do | 2026.12.11 | A
+@src S5 | Seoul Shinmun, people staying in declining areas | https://m.seoul.co.kr/news/2026/02/24/20260224500314 | 2026.02.24 | C
+@src S6 | Daum News, funding the basic income | https://v.daum.net/v/20260705100200940 | 2026.07.05 | C
+@src S7 | Money Today, pilot expansion in 2027 | https://www.mt.co.kr/policy/2026/12/22/2026122213521356340 | 2026.12.22 | C

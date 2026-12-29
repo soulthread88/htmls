@@ -1,0 +1,126 @@
+제목: What Korea Plans for 260,000 GPUs
+쇼츠 제목: Who Gets Korea's 260,000 AI Chips?
+스레드 제목: 260,000 AI Chips: Will Daily Life Change?
+소개: Today, we look at who will use the 260,000 artificial intelligence chips South Korea plans to bring in, and what for, using data published up to December 29, 2026.
+쇼츠 소개: South Korea plans to bring in 260,000 artificial intelligence chips. Here is who gets them and what they are for.
+스레드 소개: Today, we look at how 260,000 artificial intelligence chips could reach daily life in South Korea, using data published up to December 29, 2026.
+설명: South Korea's government, Samsung, SK, Hyundai and Naver plan to deploy 260,000 Nvidia GPUs. Who gets how many, the new computing center in Haenam, support for researchers, and the power and talent problems ahead.
+태그: GPU, Nvidia, Korea AI, sovereign AI, data center, Haenam, Samsung, Naver, KoreaHorizon
+X: South Korea plans to deploy 260,000 Nvidia GPUs: about 50,000 for the government, over 200,000 for companies. What matters most is how well they are used.
+기준일: December 29, 2026
+
+== A promise of 260,000 chips
+@bg tower
+[s] In October 2025, Nvidia said it would supply South Korea with more than 260,000 artificial intelligence chips.
+@bar How the 260,000 GPUs are shared | thousand | S1·S2 ;; Naver=60* ;; Government=50 ;; Samsung=50 ;; SK Group=50 ;; Hyundai Motor Group=50
+[s] The government takes about 50,000. Samsung, SK and Hyundai Motor Group take up to 50,000 each, and Naver more than 60,000.
+[s] Four of the five are companies. So the state is not buying all 260,000 chips and handing them out.
+[t] The deal is reported to be worth up to $10 billion. The chips will arrive over several years, through 2030, not all at once.
+@term GPU | A chip that handles many calculations at the same time. It was made for game graphics, and now it trains and runs artificial intelligence.
+[s] Why so many? Artificial intelligence learns by going over books, photos and speech again and again, and every pass takes a huge amount of calculation.
+[h] In other words, South Korea has ordered 260,000 engines to run its artificial intelligence factories.
+[x] The figure is a multi-year target, not a count of installed chips. Announcements say "up to" or "more than", so the real number and timing depend on each company's spending. Chips of different generations perform differently, so equal counts do not mean equal power.
+
+== What companies will build
+@bg crossing
+[s] Companies will use the chips to build what they call AI factories.
+[s] Samsung and SK will use them in chipmaking. They build an exact copy of a factory inside a computer and find where defects begin before they happen.
+[s] Hyundai will use them for self-driving cars, robots and smart factories. Cars can practice difficult road situations inside a computer first.
+[t] Naver will use them to improve artificial intelligence that knows Korean well, and services for each industry. The first changes people notice on their phones may come from here.
+[t] Phone companies are also studying how to put artificial intelligence into cell towers. The goal is to cut computing costs and make batteries last longer.
+@term Digital twin | An exact copy of a real factory or machine inside a computer. It lets people test ideas without stopping the real one.
+Smarter factories waste fewer materials and less electricity. How far machines should replace people is something companies and workers need to settle together.
+[h] It is like a chef who practices a dish thousands of times in the mind, without wasting any food.
+[x] Company purchases are private investment, so gains will show up first in each company's yields and productivity. Whether suppliers can share the digital factory data will decide how far the benefit spreads across the industry.
+
+== Who gets the government's share
+@bg gov
+[s] The government's share is meant for universities, research institutes and young companies.
+@num 13,000 | GPUs in the first government purchase | S3 ;; 1.46 trillion won | Budget for that purchase | S3 ;; Up to 256 | GPUs lent to one project | S7
+[t] The government first spent 1.46 trillion won on 13,000 GPUs. Naver Cloud, NHN Cloud and Kakao run them.
+[t] About 4,000 of those went first to universities, institutes and companies. A single project could borrow up to 256.
+[t] A person or a small company can rarely buy such machines. If the state lends them like a public library, fewer good ideas will be lost for lack of money.
+Applications will be taken in 2027 as well. Teams will have to check for themselves whether their data is ready and whether they can start right away.
+The rest supports homegrown AI models and government projects. The aim is to avoid relying only on other countries' technology.
+@term Sovereign AI | Artificial intelligence that a country builds with its own data and technology, instead of renting it from abroad.
+[h] It is like opening a public laboratory where everyone can share expensive equipment.
+[x] The government aims to hold 52,000 GPUs in total by 2028. Private cloud companies run them on its behalf, so fairness depends on how much they keep for themselves, how much goes to public users, and what users pay.
+
+== A computing plant in the far south
+@bg sunrise
+[s] At the center of the plan is Haenam, on the southern tip of the country. Work on the National AI Computing Center began there on August 3, 2026.
+@num 15,000 | AI chips planned by 2028 | S4 ;; 2.5 trillion won | Total investment | S4 ;; 40 megawatts | Power capacity of the center | S5
+[t] The plan is to spend 2.5 trillion won and install 15,000 chips by 2028. The government is building it with a group of companies led by Samsung SDS.
+[t] It was not a smooth start. In 2025, no company stepped forward, and partners were found only after the terms were changed.
+[t] Some computing power will be offered in 2027, before the building is finished. It will come from a data center Samsung SDS already owns.
+[t] This is a new chance for the region. But a building alone will not do much if nobody stays. Local universities and companies need to share in its use.
+[h] In other words, a computing plant is being built in the south, where land and power are easier to find, instead of in crowded Seoul.
+[x] The site is planned at 40 megawatts and 33,000 square meters, cooled mainly by recirculated water. The share of renewable power and the date of its grid connection will decide how much of the center can really run.
+
+== What matters more than the number
+@bg night
+[st] Buying chips is only the start. What really matters is how well they are used.
+[st] The government plans to lend first to teams that are ready. It is also considering taking back part of a share that goes unused for months.
+[t] Idle machines are wasted tax money. And these chips lose value within a few years as newer ones appear.
+[s] The second problem is electricity. Data centers use a great deal of power day and night, and that takes transmission lines as well as power plants.
+[t] The third is people. If skilled workers leave for other countries, the nation has engines but no drivers.
+Relying too much on one supplier is another worry. That is why the government is also looking for ways to use AI chips made by Korean companies.
+@term NPU | A chip made only for artificial intelligence. It does fewer kinds of work, but it is designed to use less power.
+[x] Time in use and useful computing done are two different measures. In 2026, users who kept their GPUs at least 70 percent busy were first in line for spare capacity. If the rules for taking chips back are too strict, basic research could lose out.
+
+== Support and concern
+@bg han
+People disagree about the plan, as you would expect with this much money. It is hard to say that only one side is right.
+[t] Supporters say waiting would be too late. Artificial intelligence will become a foundation for every industry, like electricity or roads.
+[t] Critics ask who will benefit. If it all goes to big companies, small firms and the regions could fall behind.
+Jobs are a concern too. Some simple work will disappear, and new work will appear. People need a real chance to learn again.
+Others worry about the environment. A site that uses this much power and water should tell its neighbors how much it uses and reuses.
+In the end, both sides want the same thing. Spending this large should reach as many people as possible.
+
+== When will people feel it?
+@bg park
+[t] The first places are likely to be phones, hospitals and public offices.
+[t] Expect more natural help and translation in Korean, tools that help doctors read scans, and guides that make paperwork easier.
+[t] For older people, services that answer by voice may help the most. There is no small print to read and no button to hunt for.
+Farms and fishing villages can benefit as well, by spotting sick leaves in photos or watching sea temperatures to prevent losses.
+Doctors and officials still make the final call, because these tools only help.
+Convenience calls for care, too. These systems can be wrong, so it is wise to check important matters with a person.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? Have all 260,000 chips arrived?
+[s] No. They are to be brought in over several years, through 2030.
+? Are these the same as the graphics chips in home computers?
+[t] They share the same roots. The ones for artificial intelligence are far larger and more expensive, and thousands work together as one machine.
+? Is the government's share paid for with taxes?
+The first 13,000 were. The center in Haenam is funded by the government and companies together.
+? Can one person borrow them?
+[t] For now, support goes to projects at universities, institutes and companies. Individuals benefit through the services they create.
+? Why Haenam?
+[t] It has plenty of land, with solar and wind power nearby. It also helps spread out demand for electricity, which is concentrated around Seoul.
+? Will electricity bills go up?
+Data centers do add to demand. But bills also depend on fuel prices, grid spending and policy, so no single cause decides them.
+? Does Korea use its own chips?
+Nvidia's products contain advanced Korean memory. Researchers are also working on using Korean AI chips alongside them.
+? Are other countries doing the same?
+The United States and China are far ahead. Europe, the Middle East and Japan are moving quickly too.
+? What if artificial intelligence gives a wrong answer?
+[t] Check important points with official sources or an expert. This matters most for questions about health and money.
+? What should we watch next?
+[st] Three things: how many chips really arrive, how steadily they are used, and how much goes to small companies and the regions.
+
+== The next horizon
+@bg hanok
+[st] It is a big number. But a country's strength is measured by the problems it solves, not the machines it owns.
+The money will be well spent when illness is found sooner, small companies can compete with the world, and young people can follow their dreams in their hometowns.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | NVIDIA, South Korea AI infrastructure announcement | https://nvidianews.nvidia.com/news/south-korea-ai-infrastructure | 2025.10.31 | A
+@src S2 | Asia News Network (The Korea Herald), 260,000 Nvidia chips | https://asianews.network/how-260000-nvidia-chips-could-redefine-south-koreas-ai-ambitions/ | 2025.11 | C
+@src S3 | OECD.AI, South Korea national GPU initiative | https://oecd.ai/en/dashboards/policy-initiatives/south-korea-national-ai-gpu-infrastructure-initiative-1 | 2026.05.06 | B
+@src S4 | Asia Business Daily, National AI Computing Center breaks ground | https://view.asiae.co.kr/en/article/2026080315565102630 | 2026.08.03 | C
+@src S5 | Herald Business, Haenam computing center on track | https://mbiz.heraldcorp.com/article/10953603 | 2026.11.27 | C
+@src S6 | ZDNet Korea, 2027 GPU allocation plan | https://zdnet.co.kr/view/?no=20261214145124 | 2026.12.14 | C
+@src S7 | Financial News, GPU support for researchers | https://www.fnnews.com/news/202512181838498489 | 2025.12.18 | C
+@src S8 | The Korea Herald, 2026 AI infrastructure plan | https://www.koreaherald.com/article/10636733 | 2025.12 | C

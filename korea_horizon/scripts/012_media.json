@@ -1,0 +1,30 @@
+{
+ "videos": {},
+ "images": {
+  "ship": {
+   "path": "imgs/main/gpt/kind001-ex-p08-container-port.jpg",
+   "author": "Andrew McMillan",
+   "site": "Wikimedia Commons",
+   "license": "Public Domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Container_port_(1).jpg",
+   "alt": {
+    "ko": "화물선이 드나드는 항구",
+    "en": "A busy cargo port",
+    "ja": "貨物船が行き交う港"
+   }
+  }
+ },
+ "thumb": {
+  "longform": "ship",
+  "shorts": "han",
+  "threads": "gov"
+ },
+ "art": {
+  "longform": "A modern shipyard at dawn with the dark silhouette of a submarine hull in dry dock and a few small workers with helmets seen from behind.",
+  "shorts": "Vertical view of a submarine silhouette surfacing on a calm dark sea at dawn, distant snowy coastline.",
+  "threads": "A clean heavy-vehicle assembly hall with unfinished armored vehicle hulls in a row, engineers seen from behind.",
+  "crossing": "Two engineers seen from behind shaking hands in front of a large new factory under construction in Europe.",
+  "night": "A dark world map made of tiny warm lights on a table in a quiet meeting room, seen from above.",
+  "tower": "A long industrial assembly line for large machines receding into the distance, warm lamps, no weapons being fired."
+ }
+}

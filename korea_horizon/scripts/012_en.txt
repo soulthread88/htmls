@@ -1,0 +1,127 @@
+제목: Korea's Defense Exports: Who Buys Next?
+쇼츠 제목: Why Did Korea Lose Canada's Submarine Deal?
+스레드 제목: Selling Weapons Now Means Building Factories
+소개: Today, we look at why South Korea's defense exports slowed and where the next buyers may be, using data published up to December 29, 2026.
+쇼츠 소개: South Korea's defense exports fell to about half of their 2025 level. Here is why, and who may buy next.
+스레드 소개: Today, we look at what countries want when they buy Korean weapons, using data published up to December 29, 2026.
+설명: South Korea's defense exports reached $8.5 billion in 2026, with a 94 trillion won backlog. Why it lost Canada's submarine deal, how factories are moving to Poland, Romania and Australia, and who buys next.
+태그: K-defense, Korea defense exports, K2 tank, K9 howitzer, Hanwha, submarine, Poland, KoreaHorizon
+X: South Korea's defense exports fell to $8.5 billion in 2026, about half of 2025. Yet 94 trillion won in orders is waiting to be built. Who buys next?
+기준일: December 29, 2026
+
+== A hot market cools
+@bg gov
+[s] For South Korea's defense industry, 2026 was a year to catch its breath.
+@bar South Korea's defense exports | billion dollars | S1 ;; 2022=17.3 ;; 2023=13.5 ;; 2024=9.6 ;; 2025=15.4 ;; 2026, to early December=8.5*
+[s] Exports came to $8.5 billion by early December. That is just over half of the $15.4 billion sold in 2025.
+[t] As late as September, one forecast said 2026 would top $27 billion. The gap between hope and result was that wide.
+[s] Expected deals in Saudi Arabia, the United Arab Emirates, Sweden and Iraq fell through one after another.
+The Middle East has been a big buyer of missiles and ammunition, so the gap there was felt even more.
+New orders shrank too. Four leading companies won 39.2 trillion won in new orders in 2025, but only about 6.5 trillion won through October 2026.
+[h] Think of a shop that served a crowd of big customers one year, and saw few new faces the next.
+[x] One contract can be worth trillions of won, so yearly figures swing sharply. A handful of large deals explains most of the gap between 2024 and 2025. A three-year average and the order backlog give a steadier picture.
+
+== The order book is still thick
+@bg tower
+[s] The factories have not stopped. They still have plenty of orders to fill.
+@num 94.1 trillion won | Backlog of four companies, end of September 2026 | S2 ;; 20.2 trillion won | Backlog in 2016 | S2 ;; Nearly 5 times | Growth in ten years | S2
+[s] At the end of September, four companies had 94.1 trillion won of work still to deliver. That is nearly five times the level of ten years earlier.
+@bar Order backlog by company | trillion won | S2 ;; Hanwha defense units=43.3* ;; LIG D&A=24.6 ;; Korea Aerospace Industries=16.7 ;; Hyundai Rotem=9.5
+[t] Hanwha's defense units hold the most, at 43.3 trillion won. Missile maker LIG D&A and aircraft maker Korea Aerospace Industries follow.
+Korea Investors Service, a credit rating agency, expects solid earnings in 2027, as overseas orders turn into sales.
+@term Order backlog | Orders a company has won but not yet delivered. It shows how many years of work lie ahead.
+[t] A full order book keeps factories and suppliers busy for years. But if new orders keep shrinking, that cushion slowly wears thin.
+[h] In other words, fewer new orders are coming in, but the stack of existing orders is still thick.
+[x] The backlog was about 6 percent below its peak of 99.8 trillion won at the end of 2025. Deliveries have begun to outpace new orders, so contracts signed in the first half of 2027 will show which way the industry is heading.
+
+== Why Canada chose Germany
+@bg ship
+[s] The most painful loss was a submarine deal in Canada.
+[s] On July 6, Canada named a German company as its preferred supplier for 12 new submarines. Hanwha Ocean competed to the end but lost.
+[s] South Korea's strength was speed. It offered to deliver four submarines before 2035.
+[s] Canada chose its alliance over speed. Germany and Norway will use the same submarine, so the three countries can share training, parts and repairs.
+[t] The story is not over. Canada has picked a negotiating partner, not signed a contract, and talks are expected to run through 2027.
+[t] Submarines were not the only loss. Australia's frigates went to Japan, Poland's submarines to Sweden, and Romania's fighting vehicles to Germany.
+@term NATO | A military alliance of the United States, Canada and many European countries. Members try to use weapons that work well together.
+[t] The four defeats have something in common. Each winner already had close security ties with the buyer. Good weapons alone could not climb that wall.
+Korea still gained something. A Korean submarine sailed all the way to Canada and took Canadian sailors on board. That experience will count in the next contest.
+[h] The price and speed were good, but Canada bought from a neighbor it already works with every day.
+[x] Submarines stay in service for more than 30 years, so upkeep often weighs more than the purchase price. Members that share one design can also share spare parts and crew training. An outsider can rarely close that gap on price alone.
+
+== Now the factory comes too
+@bg crossing
+[st] Buyers are asking for something new. They want factories and technology, not just finished weapons.
+[t] In Poland, 61 K2 tanks are to be assembled locally. Hanwha is also setting up a company with a Polish partner to make guided missiles.
+[t] In Romania, a K9 howitzer plant is under construction. The goal is to make up to 80 percent of the parts there.
+[t] In Australia, a local plant has started building 129 Redback fighting vehicles. In Spain, Hanwha signed a K9 contract with a local partner in August.
+[t] The buyer gains jobs and skills. The seller can supply parts and repairs for decades.
+Korean companies have their own reasons. A local plant can also serve orders from neighboring countries.
+[t] There is a worry, though. When factories move abroad, work and know-how may leave South Korea as well.
+[h] It is like opening a bakery in the customer's town instead of shipping the bread.
+[x] Local production lowers the share of value made in Korea, but it also helps clear Europe's preference for European goods. When reading a contract, check the share of key parts made in Korea, the scope of technology transfer, and who may resell to third countries.
+
+== A map of the next buyers
+@bg night
+[s] So where are the next buyers?
+[st] First, countries that already use Korean weapons. Poland is preparing its third tank contract, and Romania has been weighing the K2 tank.
+[st] Second, Middle Eastern countries that want to guard their skies. The Cheongung missile made its name with an order from the United Arab Emirates. But several deals in the region were delayed in 2026.
+[st] Third, European countries that need to restock quickly. Europe's military spending rose 14 percent in 2025 to $864 billion.
+@num $2.887 trillion | World military spending in 2025, a record | S2 ;; 14% | Growth in European military spending | S2
+[t] World military spending reached a record $2.887 trillion in 2025. The market is growing, but so is the number of rivals.
+[x] Europe's extra spending will not flow to Korea by itself. Preference for European suppliers is growing, and markets open to a seller without a joint venture or local plant are shrinking. That helps explain why LIG D&A announced an air defense venture with a German company.
+
+== Getting ready at home
+@bg palace
+The South Korean government is spending more too.
+@num 72.7 trillion won | 2027 defense budget, up 7.3% | S2 ;; 22.3 trillion won | New weapons and upgrades, up 11.7% | S2
+When foreign orders slow, orders at home keep the factories running.
+The 2027 defense budget is 72.7 trillion won, up 7.3 percent. Money for new weapons and upgrades rises 11.7 percent to 22.3 trillion won.
+It covers production of a Korean fighter jet, long-range air defense missiles, and systems that use artificial intelligence against drones.
+[t] A weapon used by a country's own military earns trust abroad. Home orders and exports go hand in hand.
+
+== Support and concern
+@bg park
+People see defense exports in different ways.
+[t] Supporters point to jobs, technology and diplomacy. Countries that share weapons tend to work together for a long time.
+[t] Critics ask where the weapons go and who uses them. They want more openness, so that arms do not end up in conflict zones.
+The two views can live side by side. Exports will keep public support longer if parliament and citizens can see what was sold, to whom, and on what terms.
+Company finances need watching as well. Firms plan heavy spending on factories, space and unmanned technology, and the rating agency warned that this could become a burden.
+[t] The government's goal is $20 billion in exports by 2030. At the present pace, many say that will be hard to reach.
+[x] LIG D&A's net debt rose from 789.1 billion won at the end of 2025 to 2.32 trillion won in September 2026. That is 3.3 times its yearly operating cash earnings, above the 2 times level that can trigger a downgrade review. When export payments arrive now matters a great deal.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? Is the boom in Korean defense exports over?
+[s] It is too early to say so. New orders fell, but more than 94 trillion won of work is still waiting to be delivered.
+? Why did exports fall in 2026?
+[t] Large deals in the Middle East and Europe were delayed or fell through. Many big contracts had also landed in 2025.
+? What makes Korean weapons attractive?
+[t] They are delivered quickly, priced sensibly, and used by South Korea's own military.
+? Is the Canadian submarine deal completely lost?
+[t] Talks with Germany are still going on. Korean media reported that Canada's prime minister said Hanwha could be contacted again if they fail.
+? Which country has bought the most?
+In recent years, Poland. It bought tanks, howitzers, light combat aircraft and rocket launchers.
+? If factories move abroad, what stays in Korea?
+[t] Key parts, maintenance and upgrades can stay. What matters is how much of that is written into the contract.
+? Do more exports mean more jobs?
+Yes, if the work reaches the smaller companies that make parts. If only the biggest firms benefit, the effect is smaller.
+? Who approves arms exports?
+[t] The government does. Conditions also stop the buyer from passing weapons to another country without permission.
+? How does Korea compare with other exporters?
+The United States and large European countries are ahead. Korea has gained ground in tanks, howitzers and air defense missiles.
+? What should we watch in 2027?
+[st] Three things: Poland's third tank contract, the delayed deals in the Middle East, and the outcome of Canada's talks with Germany.
+
+== The next horizon
+@bg sunrise
+[st] South Korea is known as a country that builds fast. The next step is to be known as a partner that stays.
+Rather than cheer or worry over one year's number, look at which promises were made, and to whom.
+Selling a weapon is also selling a promise. Buyers will come back when that promise is kept openly and responsibly.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Asia Business Daily, defense exports and orders fall | https://view.asiae.co.kr/en/article/defense-diplomacy/2026120708372731012 | 2026.12.07 | C
+@src S2 | The Korea Times, defense backlog and 2027 outlook | https://koreatimes.co.kr/southkorea/defense/20261217/koreas-defense-giants-ride-71-bil-backlog-into-2027-kis | 2026.12.17 | C
+@src S3 | Asia Pacific Foundation of Canada, submarine decision analysis | https://www.asiapacific.ca/fr/node/60077 | 2026.07 | B
+@src S4 | Korea JoongAng Daily, NATO market barriers | https://www.koreajoongangdaily.com/korea/korean-arms-makers-confront-nato-market-barriers/12756689 | 2026.07 | C
+@src S5 | The Korea Times, K-defense exports enter new phase | https://www.koreatimes.co.kr/business/companies/20260919/k-defense-exports-enter-new-phase | 2026.09.19 | C

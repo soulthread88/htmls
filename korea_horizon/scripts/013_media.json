@@ -1,0 +1,42 @@
+{
+ "videos": {},
+ "images": {
+  "tower": {
+   "path": "imgs/main/gpt/kind001-ex-p03-server-room.jpg",
+   "author": "Carl Lender",
+   "site": "Wikimedia Commons",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Server_Room_(22397102849).jpg",
+   "alt": {
+    "ko": "데이터센터 서버실",
+    "en": "A data center server room",
+    "ja": "データセンターのサーバー室"
+   }
+  },
+  "night": {
+   "path": "imgs/main/gpt/kind001-ex-p05-seoul-night.jpg",
+   "author": "Matt Kieffer",
+   "site": "Wikimedia Commons",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Seoul_city_skyline_at_night_from_Namsan_Mountain_(49174548523).jpg",
+   "alt": {
+    "ko": "남산에서 본 서울의 밤",
+    "en": "Seoul at night from Namsan",
+    "ja": "南山から見たソウルの夜景"
+   }
+  }
+ },
+ "thumb": {
+  "longform": "tower",
+  "shorts": "night",
+  "threads": "crossing"
+ },
+ "art": {
+  "longform": "A vast data center aisle with rows of dark server racks and warm golden status lights, one technician seen from behind far away.",
+  "shorts": "Vertical close view of a generic unbranded processor chip on a dark circuit board glowing with thin golden lines.",
+  "threads": "An older Korean woman seen from behind at a kitchen table speaking to a small round voice device, evening light.",
+  "gov": "Young university researchers seen from behind working together at computers in a bright laboratory.",
+  "sunrise": "A modern low data center building in open farmland near the sea with solar panels and wind turbines at sunrise.",
+  "park": "A doctor and an older patient seen from the side looking at an abstract medical scan on a screen, calm clinic."
+ }
+}

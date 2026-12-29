@@ -1,0 +1,132 @@
+제목: Fewer Weddings, More Babies
+쇼츠 제목: Why Did Korean Marriages Suddenly Drop?
+스레드 제목: Korea's Babies Are Back. Will It Last?
+소개: Today, we look at why South Korea is seeing more babies but fewer marriages, using data published up to December 29, 2026.
+쇼츠 소개: Births in South Korea have risen for 28 months in a row, yet marriages have fallen. Here is why.
+스레드 소개: Today, we look at whether South Korea's rise in births is here to stay, using data published up to December 29, 2026.
+설명: 243,312 babies were born in South Korea from January to October 2026, the most in seven years, yet October marriages fell 12.9 percent. The reasons, the new 2027 marriage grant, birth support, and the lives of newlyweds in numbers.
+태그: Korea birth rate, fertility rate, Korea marriage, newlyweds, population policy, marriage grant, KoreaHorizon
+X: South Korea recorded 243,312 births from January to October, a seven-year high. Yet October marriages fell 12.9%. What happened?
+기준일: December 29, 2026
+
+== Births up for 28 months
+@bg park
+[s] The number of babies born in South Korea has risen for 28 months in a row.
+@num 243,312 | Births from January to October 2026 | S1 ;; 13.9% | Increase from a year earlier | S1 ;; 0.90 | Fertility rate in the third quarter | S3
+[s] From January to October 2026, 243,312 babies were born. That is 13.9 percent more than a year earlier, and the most for this period in seven years.
+[t] In October alone, 24,417 babies arrived, up 11 percent from the same month of 2025.
+[t] The number of children a woman is expected to have reached 0.90 in the third quarter, up from 0.81 a year earlier.
+@term Total fertility rate | The number of children a woman is expected to have in her lifetime. About 2.1 is needed to keep a population steady.
+[t] This welcome trend has lasted more than two years. But look one layer deeper, and other signals appear.
+[h] After going down the stairs for a very long time, South Korea has been climbing back up, one small step at a time.
+[x] The 13.9 percent rise is the fastest on record for this period. The 2025 base was low, though, so the growth rate should be read together with the actual number of births.
+
+== But marriages fell
+@bg hanok
+[s] Then something odd happened. Births rose, but marriage registrations fell.
+[s] In October, 17,043 couples registered a marriage, 12.9 percent fewer than a year earlier.
+@bar Change in marriages by quarter, 2026 | % | S3 ;; First quarter=6.1 ;; Second quarter=4.9
+[st] Marriages had been rising until the summer, by 6.1 percent in the first quarter and 4.9 percent in the second. In the third quarter they slipped by 0.8 percent.
+[s] The statistics ministry says some couples put off registering so they could receive support that starts in 2027.
+[s] Couples who register on or after January 1, 2027 receive 1 million won. A few days can decide who gets it, so some chose to wait.
+[st] So weddings may not have fallen as much as the paperwork suggests. The real picture will show in the spring of 2027.
+@term Marriage registration | Telling the government office that you are married. A couple who holds a wedding but does not register is not counted.
+[h] It is like hearing that a sale starts next month, and waiting a little before you buy.
+[x] Delays just before a policy begins distort the baseline. Reading the drop in late 2026 and the likely jump in early 2027 separately can mislead both times. It is safer to combine the two quarters and compare them with a year earlier.
+
+== Who is having children
+@bg crossing
+[t] People are becoming parents later. Women in their thirties are behind most of the rise.
+@num 82.9 | Births per 1,000 women aged 30 to 34 | S3 ;; 62.0 | Births per 1,000 women aged 35 to 39 | S3 ;; 33.2 years | Average age of first-time mothers | S6
+[t] In the third quarter, there were 82.9 births per 1,000 women in their early thirties, and 62 per 1,000 in their late thirties. Both rose sharply.
+[t] First-time mothers are 33.2 years old on average, and first-time fathers 35.4. Both are about two years older than ten years ago.
+[s] More than six in ten newborns are first children. Their share rose to 63.5 percent, while the shares of second and third children fell.
+[st] So more people are becoming parents, but fewer families are going on to a second child.
+[h] In other words, there are more new parents, and many of them stop at one.
+[x] Women now in their early thirties belong to a large group born in the early and mid 1990s. As they move into their late thirties, births will fall even if the fertility rate holds. Today's rise mixes the effect of numbers with a real change in behavior.
+
+== The lives of newlyweds
+@bg night
+[t] Let's look at how newly married couples are doing.
+@num 972,000 | Couples married less than five years, 2025 | S8 ;; 0.6 | Average children per couple in a first marriage | S5 ;; 45.2% | Newlyweds who own a home | S5
+[t] There were 972,000 newlywed couples in 2025, the first increase since the count began. Yet they had only 0.6 children on average, slightly fewer than a year earlier.
+[t] In about six in ten first marriages, both partners work. Income and home ownership improved, but the number of children did not.
+[t] So money is not the whole story. Couples also need child care, workplaces that let them leave on time, and leave they can take without worry.
+After paying back a home loan, many have little to spare. When a child is sick, working parents must first decide who will stay home.
+[x] The survey counts couples married five years or less as of November 1 each year. A rise in first-year couples pulls the average number of children down, so figures should be read by year of marriage.
+
+== What changes in 2027
+@bg gov
+[s] Support changes in the new year.
+@num 1 million won | Marriage grant per couple | S4 ;; 10 million won | First child, standard region | S4 ;; 200,000 won a month | Child allowance, standard region | S4
+[s] The marriage grant is 500,000 won for each person, or 1 million won for a couple. Applications and payments begin in the second half of the year.
+[t] A first child brings 10 million won, a second 12 million, and a third or later child 15 million. It is paid in cash, in four parts over the first year.
+[t] Families in regions the government favors get 5 million won more. Amounts differ by region, so check with the local community center.
+The rural income trial will grow too, from 17 counties to 36. Residents receive local vouchers every month.
+The monthly child allowance changes as well, to 200,000 won in standard regions and 300,000 won in favored ones.
+There is help for working parents. From August, parents of children aged eight or under can take a short leave of one or two weeks, once a year.
+Conditions and steps may still change. Check the government's official notice before you apply.
+[h] In other words, several older benefits are bundled together, and more is paid in the baby's first year.
+[x] The old marriage tax credit gave nothing to people who pay no income tax. A cash grant brings low-income couples in. The birth payment merges two earlier programs, so the real increase is smaller than the headline amount.
+
+== Can money solve it?
+@bg han
+[t] People are divided over this support.
+[st] Supporters say it helps couples who are hesitating, because the first year costs so much.
+[st] Critics say the effect fades quickly. If housing, schooling and long working hours stay the same, people may only have children a little sooner.
+A year or two of numbers cannot settle the question. We need to see whether couples who received support go on to have a second child.
+Regions differ widely too. In the third quarter, Sejong had the highest fertility rate at 1.17, and Seoul the lowest at 0.72.
+That is a wide gap for one small country.
+Young people move to Seoul for work, yet it is the hardest place to raise a child.
+Sejong has many public offices, with steady jobs and child care close by. That is a clue about where to put the effort.
+[t] Choosing not to marry or not to have children also deserves respect. The goal is not to push people, but to help those who want children so they do not have to give up.
+
+== The population is still shrinking
+@bg palace
+Even with more babies, the population is still getting smaller, because more people die than are born.
+This is called natural decline. With so many older people, it is likely to continue for years.
+In October alone, deaths outnumbered births by 7,077.
+[t] A rate of 0.90 is less than half of the 2.1 needed to keep the population steady. It is a welcome sign, but the work is not done.
+Seoul shows this clearly. In the first half of 2026, births there rose 18.7 percent and marriages 10.9 percent, yet its fertility rate is still the lowest in the country.
+So two things must happen together: making it easier to raise children, and preparing a society that works well with fewer people.
+
+== Common questions
+@bg guard
+Now, let's answer ten questions people often ask.
+? If marriages fall, will births fall soon?
+[s] In South Korea, the first child often comes about two years after marriage. If the drop is real, it could show up around 2028.
+? Can couples who already registered get the grant?
+[t] The grant is for those who register on or after January 1, 2027. Couples who registered by the end of 2026 can use a tax credit instead.
+? Do high earners qualify?
+[t] The government has announced that age and income will not matter.
+? When and where can people apply?
+From the second half of 2027. The exact steps have not been announced, so watch for the official notice.
+? Why are so many parents in their thirties?
+[t] Study, finding work and getting a home all take a long time.
+? Why aren't second children increasing?
+[t] Care and schooling cost time and money. Starting late also leaves fewer years.
+? Why is Seoul's rate so low?
+Several reasons overlap. Homes are expensive, commutes are long, and many young single people live there.
+? Do other countries have the same problem?
+Birth rates have fallen in many countries. A rate below one child per woman is rare, though.
+? What can grandparents do?
+[t] Sharing in child care is a great help. Even more important is the patience to let the couple decide when to marry and have children.
+? What should we watch next?
+[st] Three things: marriage registrations in early 2027, the share of second children, and when the number of women in their early thirties starts to fall.
+
+== The next horizon
+@bg sunrise
+[st] The sound of babies is coming back. For it to last, families need time and trust as well as money.
+There is still a long way to go, but the direction has changed.
+People say it takes a village to raise a child. Employers, neighbors and the state all have a part to play.
+An evening at home, a neighbor you can count on, a house you can still afford when the child grows. Days like these are what move the numbers.
+[st] If this was helpful, please subscribe and like. Thank you for watching.
+
+@src S1 | Herald Business, births at a seven-year high | https://mbiz.heraldcorp.com/article/10978497 | 2026.12.23 | C
+@src S2 | The Kyunghyang Shinmun, October population trends | https://www.khan.co.kr/en/article/202612231457007 | 2026.12.23 | C
+@src S3 | Herald Business, third-quarter fertility rate of 0.90 | https://mbiz.heraldcorp.com/article/10948687 | 2026.11.25 | C
+@src S4 | Money Today, marriage and birth support in 2027 | https://www.mt.co.kr/policy/2026/12/22/2026122213521356340 | 2026.12.22 | C
+@src S5 | Korea JoongAng Daily, 2025 newlywed statistics | https://www.koreajoongangdaily.com/korea/koreas-newlyweds-have-fewer-children-despite-higher-incomes-greater-homeownership/13021607 | 2026.12 | C
+@src S6 | The Korea Herald, average age of first-time parents | https://www.koreaherald.com/article/10885651 | 2026 | C
+@src S7 | The Korea Times, births and marriages in Seoul | https://www.koreatimes.co.kr/southkorea/20260827/seouls-birthrate-rebounds-as-births-and-marriages-surge | 2026.08.27 | C
+@src S8 | SBS News, newlywed statistics | https://news.sbs.co.kr/english/endPagePrintPopup.do?news_id=N1008891922 | 2026.12 | C
